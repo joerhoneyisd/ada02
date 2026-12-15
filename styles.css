@@ -1,0 +1,255 @@
+/* ==========================================================================
+   LA County ADA series: shared styles, "Focus" design direction
+   Linked from index.html. Every scene in compositions/ is placed inside
+   index.html when the video plays, so these rules apply to all of them.
+   Motion and icons live in focus-kit.js (also loaded by index.html).
+
+   The idea: the video moves the way a keyboard user moves through a page.
+   A blue -> green highlight (the "lozenge") lands on each item as it is
+   named. The bottom of the frame is kept clear for closed captions.
+
+   How to use this file
+   - Section 1 (TOKENS) holds every colour, font, size and shape. Change a
+     token here and every scene that uses it changes.
+   - Sections 2-4 style the building blocks. They only refer to tokens,
+     except for one-off positions on the 1920 x 1080 frame.
+   - Scene files (compositions/*.html) keep only their own #root rules.
+   Copied from ada01 (video 1), which holds the full set: when a scene here
+   reuses a block from video 1, copy that block's section across too.
+   ========================================================================== */
+
+/* Public Sans: the U.S. Web Design System typeface (variable, 100-900).
+   IBM Plex Mono is bundled with HyperFrames, so it needs no @font-face. */
+@font-face {
+  font-style: normal;
+  font-weight: 100 900;
+  src: url("assets/fonts/public-sans-latin-wght-normal.woff2") format("woff2");
+  font-family: "Public Sans";
+  font-display: block;
+}
+
+/* ==========================================================================
+   1. TOKENS
+   ========================================================================== */
+:root {
+  /* ---- Colour ---------------------------------------------------------- */
+  --f-ground-a: #f2f7ff; /* background, top left (ice) */
+  --f-ground-b: #fff3ea; /* background, bottom right (peach) */
+  --f-ink: #1a1f36; /* text and icons */
+  --f-mute: #4a5170; /* quieter text: labels, addresses */
+  --f-blue: #3249c9; /* focus highlight, start (white text 7.6:1) */
+  --f-green: #0b7d6e; /* focus highlight, end (white text 5.2:1); check mark */
+  --f-warm-a: #ffbe5c; /* the Tab key, start */
+  --f-warm-b: #f2795b; /* the Tab key, end */
+  --f-warm-text: #b4441f; /* warm accent text */
+  --f-on: #ffffff; /* text on the focus highlight */
+  --f-line: rgba(26, 31, 54, 0.25); /* hairlines, empty bar */
+  --f-field: rgba(255, 255, 255, 0.85); /* search field and button */
+  --f-card: rgba(255, 255, 255, 0.8); /* card fields (no borders, no shadows) */
+
+  --f-ground: linear-gradient(160deg, var(--f-ground-a), var(--f-ground-b));
+  --f-focus:
+    linear-gradient(180deg, var(--f-warm-b) -170%, transparent 95%),
+    linear-gradient(120deg, var(--f-blue), var(--f-green));
+  --f-warm: linear-gradient(120deg, var(--f-warm-a), var(--f-warm-b));
+
+  /* ---- Type -------------------------------------------------------------
+     Nothing smaller than 32 px. */
+  --font-text: "Public Sans", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+  --text-say: 32px; /* the say line, addresses, card details */
+  --text-card: 33px; /* card labels */
+  --text-item: 40px; /* roadmap items, audience line */
+  --text-field: 44px; /* typed search text, button */
+  --text-subtitle: 50px; /* "Video 1: Introduction" */
+  --text-page-title: 80px; /* page headings, "In this video" */
+  --text-statement: 92px; /* "Digital access is public access." */
+  --text-title: 108px; /* series title */
+  --weight-regular: 400;
+  --weight-bold: 700;
+  --weight-display: 800;
+
+  /* ---- Shape ----------------------------------------------------------- */
+  --radius: 10px; /* highlight, fields, keys */
+  --radius-card: 12px;
+  --icon-stroke: 2.5; /* SVG stroke width, in icon units (48-unit grid) */
+
+  /* ---- Frame positions --------------------------------------------------- */
+  --margin-left: 150px; /* left edge of text on every page */
+
+  --field-top: 320px; /* search field (and its button) */
+  --field-w: 1100px;
+  --field-h: 120px;
+  --button-left: 1290px;
+  --button-w: 300px;
+
+  --card-step: 330px; /* card left edges: 150 + 330 px per card */
+  --card-w: 300px;
+  --service-top: 330px;
+  --service-h: 360px;
+  --assist-top: 290px;
+  --assist-h: 520px;
+
+  --road-col-2: 976px; /* roadmap second column */
+  --road-top: 270px; /* first roadmap row */
+  --road-step: 165px; /* between roadmap rows */
+}
+
+/* ==========================================================================
+   2. PAGE, ROOT AND SHARED PIECES
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  margin: 0;
+  background: var(--f-ground);
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+}
+#root {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  color: var(--f-ink);
+  font-family: var(--font-text);
+}
+/* full-frame background clips (s1-background, s2-background) */
+.f-ground,
+#s1-background {
+  position: absolute;
+  inset: 0;
+  background: var(--f-ground);
+}
+
+/* A mask clips what is inside it, so text can rise up from behind its
+   bottom edge, or slide out from behind its left edge. */
+.f-mask {
+  display: block;
+  padding-bottom: 0.08em;
+  overflow: hidden;
+}
+.f-mask > * {
+  display: block;
+}
+
+/* Icons: drawn by focus-kit.js from <svg class="f-icon" data-icon="name"> */
+.f-icon {
+  display: block;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--icon-stroke);
+}
+.f-icon .solid {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* The keyboard-focus highlight. It sits behind its item's content; the
+   content uses currentColor, so it turns white when focused. */
+.f-lozenge {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  background: var(--f-focus);
+}
+/* The moving highlight: one per group of items, in its own "focus" clip
+   under the items. focus-kit.js (ADA.glide) sets its position and size. */
+.f-glider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--radius);
+  background: var(--f-focus);
+}
+.f-glider-card {
+  border-radius: var(--radius-card);
+}
+.f-item {
+  position: absolute;
+  border-radius: var(--radius);
+  padding: 14px 24px;
+  color: var(--f-ink);
+}
+.f-item > :not(.f-lozenge),
+.f-card-in > :not(.f-lozenge):not(.f-card-bg) {
+  position: relative;
+}
+
+/* The warm key (Tab, Enter) */
+.f-key {
+  position: absolute;
+  border-radius: 8px;
+  background: var(--f-warm);
+  padding: 10px 22px;
+  color: var(--f-ink);
+  font-weight: 600;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   3. CAPTION SPACE  (bottom of the frame)
+   The band under the content is left empty for viewers' closed captions.
+   ========================================================================== */
+
+/* ==========================================================================
+   4. SECTION CARDS  (copy compositions/scene-01-title.html for each section)
+   A big gradient numeral on the right, a short label, and a heading whose
+   lines hang on end and swing level (ADA.swingIn). Keep heading lines short.
+   ========================================================================== */
+.f-section-label {
+  position: absolute;
+  top: 226px;
+  left: var(--margin-left);
+  color: var(--f-mute);
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+.f-section-num {
+  position: absolute;
+  top: 150px;
+  left: 1290px;
+  width: 480px;
+  height: 640px;
+  overflow: hidden;
+  font-weight: var(--weight-display);
+  font-size: 620px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-align: right;
+}
+.f-section-num > span {
+  display: block;
+  background: var(--f-focus);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.f-heading-line {
+  position: absolute;
+  left: var(--margin-left);
+  font-weight: var(--weight-display);
+  font-size: var(--text-title);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.f-heading-rule {
+  position: absolute;
+  left: var(--margin-left);
+  border-radius: 3px;
+  background: var(--f-focus);
+  width: 640px;
+  height: 6px;
+}
+

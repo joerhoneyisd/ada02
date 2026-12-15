@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# HyperFrames generated caches (rebuilt automatically)
+.thumbnails/
+.waveform-cache/
+.hyperframes/cache/
+.hyperframes/preview/
+.hyperframes/backup/
+.hyperframes/artifacts/
+.hyperframes/*-lock/
+
+# Rendered video output (large, reproducible with `npm run render`)
+renders/*.mp4
+renders/*.mov
+renders/*.webm
+
+# OS / editor
+.DS_Store

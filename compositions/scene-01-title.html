@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s1-title"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Placeholder title card, built from video 1's section card. Copy this file
+         for each section card: change the ids, numeral, label and heading lines. -->
+    <div class="f-section-num" aria-hidden="true"><span id="s1-num">2</span></div>
+    <div class="f-section-label f-mask"><span id="s1-label">ADA Digital Accessibility Series</span></div>
+    <div class="f-heading-line f-mask" style="top: 300px"><span id="s1-line-1">Video 2</span></div>
+    <div class="f-heading-line f-mask" style="top: 410px"><span id="s1-line-2">Title to come</span></div>
+    <div id="s1-rule" class="f-heading-rule" style="top: 556px"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    // Read from this clip's host <div> in index.html, so the exit below follows
+    // the clip end when you trim or extend the clip in the Studio.
+    const DUR = A.clipLength("s1-title", 5); // fallback = length when written
+    const EXIT_EARLIEST = 2.4; // never before the heading has settled
+    const OUT = Math.max(EXIT_EARLIEST, DUR - A.D); // when the exit starts
+
+    // ---- Intro (timed from the START of the clip): one move at a time ------
+    A.rise(tl, "#s1-num", 0); // the numeral rises from behind its own edge
+    A.rise(tl, "#s1-label", 0.4);
+    // each heading line rises from behind its own mask, one after the other
+    A.rise(tl, "#s1-line-1", 0.8);
+    A.rise(tl, "#s1-line-2", 1.3);
+    A.growX(tl, "#s1-rule", 1.8);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.sink(tl, "#s1-num", OUT);
+    A.sink(tl, "#s1-label", OUT);
+    A.sink(tl, "#s1-line-1", OUT);
+    A.sink(tl, "#s1-line-2", OUT);
+    A.shrinkX(tl, "#s1-rule", OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s1-title"] = tl;
+    tl.seek(0);
+  </script>
+</template>
