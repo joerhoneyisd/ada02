@@ -10,6 +10,13 @@ node_modules/
 .hyperframes/artifacts/
 .hyperframes/*-lock/
 
+# HyperFrames local project state (points into ~/.cache, machine-specific)
+.hyperframes/history-id
+.hyperframes/history-turns.json
+.hyperframes/video-state.json
+.hyperframes/video-state.json.bak
+.hyperframes/render-outputs.json
+
 # Rendered video output (large, reproducible with `npm run render`)
 renders/*.mp4
 renders/*.mov
