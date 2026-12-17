@@ -22,6 +22,9 @@
   var EASE = "expo.inOut"; // "expo.inOut" = exaggerated; "none" = linear
   var DRAW = 0.26; // one icon part drawing itself
   var NEXT_PART = 0.3; // gap between icon parts starting
+  // how far text waits below its mask (percent of its own height): far enough
+  // that no part of a glyph box is still inside the mask when it is hidden
+  var HIDE = 135;
 
   // Colours come from the tokens in styles.css (fallback = value when written)
   function token(name, fallback) {
@@ -49,11 +52,11 @@
   // ---- Moves ----------------------------------------------------------------
   // Text: rise up out from behind its mask's bottom edge, or sink back down.
   function rise(tl, el, at, d) {
-    tl.fromTo(el, { yPercent: 110 }, { yPercent: 0, duration: d || D, ease: EASE }, at);
+    tl.fromTo(el, { yPercent: HIDE }, { yPercent: 0, duration: d || D, ease: EASE }, at);
     return at + (d || D);
   }
   function sink(tl, el, at, d) {
-    tl.to(el, { yPercent: 110, duration: d || D, ease: EASE }, at);
+    tl.to(el, { yPercent: HIDE, duration: d || D, ease: EASE }, at);
     return at + (d || D);
   }
   // Text: slide right out from behind its mask's left edge, or back behind it.
@@ -156,7 +159,8 @@
 
   function clipStart(id) {
     var host = document.querySelector('[data-composition-id="' + id + '"]');
-    var v = host && parseFloat(host.getAttribute("data-start"));
+    // (no host = NaN, not 0: a missing clip must not read as "starts at 0")
+    var v = host ? parseFloat(host.getAttribute("data-start")) : NaN;
     return isFinite(v) ? v : NaN;
   }
   function clipEnd(id, fallbackLength) {
@@ -361,7 +365,58 @@
            ["d", '<path d="M13 17.5h22"/>'], ["d", '<path d="M13 24h14"/>']],
     // a flag: the pole grows up, then the cloth slides out from behind it
     flag: [["d", '<path d="M13 43V6"/>'],
-           ["s", '<path d="M17 8h21l-5 7.5 5 7.5H17Z"/>', [16.4, 0, 31.6, 48], -24, 0]]
+           ["s", '<path d="M17 8h21l-5 7.5 5 7.5H17Z"/>', [16.4, 0, 31.6, 48], -24, 0]],
+
+    // ---- Video 2 additions --------------------------------------------------
+    // the four principles: eye (perceivable), hand (operable), bulb
+    // (understandable), plug (robust)
+    eye: [["d", '<path d="M4.5 24C9 16 16 11.5 24 11.5S39 16 43.5 24C39 32 32 36.5 24 36.5S9 32 4.5 24Z"/>'],
+          ["d", '<circle cx="24" cy="24" r="6.5"/>'], ["d", '<path d="M24 24h.5"/>']],
+    hand: [["d", '<path d="M17 43v-6l-6.5-7.5a3 3 0 0 1 4.5-4L19 29.5V11a3 3 0 0 1 6 0v10.5a3 3 0 0 1 6 0v2a3 3 0 0 1 6 0V32c0 5-2 8.5-5 11"/>'],
+           ["d", '<path d="M15.5 7.5l-2.5-2.5"/>'], ["d", '<path d="M28.5 7.5l2.5-2.5"/>']],
+    bulb: [["d", '<path d="M19 32c0-4.5-7-7.5-7-14.5a12 12 0 0 1 24 0c0 7-7 10-7 14.5Z"/>'],
+           ["d", '<path d="M19.5 37h9"/>'], ["d", '<path d="M21.5 42h5"/>']],
+    plug: [["d", '<path d="M14 15h20v6a10 10 0 0 1-20 0Z"/>'],
+           ["s", '<path d="M19 5.5v6M29 5.5v6"/>', [10, 0, 28, 13.4], 0, 8],
+           ["d", '<path d="M24 34v9"/>']],
+    // three stacked layers (the levels)
+    layers: [["d", '<path d="M24 7 41 15.5 24 24 7 15.5Z"/>'],
+             ["s", '<path d="M7 23.5 24 32l17-8.5"/>', [0, 20, 48, 14], 0, -8],
+             ["s", '<path d="M7 31.5 24 40l17-8.5"/>', [0, 28, 48, 14], 0, -8]],
+    // a circle, then its right half fills in from behind the centre line
+    contrast: [["d", '<circle cx="24" cy="24" r="17"/>'],
+               ["s", '<path class="solid" d="M24 7a17 17 0 0 1 0 34Z"/>', [24, 0, 24, 48], -17, 0]],
+    // a globe: outline, meridian, then the equator stops short of the meridian
+    globe: [["d", '<circle cx="24" cy="24" r="17"/>'], ["d", '<ellipse cx="24" cy="24" rx="7.5" ry="17"/>'],
+            ["d", '<path d="M7 24h7M34 24h7"/>']],
+    error: [["d", '<path d="M24 7 42 39H6Z"/>'], ["d", '<path d="M24 18v10"/>'], ["d", '<path d="M24 33.5v.5"/>']],
+    // a cross in a circle: the second stroke passes behind the first
+    cross: [["d", '<circle cx="24" cy="24" r="17"/>'], ["d", '<path d="M17.5 17.5l13 13"/>'],
+            ["d", '<path d="M30.5 17.5 26 22M22 26l-4.5 4.5"/>']],
+    clock: [["d", '<circle cx="24" cy="24" r="17"/>'], ["d", '<path d="M24 14v10l7 4"/>']],
+    bolt: [["d", '<path d="M27 5 12 27h11l-3 16 16-23H25Z"/>']],
+    book: [["d", '<path d="M24 12c-4-3-10-4-17-3v28c7-1 13 0 17 3"/>'],
+           ["d", '<path d="M24 12c4-3 10-4 17-3v28c-7-1-13 0-17 3"/>']],
+    // a mouse with a slash in front of it (the mouse outline stops short of it)
+    mouseoff: [["d", '<path d="M16.39 13.54A8 8 0 0 1 32 16v12a8 8 0 0 1-.05.89"/>'],
+               ["d", '<path d="M29.93 33.37A8 8 0 0 1 16 28v-9.5"/>'], ["d", '<path d="M24 12.5v4"/>'],
+               ["d", '<path d="M9.5 9.5l29 29"/>']],
+    // an arrow jumping over a short bar
+    skip: [["d", '<path d="M24 26v14"/>'], ["d", '<path d="M7 38C9 24 16 17 24 17s15 7 17 19"/>'],
+           ["d", '<path d="m36 32 5 4.5 3.5-5.5"/>']],
+    shield: [["d", '<path d="M24 6 39 11.5v11c0 9.5-6.5 16-15 19.5C15.5 38.5 9 32 9 22.5v-11Z"/>'],
+             ["d", '<path d="m17.5 24 4.5 4.5 9-9.5"/>']],
+    gauge: [["d", '<path d="M8 33a16 16 0 0 1 32 0"/>'], ["d", '<path d="M24 33l7-9"/>'], ["d", '<path d="M19 39.5h10"/>']],
+    ruler: [["d", '<rect x="4" y="17" width="40" height="14" rx="2"/>'],
+            ["s", '<path d="M10 17v5M16 17v3.5M22 17v5M28 17v3.5M34 17v5M40 17v3.5"/>', [4, 17, 40, 14], 0, -6]],
+    // a contract: page, two lines, then a signature
+    contract: [["d", '<rect x="9" y="5" width="30" height="38" rx="3"/>'], ["d", '<path d="M15 13h18"/>'],
+               ["d", '<path d="M15 20h18"/>'], ["d", '<path d="M15 33c2-3.5 4-3.5 5 0s3 3.5 5 0 3-3.5 4 0"/>']],
+    play: [["d", '<path d="M17 11.5v25l19.5-12.5Z"/>']],
+    // a pinch: two fingertips, then each one's arrow slides outward
+    pinch: [["d", '<circle cx="19" cy="29" r="3.5"/>'], ["d", '<circle cx="29" cy="19" r="3.5"/>'],
+            ["s", '<path d="M15.5 32.5 8 40M8 34v6h6"/>', [0, 33.4, 48, 14.6], 0, -10],
+            ["s", '<path d="M32.5 15.5 40 8M34 8h6v6"/>', [0, 0, 48, 14.6], 0, 10]]
   };
   var clipCount = 0;
   // fill an <svg data-icon="name"> with its parts (once)
@@ -434,7 +489,55 @@
     }
   }
 
+  /* ---- Video 2 helpers ------------------------------------------------------
+     box(el): where an element sits, as [x, y, w, h] inside the box the
+       highlight lives in (its offsetParent chain up to `upto`, default the
+       nearest #root). Reads layout only, so transforms don't throw it off.
+       Give highlight targets a fixed width and height in CSS.
+     buildAll(scope): fill every <svg class="f-icon"> in a scene, so icons that
+       arrive with their row (not built part by part) still show; and mark
+       every mask as a deliberate clip for the layout check.
+     clear(tl, scope, at): the scene's exit, one move for everything: text in a
+       mask sinks behind its edge, fields (.v-field, .v-grow-y) shrink down,
+       lines (.v-grow-x) shrink away to the right. Mark anything to leave alone
+       with data-stay.                                                        */
+  function box(el, upto) {
+    if (typeof el === "string") el = document.querySelector(el);
+    var x = 0, y = 0, e = el;
+    var stop = upto || (el.closest("[data-composition-id]") || document.body);
+    while (e && e !== stop) {
+      x += e.offsetLeft; y += e.offsetTop;
+      e = e.offsetParent;
+    }
+    return [x, y, el.offsetWidth, el.offsetHeight];
+  }
+  function buildAll(scope) {
+    var root = typeof scope === "string" ? document.querySelector(scope) : scope;
+    root.querySelectorAll("svg.f-icon[data-icon]").forEach(buildIcon);
+    // a mask hides its text on purpose (text waits below its edge), so tell
+    // the layout check that overflow inside a mask is intended
+    root.querySelectorAll(".f-mask").forEach(function (m) {
+      m.setAttribute("data-layout-allow-overflow", "");
+    });
+  }
+  function clear(tl, scope, at) {
+    var root = typeof scope === "string" ? document.querySelector(scope) : scope;
+    function q(s) {
+      return Array.prototype.filter.call(root.querySelectorAll(s), function (e) {
+        return !e.hasAttribute("data-stay");
+      });
+    }
+    var text = q(".f-mask > *");
+    if (text.length) tl.to(text, { yPercent: HIDE, duration: D, ease: EASE }, at);
+    var fy = q(".v-field, .v-grow-y");
+    if (fy.length) tl.to(fy, { scaleY: 0, transformOrigin: "50% 100%", duration: D, ease: EASE }, at);
+    var fx = q(".v-grow-x");
+    if (fx.length) tl.to(fx, { scaleX: 0, transformOrigin: "100% 50%", duration: D, ease: EASE }, at);
+    return at + D;
+  }
+
   window.ADA = {
+    box: box, buildAll: buildAll, clear: clear,
     D: D, EASE: EASE,
     clipLength: clipLength, clipStart: clipStart, clipEnd: clipEnd,
     focusWindow: focusWindow, followFocus: followFocus, glide: glide,

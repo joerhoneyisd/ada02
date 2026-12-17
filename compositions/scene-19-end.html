@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s19-end"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 19 "End Card" (narration: EL_Megan - scene 19.mp3).
+         Video 1's end card: the County seal slides in; the thank-you rises line
+         by line, then the series line. Holds to the end of the video (no exit). -->
+    <img id="s19-seal" src="assets/images/laco-seal.webp" alt="Seal of the County of Los Angeles" data-hold />
+    <div class="f-end f-mask" style="top: 280px"><span id="s19-l1" data-hold>Thank you for helping make</span></div>
+    <div class="f-end f-mask" style="top: 374px"><span id="s19-l2" data-hold>Los Angeles County</span></div>
+    <div class="f-end f-mask" style="top: 468px"><span id="s19-l3" data-hold>accessible to everyone.</span></div>
+    <div class="f-end-sub f-mask"><span id="s19-sub" data-hold>ADA Digital Accessibility Series</span></div>
+    <div class="f-end-sub f-mask" style="top: 666px"><span id="s19-sub2" data-hold>Video 2: Understanding WCAG 2.1 in Plain Language</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+    A.buildAll('[data-composition-id="s19-end"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- The seal slides in from the left edge --------------------------------
+    A.arrive(tl, "#s19-seal", 0, { x: -420 });
+    // ---- "Thank you for helping make Los Angeles County accessible to everyone."
+    A.rise(tl, "#s19-l1", 0.4);
+    A.rise(tl, "#s19-l2", 1.2);
+    A.rise(tl, "#s19-l3", 2.48);
+    A.rise(tl, "#s19-sub", 4.0);
+    A.rise(tl, "#s19-sub2", 4.3);
+    // the last frame of the video: everything stays (data-hold)
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s19-end"] = tl;
+    tl.seek(0);
+  </script>
+</template>

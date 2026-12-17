@@ -1,0 +1,144 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s4-wcag"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 4 "What Is WCAG?" (narration: EL_Megan - scene 4.mp3).
+         W, C, A, G stand in a column and each word slides out beside its
+         letter; "Published by the W3C"; a timeline from 2.0 to 2.1 with the
+         three things 2.1 added. Then the shared yardstick, and three people
+         who all measure with it. -->
+    <div class="v-title f-mask"><span id="s4-title">What is WCAG?</span></div>
+    <div class="s4-letter f-mask" style="top: 260px"><span>W</span></div>
+    <div class="s4-letter f-mask" style="top: 350px"><span>C</span></div>
+    <div class="s4-letter f-mask" style="top: 440px"><span>A</span></div>
+    <div class="s4-letter f-mask" style="top: 530px"><span>G</span></div>
+    <div class="s4-word f-mask" style="top: 260px"><span id="s4-w1">Web</span></div>
+    <div class="s4-word f-mask" style="top: 350px"><span id="s4-w2">Content</span></div>
+    <div class="s4-word f-mask" style="top: 440px"><span id="s4-w3">Accessibility</span></div>
+    <div class="s4-word f-mask" style="top: 530px"><span id="s4-w4">Guidelines</span></div>
+    <div class="v-line v-row f-mask" style="top: 660px; left: 150px"><span id="s4-w3c"><svg class="f-icon" data-icon="globe"></svg>Published by the W3C</span></div>
+    <div class="v-label f-mask" style="top: 726px; left: 214px"><span id="s4-w3c-d">World Wide Web Consortium</span></div>
+    <div class="v-label f-mask" style="top: 772px; left: 214px"><span id="s4-w3c-e">Sets the standards the web runs on</span></div>
+
+    <!-- timeline: 2.0 (2008) to 2.1 (2018) -->
+    <div class="s4-ver f-mask" style="left: 1010px"><span id="s4-v20">2.0</span></div>
+    <div class="s4-ver f-mask" style="left: 1660px"><span id="s4-v21">2.1</span></div>
+    <div id="s4-line" class="v-grow-x" style="position: absolute; top: 334px; left: 1010px; width: 760px; height: 5px; border-radius: 3px; background: var(--f-focus)"></div>
+    <div class="v-label f-mask" style="top: 356px; left: 1010px"><span id="s4-y08">2008</span></div>
+    <div class="v-label f-mask" style="top: 356px; left: 1680px"><span id="s4-y18">2018</span></div>
+    <div class="v-label f-mask" style="top: 440px; left: 1034px"><span id="s4-added">Added in 2.1</span></div>
+    <div id="s4-g1" class="f-glider"></div>
+    <div id="s4-c1" class="v-target v-fill s4-chip" style="top: 496px"><div class="f-mask"><span><svg class="f-icon" data-icon="phone"></svg>Mobile devices</span></div></div>
+    <div id="s4-c2" class="v-target v-fill s4-chip" style="top: 588px"><div class="f-mask"><span><svg class="f-icon" data-icon="magnifier"></svg>Low vision</span></div></div>
+    <div id="s4-c3" class="v-target v-fill s4-chip" style="top: 680px"><div class="f-mask"><span><svg class="f-icon" data-icon="bulb"></svg>Cognitive and learning</span></div></div>
+
+    <!-- the shared yardstick -->
+    <div class="v-title f-mask"><span id="s4-title2">A shared yardstick</span></div>
+    <div id="s4-ruler" class="v-grow-x" style="position: absolute; top: 300px; left: 150px; width: 1620px; height: 120px; border-radius: var(--radius-card); background: var(--f-card)"></div>
+    <div id="s4-ticks" class="v-grow-x"></div>
+    <div class="v-label f-mask" style="top: 370px; left: 190px"><span id="s4-rl">The same list of testable requirements</span></div>
+    <div class="v-line f-mask" style="top: 452px; left: 150px"><span id="s4-same">Everyone measures against the same list</span></div>
+    <div id="s4-who-bg1" class="v-field" style="top: 560px; left: 150px; width: 500px; height: 230px"></div>
+    <div id="s4-who-bg2" class="v-field" style="top: 560px; left: 710px; width: 500px; height: 230px"></div>
+    <div id="s4-who-bg3" class="v-field" style="top: 560px; left: 1270px; width: 500px; height: 230px"></div>
+    <div id="s4-g2" class="f-glider f-glider-card"></div>
+    <div id="s4-p1" class="v-target s4-who" style="left: 150px">
+      <div class="f-mask"><svg class="f-icon" data-icon="code"></svg></div>
+      <div class="s4-who-n f-mask"><span>A developer</span></div>
+      <div class="s4-who-d f-mask"><span>builds the page</span></div>
+    </div>
+    <div id="s4-p2" class="v-target s4-who" style="left: 710px">
+      <div class="f-mask"><svg class="f-icon" data-icon="clipboard"></svg></div>
+      <div class="s4-who-n f-mask"><span>An auditor</span></div>
+      <div class="s4-who-d f-mask"><span>checks the page</span></div>
+    </div>
+    <div id="s4-p3" class="v-target s4-who" style="left: 1270px">
+      <div class="f-mask"><svg class="f-icon" data-icon="house"></svg></div>
+      <div class="s4-who-n f-mask"><span>A resident</span></div>
+      <div class="s4-who-d f-mask"><span>reports a problem</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s4-wcag", 40); // fallback = length when written
+    const OUT = Math.max(38.6, DUR - A.D); // never before "...reporting a problem."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => document.querySelectorAll(s);
+    A.buildAll('[data-composition-id="s4-wcag"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "W-C-A-G stands for the Web Content Accessibility Guidelines." ----
+    A.rise(tl, "#s4-title", 0);
+    $$(".s4-letter > span").forEach(function (l, i) { A.rise(tl, l, 0.6 + i * 0.15); });
+    A.slideOut(tl, "#s4-w1", 2.32);
+    A.slideOut(tl, "#s4-w2", 2.64);
+    A.slideOut(tl, "#s4-w3", 3.12);
+    A.slideOut(tl, "#s4-w4", 3.92);
+    // ---- "It's published by the World Wide Web Consortium..." --------------
+    A.rise(tl, "#s4-w3c", 5.04);
+    A.assemble(tl, $("#s4-w3c .f-icon"), 5.4);
+    A.rise(tl, "#s4-w3c-d", 5.68);
+    A.rise(tl, "#s4-w3c-e", 8.64); // "...the group that sets the standards the web runs on"
+
+    // ---- "Version two point one was released in two thousand eighteen.
+    //       It builds on the earlier version, two point zero..." ------------
+    A.rise(tl, "#s4-v20", 10.88);
+    A.rise(tl, "#s4-y08", 11.1);
+    A.growX(tl, "#s4-line", 11.36);
+    A.rise(tl, "#s4-v21", 11.9);
+    A.rise(tl, "#s4-y18", 12.96);
+    // ---- "...and adds requirements for mobile devices, for people with low
+    //       vision, and for people with cognitive and learning disabilities."
+    A.rise(tl, "#s4-added", 17.12);
+    const ADDS = [["#s4-c1", 18.24], ["#s4-c2", 19.92], ["#s4-c3", 21.6]];
+    A.hops(tl, "#s4-g1", ADDS.map(function (c) {
+      const el = $(c[0]);
+      A.rise(tl, el.querySelector(".f-mask > span"), c[1]);
+      A.assemble(tl, el.querySelector(".f-icon"), c[1] + 0.3);
+      return { at: c[1] + 0.2, el: el, rect: A.box(el) };
+    }), 23.0);
+
+    // ---- "Think of W-C-A-G as a shared yardstick." --------------------------
+    const first = ["#s4-title", "#s4-w3c", "#s4-w3c-d", "#s4-w3c-e", "#s4-v20", "#s4-v21", "#s4-y08", "#s4-y18", "#s4-added",
+      "#s4-w1", "#s4-w2", "#s4-w3", "#s4-w4"];
+    A.sink(tl, first.concat(Array.from($$(".s4-letter > span, .s4-chip .f-mask > span"))), 23.5);
+    A.shrinkX(tl, "#s4-line", 23.5);
+    A.rise(tl, "#s4-title2", 24.4);
+    A.growX(tl, "#s4-ruler", 25.92);
+    A.growX(tl, "#s4-ticks", 26.42);
+    // ---- "...everyone measures against the same list of testable
+    //       requirements..." ---------------------------------------------
+    A.rise(tl, "#s4-same", 30.88);
+    A.rise(tl, "#s4-rl", 32.96);
+    // ---- "...whether you're a developer, an auditor, or a resident
+    //       reporting a problem." -------------------------------------------
+    A.growY(tl, ["#s4-who-bg1", "#s4-who-bg2", "#s4-who-bg3"], 33.9);
+    const WHO = [["#s4-p1", 35.04], ["#s4-p2", 35.84], ["#s4-p3", 36.88]];
+    A.hops(tl, "#s4-g2", WHO.map(function (w) {
+      const el = $(w[0]);
+      A.rise(tl, el.querySelectorAll(".f-mask > span"), w[1]);
+      A.assemble(tl, el.querySelector(".f-icon"), w[1] + 0.1);
+      return { at: w[1], el: el, rect: A.box(el) };
+    }), OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s4-wcag"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s4-wcag"] = tl;
+    tl.seek(0);
+  </script>
+</template>

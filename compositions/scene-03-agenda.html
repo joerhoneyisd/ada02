@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s3-agenda"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 3 "What We'll Cover" (narration: EL_Megan - scene 3.mp3).
+         Video 1's roadmap: six rows in two columns; each rises as it is named
+         and the highlight moves to it, like keyboard focus. -->
+    <div class="v-title f-mask"><span id="s3-title">In this video</span></div>
+    <div id="s3-glider" class="f-glider"></div>
+    <div id="s3-i1" class="v-target v-fill s3-item" style="top: 270px; left: 126px"><div class="f-mask"><span><svg class="f-icon" data-icon="book"></svg><b>1</b>What WCAG is, and who writes it</span></div></div>
+    <div id="s3-i2" class="v-target v-fill s3-item" style="top: 435px; left: 126px"><div class="f-mask"><span><svg class="f-icon" data-icon="layers"></svg><b>2</b>The levels the County requires</span></div></div>
+    <div id="s3-i3" class="v-target v-fill s3-item" style="top: 600px; left: 126px"><div class="f-mask"><span><svg class="f-icon" data-icon="grid"></svg><b>3</b>The four principles</span></div></div>
+    <div id="s3-i4" class="v-target v-fill s3-item" style="top: 270px; left: 976px"><div class="f-mask"><span><svg class="f-icon" data-icon="checklist"></svg><b>4</b>A quick self-check</span></div></div>
+    <div id="s3-i5" class="v-target v-fill s3-item" style="top: 435px; left: 976px"><div class="f-mask"><span><svg class="f-icon" data-icon="gauge"></svg><b>5</b>How compliance is tested</span></div></div>
+    <div id="s3-i6" class="v-target v-fill s3-item" style="top: 600px; left: 976px"><div class="f-mask"><span><svg class="f-icon" data-icon="people"></svg><b>6</b>Where to go next for your role</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s3-agenda", 19.5); // fallback = length when written
+    const OUT = Math.max(17.9, DUR - A.D); // never before "...for your role."
+    const $ = (s) => document.querySelector(s);
+    A.buildAll('[data-composition-id="s3-agenda"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // "Here's what we'll cover."
+    A.rise(tl, "#s3-title", 0);
+    // each row rises on its words, then its icon builds and focus lands on it
+    const ROWS = [1.44, 5.2, 8.24, 11.2, 13.52, 15.52];
+    const steps = ROWS.map(function (t, i) {
+      const row = $("#s3-i" + (i + 1));
+      A.rise(tl, row.querySelector(".f-mask > span"), t);
+      A.assemble(tl, row.querySelector(".f-icon"), t + 0.4);
+      return { at: t + 0.3, el: row, rect: A.box(row) };
+    });
+    A.hops(tl, "#s3-glider", steps, OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s3-agenda"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s3-agenda"] = tl;
+    tl.seek(0);
+  </script>
+</template>

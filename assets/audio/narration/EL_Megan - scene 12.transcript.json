@@ -1,0 +1,836 @@
+{
+ "audio": "EL_Megan - scene 12.mp3",
+ "language": "en",
+ "words": [
+  {
+   "text": "Third,",
+   "start": 0,
+   "end": 0.56
+  },
+  {
+   "text": "understandable.",
+   "start": 0.8,
+   "end": 1.92
+  },
+  {
+   "text": "People",
+   "start": 2.16,
+   "end": 2.56
+  },
+  {
+   "text": "have",
+   "start": 2.56,
+   "end": 2.8
+  },
+  {
+   "text": "to",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "text": "be",
+   "start": 2.96,
+   "end": 3.04
+  },
+  {
+   "text": "able",
+   "start": 3.04,
+   "end": 3.28
+  },
+  {
+   "text": "to",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "text": "read",
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "text": "the",
+   "start": 3.76,
+   "end": 3.92
+  },
+  {
+   "text": "content,",
+   "start": 3.92,
+   "end": 4.4
+  },
+  {
+   "text": "make",
+   "start": 4.56,
+   "end": 4.8
+  },
+  {
+   "text": "sense",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "text": "of",
+   "start": 5.04,
+   "end": 5.2
+  },
+  {
+   "text": "it,",
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "text": "and",
+   "start": 5.44,
+   "end": 5.68
+  },
+  {
+   "text": "predict",
+   "start": 5.68,
+   "end": 6.08
+  },
+  {
+   "text": "how",
+   "start": 6.08,
+   "end": 6.32
+  },
+  {
+   "text": "a",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "text": "page",
+   "start": 6.4,
+   "end": 6.72
+  },
+  {
+   "text": "will",
+   "start": 6.72,
+   "end": 6.88
+  },
+  {
+   "text": "behave.",
+   "start": 6.88,
+   "end": 7.68
+  },
+  {
+   "text": "That",
+   "start": 7.68,
+   "end": 7.92
+  },
+  {
+   "text": "starts",
+   "start": 7.92,
+   "end": 8.4
+  },
+  {
+   "text": "with",
+   "start": 8.4,
+   "end": 8.64
+  },
+  {
+   "text": "language.",
+   "start": 8.64,
+   "end": 9.52
+  },
+  {
+   "text": "Each",
+   "start": 9.52,
+   "end": 9.84
+  },
+  {
+   "text": "page",
+   "start": 9.84,
+   "end": 10.16
+  },
+  {
+   "text": "declares",
+   "start": 10.16,
+   "end": 10.8
+  },
+  {
+   "text": "its",
+   "start": 10.8,
+   "end": 10.96
+  },
+  {
+   "text": "language",
+   "start": 10.96,
+   "end": 11.36
+  },
+  {
+   "text": "in",
+   "start": 11.36,
+   "end": 11.52
+  },
+  {
+   "text": "its",
+   "start": 11.52,
+   "end": 11.68
+  },
+  {
+   "text": "code,",
+   "start": 11.68,
+   "end": 12.08
+  },
+  {
+   "text": "so",
+   "start": 12.08,
+   "end": 12.32
+  },
+  {
+   "text": "screen",
+   "start": 12.32,
+   "end": 12.64
+  },
+  {
+   "text": "readers",
+   "start": 12.64,
+   "end": 13.12
+  },
+  {
+   "text": "pronounce",
+   "start": 13.12,
+   "end": 13.6
+  },
+  {
+   "text": "the",
+   "start": 13.6,
+   "end": 13.68
+  },
+  {
+   "text": "words",
+   "start": 13.68,
+   "end": 14
+  },
+  {
+   "text": "correctly.",
+   "start": 14,
+   "end": 14.88
+  },
+  {
+   "text": "Clear,",
+   "start": 14.88,
+   "end": 15.44
+  },
+  {
+   "text": "plain",
+   "start": 15.44,
+   "end": 15.92
+  },
+  {
+   "text": "writing",
+   "start": 15.92,
+   "end": 16.4
+  },
+  {
+   "text": "helps",
+   "start": 16.4,
+   "end": 16.8
+  },
+  {
+   "text": "everyone,",
+   "start": 16.8,
+   "end": 17.28
+  },
+  {
+   "text": "and",
+   "start": 17.28,
+   "end": 17.52
+  },
+  {
+   "text": "at",
+   "start": 17.52,
+   "end": 17.68
+  },
+  {
+   "text": "the",
+   "start": 17.68,
+   "end": 17.76
+  },
+  {
+   "text": "highest",
+   "start": 17.76,
+   "end": 18.16
+  },
+  {
+   "text": "level,",
+   "start": 18.16,
+   "end": 18.56
+  },
+  {
+   "text": "it's",
+   "start": 18.56,
+   "end": 18.88
+  },
+  {
+   "text": "part",
+   "start": 18.88,
+   "end": 19.04
+  },
+  {
+   "text": "of",
+   "start": 19.04,
+   "end": 19.12
+  },
+  {
+   "text": "the",
+   "start": 19.12,
+   "end": 19.28
+  },
+  {
+   "text": "standard.",
+   "start": 19.28,
+   "end": 20.08
+  },
+  {
+   "text": "Navigation",
+   "start": 20.08,
+   "end": 20.8
+  },
+  {
+   "text": "and",
+   "start": 20.8,
+   "end": 21.04
+  },
+  {
+   "text": "behavior",
+   "start": 21.04,
+   "end": 21.68
+  },
+  {
+   "text": "should",
+   "start": 21.68,
+   "end": 21.92
+  },
+  {
+   "text": "be",
+   "start": 21.92,
+   "end": 22.08
+  },
+  {
+   "text": "predictable.",
+   "start": 22.08,
+   "end": 23.04
+  },
+  {
+   "text": "Menus",
+   "start": 23.04,
+   "end": 23.6
+  },
+  {
+   "text": "appear",
+   "start": 23.6,
+   "end": 23.92
+  },
+  {
+   "text": "in",
+   "start": 23.92,
+   "end": 24.08
+  },
+  {
+   "text": "the",
+   "start": 24.08,
+   "end": 24.16
+  },
+  {
+   "text": "same",
+   "start": 24.16,
+   "end": 24.48
+  },
+  {
+   "text": "place",
+   "start": 24.48,
+   "end": 24.72
+  },
+  {
+   "text": "on",
+   "start": 24.88,
+   "end": 25.04
+  },
+  {
+   "text": "every",
+   "start": 25.04,
+   "end": 25.44
+  },
+  {
+   "text": "page.",
+   "start": 25.44,
+   "end": 26
+  },
+  {
+   "text": "Nothing",
+   "start": 26,
+   "end": 26.48
+  },
+  {
+   "text": "unexpected",
+   "start": 26.48,
+   "end": 27.2
+  },
+  {
+   "text": "happens",
+   "start": 27.2,
+   "end": 27.6
+  },
+  {
+   "text": "when",
+   "start": 27.6,
+   "end": 27.84
+  },
+  {
+   "text": "someone",
+   "start": 27.84,
+   "end": 28.16
+  },
+  {
+   "text": "simply",
+   "start": 28.16,
+   "end": 28.48
+  },
+  {
+   "text": "tabs",
+   "start": 28.48,
+   "end": 28.96
+  },
+  {
+   "text": "to",
+   "start": 28.96,
+   "end": 29.2
+  },
+  {
+   "text": "a",
+   "start": 29.2,
+   "end": 29.28
+  },
+  {
+   "text": "field",
+   "start": 29.28,
+   "end": 29.6
+  },
+  {
+   "text": "or",
+   "start": 29.6,
+   "end": 29.76
+  },
+  {
+   "text": "selects",
+   "start": 29.76,
+   "end": 30.24
+  },
+  {
+   "text": "an",
+   "start": 30.24,
+   "end": 30.4
+  },
+  {
+   "text": "option,",
+   "start": 30.4,
+   "end": 30.88
+  },
+  {
+   "text": "like",
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "text": "a",
+   "start": 31.12,
+   "end": 31.2
+  },
+  {
+   "text": "form",
+   "start": 31.2,
+   "end": 31.44
+  },
+  {
+   "text": "submitting",
+   "start": 31.6,
+   "end": 32.08
+  },
+  {
+   "text": "itself",
+   "start": 32.08,
+   "end": 32.4
+  },
+  {
+   "text": "or",
+   "start": 32.48,
+   "end": 32.64
+  },
+  {
+   "text": "a",
+   "start": 32.64,
+   "end": 32.8
+  },
+  {
+   "text": "new",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "text": "window",
+   "start": 33.04,
+   "end": 33.44
+  },
+  {
+   "text": "opening",
+   "start": 33.44,
+   "end": 33.84
+  },
+  {
+   "text": "without",
+   "start": 33.84,
+   "end": 34.16
+  },
+  {
+   "text": "warning.",
+   "start": 34.16,
+   "end": 34.96
+  },
+  {
+   "text": "And",
+   "start": 34.96,
+   "end": 35.2
+  },
+  {
+   "text": "forms",
+   "start": 35.2,
+   "end": 35.84
+  },
+  {
+   "text": "need",
+   "start": 35.84,
+   "end": 36.08
+  },
+  {
+   "text": "to",
+   "start": 36.08,
+   "end": 36.24
+  },
+  {
+   "text": "help.",
+   "start": 36.24,
+   "end": 36.88
+  },
+  {
+   "text": "Every",
+   "start": 36.88,
+   "end": 37.28
+  },
+  {
+   "text": "field",
+   "start": 37.28,
+   "end": 37.68
+  },
+  {
+   "text": "needs",
+   "start": 37.68,
+   "end": 37.92
+  },
+  {
+   "text": "a",
+   "start": 37.92,
+   "end": 38.08
+  },
+  {
+   "text": "visible",
+   "start": 38.08,
+   "end": 38.56
+  },
+  {
+   "text": "label.",
+   "start": 38.56,
+   "end": 39.2
+  },
+  {
+   "text": "When",
+   "start": 39.2,
+   "end": 39.52
+  },
+  {
+   "text": "someone",
+   "start": 39.52,
+   "end": 39.84
+  },
+  {
+   "text": "makes",
+   "start": 39.84,
+   "end": 40.08
+  },
+  {
+   "text": "a",
+   "start": 40.08,
+   "end": 40.16
+  },
+  {
+   "text": "mistake,",
+   "start": 40.16,
+   "end": 40.8
+  },
+  {
+   "text": "the",
+   "start": 40.8,
+   "end": 40.96
+  },
+  {
+   "text": "error",
+   "start": 40.96,
+   "end": 41.36
+  },
+  {
+   "text": "has",
+   "start": 41.36,
+   "end": 41.52
+  },
+  {
+   "text": "to",
+   "start": 41.52,
+   "end": 41.68
+  },
+  {
+   "text": "be",
+   "start": 41.68,
+   "end": 41.84
+  },
+  {
+   "text": "identified",
+   "start": 41.84,
+   "end": 42.4
+  },
+  {
+   "text": "in",
+   "start": 42.4,
+   "end": 42.64
+  },
+  {
+   "text": "text,",
+   "start": 42.64,
+   "end": 43.2
+  },
+  {
+   "text": "say",
+   "start": 43.2,
+   "end": 43.52
+  },
+  {
+   "text": "what",
+   "start": 43.52,
+   "end": 43.68
+  },
+  {
+   "text": "went",
+   "start": 43.68,
+   "end": 43.92
+  },
+  {
+   "text": "wrong,",
+   "start": 43.92,
+   "end": 44.32
+  },
+  {
+   "text": "and",
+   "start": 44.32,
+   "end": 44.48
+  },
+  {
+   "text": "suggest",
+   "start": 44.48,
+   "end": 44.96
+  },
+  {
+   "text": "how",
+   "start": 44.96,
+   "end": 45.12
+  },
+  {
+   "text": "to",
+   "start": 45.12,
+   "end": 45.28
+  },
+  {
+   "text": "fix",
+   "start": 45.28,
+   "end": 45.52
+  },
+  {
+   "text": "it.",
+   "start": 45.52,
+   "end": 46
+  },
+  {
+   "text": "Invalid",
+   "start": 46,
+   "end": 46.8
+  },
+  {
+   "text": "input",
+   "start": 46.8,
+   "end": 47.28
+  },
+  {
+   "text": "doesn't",
+   "start": 47.28,
+   "end": 47.68
+  },
+  {
+   "text": "meet",
+   "start": 47.68,
+   "end": 47.92
+  },
+  {
+   "text": "that",
+   "start": 47.92,
+   "end": 48.16
+  },
+  {
+   "text": "test.",
+   "start": 48.16,
+   "end": 48.8
+  },
+  {
+   "text": "Enter",
+   "start": 48.8,
+   "end": 49.2
+  },
+  {
+   "text": "the",
+   "start": 49.2,
+   "end": 49.36
+  },
+  {
+   "text": "date",
+   "start": 49.36,
+   "end": 49.68
+  },
+  {
+   "text": "as",
+   "start": 49.68,
+   "end": 49.92
+  },
+  {
+   "text": "month,",
+   "start": 49.92,
+   "end": 50.4
+  },
+  {
+   "text": "day,",
+   "start": 50.4,
+   "end": 50.72
+  },
+  {
+   "text": "year",
+   "start": 50.88,
+   "end": 51.28
+  },
+  {
+   "text": "does.",
+   "start": 51.44,
+   "end": 52.24
+  },
+  {
+   "text": "For",
+   "start": 52.24,
+   "end": 52.48
+  },
+  {
+   "text": "forms",
+   "start": 52.48,
+   "end": 52.96
+  },
+  {
+   "text": "involving",
+   "start": 52.96,
+   "end": 53.52
+  },
+  {
+   "text": "legal",
+   "start": 53.52,
+   "end": 53.92
+  },
+  {
+   "text": "or",
+   "start": 53.92,
+   "end": 54.08
+  },
+  {
+   "text": "financial",
+   "start": 54.08,
+   "end": 54.56
+  },
+  {
+   "text": "commitments,",
+   "start": 54.56,
+   "end": 55.44
+  },
+  {
+   "text": "people",
+   "start": 55.44,
+   "end": 55.76
+  },
+  {
+   "text": "also",
+   "start": 55.76,
+   "end": 56
+  },
+  {
+   "text": "need",
+   "start": 56,
+   "end": 56.24
+  },
+  {
+   "text": "a",
+   "start": 56.24,
+   "end": 56.4
+  },
+  {
+   "text": "chance",
+   "start": 56.4,
+   "end": 56.64
+  },
+  {
+   "text": "to",
+   "start": 56.64,
+   "end": 56.88
+  },
+  {
+   "text": "review",
+   "start": 56.88,
+   "end": 57.28
+  },
+  {
+   "text": "and",
+   "start": 57.28,
+   "end": 57.44
+  },
+  {
+   "text": "correct",
+   "start": 57.44,
+   "end": 57.92
+  },
+  {
+   "text": "their",
+   "start": 57.92,
+   "end": 58.08
+  },
+  {
+   "text": "answers",
+   "start": 58.08,
+   "end": 58.56
+  },
+  {
+   "text": "before",
+   "start": 58.56,
+   "end": 58.88
+  },
+  {
+   "text": "they",
+   "start": 58.88,
+   "end": 59.12
+  },
+  {
+   "text": "submit.",
+   "start": 59.12,
+   "end": 59.6
+  }
+ ]
+}

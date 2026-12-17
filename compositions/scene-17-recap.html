@@ -1,0 +1,87 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s17-recap"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 17 "Recap" (narration: EL_Megan - scene 17.mp3). Left: WCAG
+         2.1, the yardstick, the three levels in miniature with A + AA marked
+         (50). Right: the four principles, each lit as it is named with its
+         one-line meaning; on "Keep those four words in mind" the highlight
+         spreads under all four, and holds. -->
+    <div class="v-title f-mask"><span id="s17-title">Recap</span></div>
+    <div class="v-big f-mask" style="top: 240px; left: 150px; font-size: 80px"><span id="s17-wcag">WCAG 2.1</span></div>
+    <div class="v-line v-row f-mask" style="top: 350px; left: 150px"><span id="s17-yard"><svg class="f-icon" data-icon="ruler"></svg>The shared yardstick</span></div>
+    <div id="s17-aaa" class="s5-lvl v-grow-y" style="top: 440px; left: 150px; width: 700px; height: 330px; background: rgba(255, 255, 255, 0.35)"></div>
+    <div id="s17-aa" class="s5-lvl v-grow-y" style="top: 500px; left: 190px; width: 620px; height: 250px; background: rgba(255, 255, 255, 0.6)"></div>
+    <div id="s17-a" class="s5-lvl v-grow-y" style="top: 560px; left: 230px; width: 540px; height: 170px; background: rgba(255, 255, 255, 0.92)"></div>
+    <div id="s17-bar" class="v-grow-y" style="position: absolute; top: 500px; left: 168px; width: 8px; height: 250px; border-radius: 3px; background: var(--f-focus)"></div>
+    <div class="v-line f-mask" style="top: 450px; left: 174px; font-size: var(--text-say)"><span id="s17-l3">Level AAA</span></div>
+    <div class="v-line f-mask" style="top: 510px; left: 214px; font-size: var(--text-say)"><span id="s17-l2"><b>Level AA</b></span></div>
+    <div class="v-line f-mask" style="top: 570px; left: 254px; font-size: var(--text-say)"><span id="s17-l1"><b>Level A</b></span></div>
+    <div class="s5-fifty f-mask" style="top: 600px; left: 560px; font-size: 110px"><span id="s17-50">50</span></div>
+    <div class="v-line f-mask" style="top: 790px; left: 150px"><span id="s17-req"><b>Required: 50 testable requirements</b></span></div>
+
+    <div id="s17-g" class="f-glider"></div>
+    <div id="s17-r1" class="v-target s17-row" style="top: 240px"><div class="s17-k f-mask"><span>P</span></div><div class="s17-w f-mask"><span>Perceivable</span></div><div class="s17-d f-mask"><span>People can take in the information</span></div></div>
+    <div id="s17-r2" class="v-target s17-row" style="top: 372px"><div class="s17-k f-mask"><span>O</span></div><div class="s17-w f-mask"><span>Operable</span></div><div class="s17-d f-mask"><span>Every function, with or without a mouse</span></div></div>
+    <div id="s17-r3" class="v-target s17-row" style="top: 504px"><div class="s17-k f-mask"><span>U</span></div><div class="s17-w f-mask"><span>Understandable</span></div><div class="s17-d f-mask"><span>Follow it and predict how it behaves</span></div></div>
+    <div id="s17-r4" class="v-target s17-row" style="top: 636px" data-hold><div class="s17-k f-mask"><span>R</span></div><div class="s17-w f-mask"><span>Robust</span></div><div class="s17-d f-mask"><span>Works with the tools people use</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s17-recap", 38); // fallback = length when written
+    const OUT = Math.max(36.4, DUR - A.D); // never before "...or document."
+    const $ = (s) => document.querySelector(s);
+    A.buildAll('[data-composition-id="s17-recap"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Let's recap. W-C-A-G two-point-one is the shared yardstick for web
+    //       accessibility." -------------------------------------------------
+    A.rise(tl, "#s17-title", 0.4);
+    A.rise(tl, "#s17-wcag", 1.36);
+    A.rise(tl, "#s17-yard", 4.48);
+    A.assemble(tl, $("#s17-yard .f-icon"), 4.8);
+    // ---- "The County requires Level A and Level A-A: fifty testable
+    //       requirements." ----------------------------------------------------
+    A.growY(tl, "#s17-aaa", 7.04);
+    A.growY(tl, "#s17-aa", 7.5);
+    A.growY(tl, "#s17-a", 7.96);
+    A.rise(tl, ["#s17-l3", "#s17-l2", "#s17-l1"], 8.3);
+    A.growY(tl, "#s17-bar", 9.44, "50% 0%");
+    A.rise(tl, "#s17-50", 10.16);
+    A.rise(tl, "#s17-req", 10.64);
+    // ---- "They're organized under four principles." then each one ---------
+    const ROWS = [[14.48, 15.6], [17.6, 18.64], [22.0, 23.2], [26.48, 27.84]];
+    const steps = ROWS.map(function (r, i) {
+      const row = $("#s17-r" + (i + 1));
+      A.rise(tl, row.querySelectorAll(".s17-k > span, .s17-w > span"), r[0]);
+      A.rise(tl, row.querySelector(".s17-d > span"), r[1]);
+      return { at: r[0] + 0.1, el: row, rect: A.box(row) };
+    });
+    // ---- "Keep those four words in mind, and you can evaluate almost any page,
+    //       form, or document." The highlight spreads under all four and holds.
+    const r1 = A.box("#s17-r1"), r4 = A.box("#s17-r4");
+    steps.push({ at: 30.56, el: [$("#s17-r1"), $("#s17-r2"), $("#s17-r3"), $("#s17-r4")],
+      rect: [r1[0], r1[1], r1[2], r4[1] + r4[3] - r1[1]] });
+    A.hops(tl, "#s17-g", steps, OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s17-recap"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s17-recap"] = tl;
+    tl.seek(0);
+  </script>
+</template>

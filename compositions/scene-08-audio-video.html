@@ -1,0 +1,138 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s8-media"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 8 "Perceivable: Audio and Video" (narration: EL_Megan - scene 8.mp3).
+         The POUR rail (its own clip) sits on P. Four cells build in turn, the
+         highlight landing on each one's name: captions on a recorded video;
+         live captions; an audio description track; audio that becomes a
+         transcript. -->
+    <div class="v-title-r f-mask"><span id="s8-title">Audio and video</span></div>
+    <div id="s8-bg1" class="v-field" style="top: 320px; left: 150px; width: 800px; height: 250px"></div>
+    <div id="s8-bg2" class="v-field" style="top: 320px; left: 970px; width: 800px; height: 250px"></div>
+    <div id="s8-bg3" class="v-field" style="top: 590px; left: 150px; width: 800px; height: 250px"></div>
+    <div id="s8-bg4" class="v-field" style="top: 590px; left: 970px; width: 800px; height: 250px"></div>
+    <div id="s8-glider" class="f-glider"></div>
+
+    <!-- 1. captions on a recorded video -->
+    <div id="s8-l1" class="v-target v-cell-l" style="position: absolute; top: 340px; left: 166px">
+      <div class="f-mask"><svg class="f-icon" data-icon="captions"></svg></div>
+      <div class="v-cell-n f-mask"><span>Captions</span></div>
+      <div class="v-cell-d f-mask"><span>recorded video</span></div>
+    </div>
+    <div id="s8-p1" class="v-player v-grow-y" style="top: 340px; left: 530px; width: 400px; height: 210px">
+      <svg class="f-icon" data-icon="play" style="top: 40px; left: 172px; width: 56px; height: 56px; color: var(--f-on)"></svg>
+      <div class="f-mask" style="top: 128px; left: 0; width: 400px; text-align: center"><span id="s8-cap1" class="v-on">Your permit is ready.</span></div>
+      <div style="top: 186px; left: 24px; width: 352px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, 0.35)"></div>
+    </div>
+
+    <!-- 2. live captions -->
+    <div id="s8-l2" class="v-target v-cell-l" style="position: absolute; top: 340px; left: 986px">
+      <div class="f-mask"><svg class="f-icon" data-icon="mic"></svg></div>
+      <div class="v-cell-n f-mask"><span>Live captions</span></div>
+      <div class="v-cell-d f-mask"><span>live events</span></div>
+    </div>
+    <div id="s8-p2" class="v-player v-grow-y" style="top: 340px; left: 1350px; width: 400px; height: 210px">
+      <div class="f-mask" style="top: 20px; left: 20px"><span id="s8-live" class="v-key" style="display: block; padding: 4px 16px">LIVE</span></div>
+      <div style="top: 128px; left: 0; width: 400px; text-align: center" class="v-on">
+        <span class="s8-w">Welcome</span> <span class="s8-w">to</span> <span class="s8-w">the</span> <span class="s8-w">meeting.</span>
+      </div>
+    </div>
+
+    <!-- 3. audio description -->
+    <div id="s8-l3" class="v-target v-cell-l" style="position: absolute; top: 610px; left: 166px">
+      <div class="f-mask"><svg class="f-icon" data-icon="speaker"></svg></div>
+      <div class="v-cell-n f-mask"><span>Audio description</span></div>
+      <div class="v-cell-d f-mask"><span>what's shown</span></div>
+    </div>
+    <div id="s8-p3" class="v-player v-grow-y" style="top: 610px; left: 530px; width: 400px; height: 210px">
+      <div class="f-mask" style="top: 16px; left: 24px; width: 352px"><span id="s8-ad1" class="v-on" style="display: block">“A woman hands</span></div>
+      <div class="f-mask" style="top: 54px; left: 24px; width: 352px"><span id="s8-ad3" class="v-on" style="display: block">a form across</span></div>
+      <div class="f-mask" style="top: 92px; left: 24px; width: 352px"><span id="s8-ad2" class="v-on" style="display: block">the counter.”</span></div>
+      <div class="v-label f-mask" style="top: 152px; left: 24px; color: rgba(255, 255, 255, 0.8)"><span id="s8-ad-l">Description track</span></div>
+    </div>
+
+    <!-- 4. a transcript for audio only -->
+    <div id="s8-l4" class="v-target v-cell-l" style="position: absolute; top: 610px; left: 986px">
+      <div class="f-mask"><svg class="f-icon" data-icon="permit"></svg></div>
+      <div class="v-cell-n f-mask"><span>Transcript</span></div>
+      <div class="v-cell-d f-mask"><span>audio only</span></div>
+    </div>
+    <div class="s8-wave v-grow-y" style="position: absolute; top: 690px; left: 1350px; width: 12px; height: 50px; border-radius: 6px; background: var(--f-focus)"></div>
+    <div class="s8-wave v-grow-y" style="position: absolute; top: 670px; left: 1376px; width: 12px; height: 90px; border-radius: 6px; background: var(--f-focus)"></div>
+    <div class="s8-wave v-grow-y" style="position: absolute; top: 650px; left: 1402px; width: 12px; height: 130px; border-radius: 6px; background: var(--f-focus)"></div>
+    <div class="s8-wave v-grow-y" style="position: absolute; top: 680px; left: 1428px; width: 12px; height: 70px; border-radius: 6px; background: var(--f-focus)"></div>
+    <div class="s8-wave v-grow-y" style="position: absolute; top: 660px; left: 1454px; width: 12px; height: 110px; border-radius: 6px; background: var(--f-focus)"></div>
+    <div class="s8-wave v-grow-y" style="position: absolute; top: 695px; left: 1480px; width: 12px; height: 40px; border-radius: 6px; background: var(--f-focus)"></div>
+    <div id="s8-page" class="v-white v-grow-y" style="position: absolute; top: 630px; left: 1530px; width: 220px; height: 190px"></div>
+    <div class="v-grow-x v-bar s8-line" style="top: 660px; left: 1556px; width: 168px"></div>
+    <div class="v-grow-x v-bar s8-line" style="top: 692px; left: 1556px; width: 150px"></div>
+    <div class="v-grow-x v-bar s8-line" style="top: 724px; left: 1556px; width: 168px"></div>
+    <div class="v-grow-x v-bar s8-line" style="top: 756px; left: 1556px; width: 110px"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s8-media", 22.5); // fallback = length when written
+    const OUT = Math.max(21.2, DUR - A.D); // never before "...needs a transcript."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s8-media"]');
+    function cell(n, at) {
+      const l = $("#s8-l" + n);
+      A.growY(tl, "#s8-bg" + n, at - 0.4);
+      A.rise(tl, l.querySelectorAll(".v-cell-n > span, .v-cell-d > span"), at);
+      A.assemble(tl, l.querySelector(".f-icon"), at + 0.2);
+      return { at: at, el: l, rect: A.box(l) };
+    }
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Audio and video need alternatives as well." -----------------------
+    A.rise(tl, "#s8-title", 0);
+    // ---- "Prerecorded videos need accurate captions..." ---------------------
+    const steps = [cell(1, 2.72)];
+    A.growY(tl, "#s8-p1", 3.6);
+    A.assemble(tl, $("#s8-p1 .f-icon"), 4.0);
+    A.rise(tl, "#s8-cap1", 4.8);
+    // ---- "...and live events need live captions." ----------------------------
+    steps.push(cell(2, 5.68));
+    A.growY(tl, "#s8-p2", 6.2);
+    A.rise(tl, "#s8-live", 6.6);
+    A.type(tl, $$(".s8-w"), 7.04, 0.32); // the live caption arrives word by word
+    tl.set($$(".s8-w"), { visibility: "hidden" }, 0);
+    // ---- "Videos where important things happen only on screen also need
+    //       audio description, a narrated track that describes what's shown."
+    steps.push(cell(3, 7.84));
+    A.growY(tl, "#s8-p3", 10.3);
+    A.rise(tl, "#s8-ad-l", 11.84);
+    A.rise(tl, "#s8-ad1", 12.72);
+    A.rise(tl, "#s8-ad3", 13.2);
+    A.rise(tl, "#s8-ad2", 13.68);
+    // ---- "And audio-only content, like a podcast or a recorded message,
+    //       needs a transcript." -----------------------------------------------
+    steps.push(cell(4, 15.52));
+    $$(".s8-wave").forEach(function (w, i) { A.growY(tl, w, 16.3 + i * 0.1, "50% 50%"); });
+    A.growY(tl, "#s8-page", 19.6);
+    $$(".s8-line").forEach(function (l, i) { A.growX(tl, l, 20.0 + i * 0.12); });
+    A.hops(tl, "#s8-glider", steps, OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s8-media"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s8-media"] = tl;
+    tl.seek(0);
+  </script>
+</template>

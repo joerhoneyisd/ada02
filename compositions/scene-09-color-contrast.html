@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s9-look"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 9 "Perceivable: Color, Contrast, and Magnification"
+         (narration: EL_Megan - scene 9.mp3). The POUR rail (its own clip) sits
+         on P. Left: the rules build as they are said; the highlight lands on
+         each. Right: one demo at a time on a stage (each slides up from behind
+         the stage's bottom edge and leaves the same way).
+         The contrast ratios shown are the real ones for the colours used, on
+         pure white: #b9bdc9 = 1.9:1, #1a1f36 = 16.2:1, #8a8fa0 = 3.2:1. -->
+    <div class="v-title-r f-mask"><span id="s9-t1">Contrast</span></div>
+    <div class="v-title-r f-mask"><span id="s9-t2">Not color alone</span></div>
+    <div class="v-title-r f-mask"><span id="s9-t3">Zoom and reflow</span></div>
+
+    <div id="s9-glider" class="f-glider"></div>
+    <div id="s9-p1" class="v-point" style="top: 330px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="contrast"></svg>4.5:1 for regular text</span></div></div>
+    <div id="s9-p2" class="v-point" style="top: 406px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="contrast"></svg>3:1 for large text</span></div></div>
+    <div id="s9-p3" class="v-point" style="top: 482px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="form"></svg>3:1 for controls and icons</span></div></div>
+    <div id="s9-p4" class="v-point" style="top: 558px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="error"></svg>Never color alone</span></div></div>
+    <div id="s9-p5" class="v-point" style="top: 634px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="magnifier"></svg>Enlarge text to 200%</span></div></div>
+    <div id="s9-p6" class="v-point" style="top: 710px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="phone"></svg>Reflow to one column</span></div></div>
+
+    <div class="v-stage f-mask">
+      <!-- demo 1: contrast -->
+      <div id="s9-d1" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 370px; height: 240px"></div>
+        <div class="v-white" style="top: 0; left: 400px; width: 370px; height: 240px"></div>
+        <div style="top: 28px; left: 30px; color: #b9bdc9; font-weight: 700; font-size: 44px" data-layout-ignore>Permit fees</div>
+        <div style="top: 84px; left: 30px; color: #b9bdc9; font-size: var(--text-say)" data-layout-ignore>Due by May 1</div>
+        <div class="v-label" style="top: 140px; left: 30px">1.9 : 1</div>
+        <div class="v-verdict v-fail" style="top: 184px; left: 30px"><span><svg class="f-icon" data-icon="cross"></svg>Too low</span></div>
+        <div style="top: 28px; left: 430px; font-weight: 700; font-size: 44px">Permit fees</div>
+        <div style="top: 84px; left: 430px; font-size: var(--text-say)">Due by May 1</div>
+        <div class="v-label" style="top: 140px; left: 430px">16.2 : 1</div>
+        <div class="v-verdict v-pass" style="top: 184px; left: 430px"><span><svg class="f-icon" data-icon="check"></svg>4.5 : 1 or more</span></div>
+        <div id="s9-ctl" class="v-white" style="top: 270px; left: 0; width: 770px; height: 250px"></div>
+        <div id="s9-ctl-in" style="top: 270px; left: 0; width: 770px; height: 250px">
+          <div style="position: absolute; top: 30px; left: 30px; font-size: var(--text-say)">Email address</div>
+          <div style="position: absolute; top: 76px; left: 30px; width: 360px; height: 64px; border: 3px solid #8a8fa0; border-radius: var(--radius)"></div>
+          <div style="position: absolute; top: 76px; left: 420px; width: 170px; height: 64px; border: 3px solid #8a8fa0; border-radius: var(--radius); display: grid; place-items: center; font-weight: 700; font-size: var(--text-say)">Apply</div>
+          <svg class="f-icon" data-icon="magnifier" style="position: absolute; top: 80px; left: 630px; width: 56px; height: 56px; color: #8a8fa0"></svg>
+          <div class="v-label" style="top: 172px; left: 30px">Borders and icons: 3.2 : 1</div>
+        </div>
+      </div>
+      <!-- demo 2: never colour alone -->
+      <div id="s9-d2" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 240px"></div>
+        <div style="top: 26px; left: 30px; font-size: var(--text-say)">Email address</div>
+        <div style="top: 72px; left: 30px; width: 460px; height: 64px; border: 3px solid var(--f-warm-text); border-radius: var(--radius)"></div>
+        <div class="v-verdict v-fail f-mask" style="top: 174px; left: 30px"><span id="s9-c1"><svg class="f-icon" data-icon="cross"></svg>Fails: shown by color only</span></div>
+        <div class="v-white" style="top: 270px; left: 0; width: 770px; height: 250px"></div>
+        <div style="top: 296px; left: 30px; font-size: var(--text-say)">Email address <b>(required)</b></div>
+        <div style="top: 342px; left: 30px; width: 460px; height: 64px; border: 3px solid var(--f-warm-text); border-radius: var(--radius)"></div>
+        <div class="v-verdict v-fail f-mask" style="top: 418px; left: 30px; font-weight: 700"><span id="s9-c2"><svg class="f-icon" data-icon="error"></svg>Enter your email address</span></div>
+        <div class="v-verdict v-pass f-mask" style="top: 466px; left: 30px"><span id="s9-c3"><svg class="f-icon" data-icon="check"></svg>Passes: icon and words too</span></div>
+      </div>
+      <!-- demo 3: 200% -->
+      <div id="s9-d3" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <div class="v-label" style="top: 24px; right: 30px"><span id="s9-zoom">100%</span></div>
+        <div id="s9-zpage" style="top: 30px; left: 36px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; font-size: var(--text-say)">
+          <div style="font-weight: 700; font-size: var(--text-item)">Pay a bill</div>
+          <div>Due by May 1</div>
+          <div class="v-outline" style="padding: 4px 20px">Pay now</div>
+        </div>
+        <div class="v-verdict v-pass f-mask" style="top: 450px; left: 36px"><span id="s9-zok"><svg class="f-icon" data-icon="check"></svg>Nothing cut off</span></div>
+      </div>
+      <!-- demo 4: reflow -->
+      <div id="s9-d4" class="v-demo">
+        <div id="s9-frame" class="v-white" style="top: 0; left: 0; width: 700px; height: 520px"></div>
+        <div class="v-bar v-bar-dark" style="top: 34px; left: 30px; width: 300px; height: 24px"></div>
+        <div class="v-bar" style="top: 90px; left: 30px; width: 300px"></div>
+        <div class="v-bar" style="top: 120px; left: 30px; width: 280px"></div>
+        <div class="v-bar" style="top: 150px; left: 30px; width: 300px"></div>
+        <div class="v-bar" style="top: 180px; left: 30px; width: 220px"></div>
+        <div class="v-bar" style="top: 210px; left: 30px; width: 290px"></div>
+        <div id="s9-side" style="top: 34px; left: 370px; width: 300px; height: 200px; border-radius: var(--radius); background: rgba(50, 73, 201, 0.12)"></div>
+        <div class="v-verdict v-pass f-mask" style="top: 440px; left: 400px"><span id="s9-rok-t"><svg class="f-icon" data-icon="check"></svg>One column</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s9-look", 43.5); // fallback = length when written
+    const OUT = Math.max(41.9, DUR - A.D); // never before "...every line."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s9-look"]');
+    // a demo slides up from behind the stage's bottom edge, then later leaves
+    function demoIn(id, at) { tl.fromTo(id, { yPercent: 105 }, { yPercent: 0, duration: A.D, ease: A.EASE }, at); }
+    function demoOut(id, at) { tl.to(id, { yPercent: 105, duration: A.D, ease: A.EASE }, at); }
+    ["#s9-d1", "#s9-d2", "#s9-d3", "#s9-d4"].forEach(function (d) { tl.set(d, { yPercent: 105 }, 0); });
+    function point(n, at) {
+      const p = $("#s9-p" + n);
+      A.rise(tl, p.querySelector(".f-mask > span"), at);
+      A.assemble(tl, p.querySelector(".f-icon"), at + 0.3);
+      return { at: at + 0.2, el: p, rect: A.box(p) };
+    }
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Then there's how things look. Text must have enough contrast
+    //       against its background: at least four-point-five to one for
+    //       regular text, and three to one for large text." --------------------
+    A.rise(tl, "#s9-t1", 0.4);
+    demoIn("#s9-d1", 2.0);
+    const steps = [point(1, 5.52), point(2, 8.16)];
+    // ---- "Buttons, form borders, and icons that carry meaning need at least
+    //       three to one as well." -------------------------------------------
+    steps.push(point(3, 10.16));
+    tl.fromTo(["#s9-ctl", "#s9-ctl-in"], { yPercent: 110 }, { yPercent: 0, duration: A.D, ease: A.EASE }, 10.88);
+    tl.set(["#s9-ctl", "#s9-ctl-in"], { yPercent: 110 }, 0);
+
+    // ---- "Color can't be the only way to show something, like marking
+    //       required fields only in red, or showing an error only by turning a
+    //       border red." --------------------------------------------------------
+    A.sink(tl, "#s9-t1", 15.0);
+    A.rise(tl, "#s9-t2", 15.5);
+    demoOut("#s9-d1", 15.36);
+    demoIn("#s9-d2", 16.0);
+    steps.push(point(4, 15.36));
+    // "...like marking required fields only in red, or showing an error only by
+    //  turning a border red." The colour-only field fails; the one with an
+    //  icon and words passes.
+    A.rise(tl, "#s9-c1", 20.24);
+    A.assemble(tl, $("#s9-c1 .f-icon"), 20.5);
+    A.rise(tl, "#s9-c2", 22.0);
+    A.assemble(tl, $("#s9-c2 .f-icon"), 22.3);
+    A.rise(tl, "#s9-c3", 23.0);
+    A.assemble(tl, $("#s9-c3 .f-icon"), 23.3);
+
+    // ---- "And the page has to survive magnification. Text must be able to
+    //       enlarge to two hundred percent without losing content..." --------
+    A.sink(tl, "#s9-t2", 24.0);
+    A.rise(tl, "#s9-t3", 24.5);
+    demoOut("#s9-d2", 24.56);
+    demoIn("#s9-d3", 25.2);
+    steps.push(point(5, 27.04));
+    const ZOOM_AT = 28.96, ZOOM_D = 1.2;
+    tl.fromTo("#s9-zpage", { scale: 1, transformOrigin: "0% 0%" },
+      { scale: 2, duration: ZOOM_D, ease: A.EASE }, ZOOM_AT); // exactly twice the size
+    const zl = $("#s9-zoom"), z = { pct: 100 };
+    tl.to(z, { pct: 200, duration: ZOOM_D, ease: A.EASE,
+      onUpdate: function () { zl.textContent = Math.round(z.pct) + "%"; } }, ZOOM_AT);
+    A.rise(tl, "#s9-zok", 30.4);
+
+    // ---- "...and when a page is zoomed way in, or viewed on a narrow phone
+    //       screen, it has to reflow into a single column instead of forcing
+    //       people to scroll sideways to read every line." -----------------
+    demoOut("#s9-d3", 31.6);
+    demoIn("#s9-d4", 32.3);
+    steps.push(point(6, 36.24));
+    // the side column moves under the main one: across first, then down
+    tl.to("#s9-side", { x: -340, duration: A.D, ease: A.EASE }, 36.24);
+    tl.to("#s9-side", { y: 220, duration: A.D, ease: A.EASE }, 36.84);
+    // then the page narrows to a phone's width (its length shrinks, nothing else)
+    tl.to("#s9-frame", { scaleX: 360 / 700, transformOrigin: "0% 50%", duration: A.D, ease: A.EASE }, 37.68);
+    A.rise(tl, "#s9-rok-t", 38.64);
+    A.hops(tl, "#s9-glider", steps, OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s9-look"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s9-look"] = tl;
+    tl.seek(0);
+  </script>
+</template>

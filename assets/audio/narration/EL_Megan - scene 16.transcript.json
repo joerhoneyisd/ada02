@@ -1,0 +1,571 @@
+{
+ "audio": "EL_Megan - scene 16.mp3",
+ "language": "en",
+ "words": [
+  {
+   "text": "So,",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "what",
+   "start": 0.32,
+   "end": 0.56
+  },
+  {
+   "text": "does",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "text": "this",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "text": "mean",
+   "start": 1.04,
+   "end": 1.28
+  },
+  {
+   "text": "for",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "text": "your",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "text": "role?",
+   "start": 1.68,
+   "end": 2.4
+  },
+  {
+   "text": "Executives",
+   "start": 2.4,
+   "end": 3.2
+  },
+  {
+   "text": "need",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "text": "to",
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "text": "know",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "text": "the",
+   "start": 3.76,
+   "end": 3.92
+  },
+  {
+   "text": "four",
+   "start": 3.92,
+   "end": 4.24
+  },
+  {
+   "text": "principles",
+   "start": 4.24,
+   "end": 4.8
+  },
+  {
+   "text": "exist",
+   "start": 4.8,
+   "end": 5.12
+  },
+  {
+   "text": "and",
+   "start": 5.28,
+   "end": 5.52
+  },
+  {
+   "text": "ask",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "text": "for",
+   "start": 5.84,
+   "end": 6
+  },
+  {
+   "text": "evidence",
+   "start": 6,
+   "end": 6.48
+  },
+  {
+   "text": "that",
+   "start": 6.48,
+   "end": 6.72
+  },
+  {
+   "text": "each",
+   "start": 6.72,
+   "end": 6.96
+  },
+  {
+   "text": "is",
+   "start": 6.96,
+   "end": 7.12
+  },
+  {
+   "text": "being",
+   "start": 7.12,
+   "end": 7.36
+  },
+  {
+   "text": "addressed.",
+   "start": 7.36,
+   "end": 8.16
+  },
+  {
+   "text": "Website",
+   "start": 8.16,
+   "end": 8.72
+  },
+  {
+   "text": "owners",
+   "start": 8.72,
+   "end": 9.2
+  },
+  {
+   "text": "need",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "text": "to",
+   "start": 9.36,
+   "end": 9.52
+  },
+  {
+   "text": "know",
+   "start": 9.52,
+   "end": 9.68
+  },
+  {
+   "text": "which",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "text": "pages",
+   "start": 9.92,
+   "end": 10.4
+  },
+  {
+   "text": "and",
+   "start": 10.4,
+   "end": 10.56
+  },
+  {
+   "text": "assets",
+   "start": 10.56,
+   "end": 11.04
+  },
+  {
+   "text": "carry",
+   "start": 11.04,
+   "end": 11.44
+  },
+  {
+   "text": "the",
+   "start": 11.44,
+   "end": 11.52
+  },
+  {
+   "text": "most",
+   "start": 11.52,
+   "end": 11.76
+  },
+  {
+   "text": "weight",
+   "start": 11.76,
+   "end": 12.16
+  },
+  {
+   "text": "for",
+   "start": 12.16,
+   "end": 12.32
+  },
+  {
+   "text": "residents.",
+   "start": 12.32,
+   "end": 13.12
+  },
+  {
+   "text": "Web",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "text": "accessibility",
+   "start": 13.44,
+   "end": 14.16
+  },
+  {
+   "text": "coordinators",
+   "start": 14.16,
+   "end": 14.96
+  },
+  {
+   "text": "track",
+   "start": 14.96,
+   "end": 15.28
+  },
+  {
+   "text": "results",
+   "start": 15.28,
+   "end": 15.76
+  },
+  {
+   "text": "across",
+   "start": 15.76,
+   "end": 16.16
+  },
+  {
+   "text": "all",
+   "start": 16.16,
+   "end": 16.4
+  },
+  {
+   "text": "four",
+   "start": 16.4,
+   "end": 16.72
+  },
+  {
+   "text": "principles.",
+   "start": 16.72,
+   "end": 17.68
+  },
+  {
+   "text": "Designers",
+   "start": 17.68,
+   "end": 18.32
+  },
+  {
+   "text": "and",
+   "start": 18.32,
+   "end": 18.48
+  },
+  {
+   "text": "developers",
+   "start": 18.48,
+   "end": 19.04
+  },
+  {
+   "text": "carry",
+   "start": 19.04,
+   "end": 19.44
+  },
+  {
+   "text": "much",
+   "start": 19.44,
+   "end": 19.6
+  },
+  {
+   "text": "of",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "text": "the",
+   "start": 19.68,
+   "end": 19.84
+  },
+  {
+   "text": "load",
+   "start": 19.84,
+   "end": 20.16
+  },
+  {
+   "text": "for",
+   "start": 20.16,
+   "end": 20.4
+  },
+  {
+   "text": "operable",
+   "start": 20.4,
+   "end": 20.96
+  },
+  {
+   "text": "and",
+   "start": 20.96,
+   "end": 21.12
+  },
+  {
+   "text": "robust",
+   "start": 21.12,
+   "end": 21.6
+  },
+  {
+   "text": "requirements,",
+   "start": 21.6,
+   "end": 22.56
+  },
+  {
+   "text": "keyboard",
+   "start": 22.56,
+   "end": 23.12
+  },
+  {
+   "text": "access,",
+   "start": 23.12,
+   "end": 23.6
+  },
+  {
+   "text": "focus,",
+   "start": 23.76,
+   "end": 24.56
+  },
+  {
+   "text": "code,",
+   "start": 24.56,
+   "end": 24.96
+  },
+  {
+   "text": "and",
+   "start": 25.04,
+   "end": 25.36
+  },
+  {
+   "text": "contrast.",
+   "start": 25.36,
+   "end": 26.16
+  },
+  {
+   "text": "And",
+   "start": 26.16,
+   "end": 26.4
+  },
+  {
+   "text": "content",
+   "start": 26.4,
+   "end": 26.88
+  },
+  {
+   "text": "authors",
+   "start": 26.88,
+   "end": 27.36
+  },
+  {
+   "text": "are",
+   "start": 27.36,
+   "end": 27.52
+  },
+  {
+   "text": "on",
+   "start": 27.52,
+   "end": 27.68
+  },
+  {
+   "text": "the",
+   "start": 27.68,
+   "end": 27.76
+  },
+  {
+   "text": "front",
+   "start": 27.76,
+   "end": 28.08
+  },
+  {
+   "text": "line",
+   "start": 28.08,
+   "end": 28.4
+  },
+  {
+   "text": "for",
+   "start": 28.4,
+   "end": 28.64
+  },
+  {
+   "text": "perceivable",
+   "start": 28.64,
+   "end": 29.36
+  },
+  {
+   "text": "and",
+   "start": 29.36,
+   "end": 29.52
+  },
+  {
+   "text": "understandable",
+   "start": 29.52,
+   "end": 30.24
+  },
+  {
+   "text": "alt",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "text": "text,",
+   "start": 31.04,
+   "end": 31.6
+  },
+  {
+   "text": "headings,",
+   "start": 31.6,
+   "end": 32.32
+  },
+  {
+   "text": "captions,",
+   "start": 32.32,
+   "end": 33.12
+  },
+  {
+   "text": "document",
+   "start": 33.12,
+   "end": 33.68
+  },
+  {
+   "text": "structure,",
+   "start": 33.68,
+   "end": 34.24
+  },
+  {
+   "text": "and",
+   "start": 34.24,
+   "end": 34.48
+  },
+  {
+   "text": "clear",
+   "start": 34.48,
+   "end": 34.88
+  },
+  {
+   "text": "writing.",
+   "start": 34.88,
+   "end": 35.6
+  },
+  {
+   "text": "Each",
+   "start": 35.6,
+   "end": 35.92
+  },
+  {
+   "text": "of",
+   "start": 35.92,
+   "end": 36
+  },
+  {
+   "text": "these",
+   "start": 36,
+   "end": 36.24
+  },
+  {
+   "text": "roles",
+   "start": 36.24,
+   "end": 36.64
+  },
+  {
+   "text": "has",
+   "start": 36.64,
+   "end": 36.88
+  },
+  {
+   "text": "its",
+   "start": 36.88,
+   "end": 37.04
+  },
+  {
+   "text": "own",
+   "start": 37.04,
+   "end": 37.28
+  },
+  {
+   "text": "video",
+   "start": 37.28,
+   "end": 37.6
+  },
+  {
+   "text": "in",
+   "start": 37.6,
+   "end": 37.76
+  },
+  {
+   "text": "this",
+   "start": 37.76,
+   "end": 38
+  },
+  {
+   "text": "series.",
+   "start": 38,
+   "end": 38.64
+  },
+  {
+   "text": "Find",
+   "start": 38.64,
+   "end": 39.04
+  },
+  {
+   "text": "yours,",
+   "start": 39.04,
+   "end": 39.52
+  },
+  {
+   "text": "and",
+   "start": 39.52,
+   "end": 39.68
+  },
+  {
+   "text": "you'll",
+   "start": 39.68,
+   "end": 40
+  },
+  {
+   "text": "see",
+   "start": 40,
+   "end": 40.16
+  },
+  {
+   "text": "these",
+   "start": 40.16,
+   "end": 40.4
+  },
+  {
+   "text": "same",
+   "start": 40.4,
+   "end": 40.72
+  },
+  {
+   "text": "principles",
+   "start": 40.72,
+   "end": 41.28
+  },
+  {
+   "text": "apply",
+   "start": 41.28,
+   "end": 41.68
+  },
+  {
+   "text": "to",
+   "start": 41.76,
+   "end": 41.92
+  },
+  {
+   "text": "your",
+   "start": 41.92,
+   "end": 42.08
+  },
+  {
+   "text": "daily",
+   "start": 42.08,
+   "end": 42.48
+  },
+  {
+   "text": "work.",
+   "start": 42.48,
+   "end": 42.8
+  }
+ ]
+}

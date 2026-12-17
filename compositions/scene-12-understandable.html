@@ -1,0 +1,202 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s12-forms"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 12 "Understandable: Language, Predictability, and Forms"
+         (narration: EL_Megan - scene 12.mp3). The POUR rail moves to U. Left:
+         seven points build as they are said. Right, one demo at a time: the
+         page's language in its code; the same menu in the same place; a form
+         that submits itself (fails); a visible label; an unhelpful error and a
+         helpful one; a review screen before submitting. Sample content only. -->
+    <div class="v-title-r f-mask"><span id="s12-t1">Clear and predictable</span></div>
+    <div class="v-title-r f-mask"><span id="s12-t2">Forms that help</span></div>
+
+    <div class="v-label f-mask" style="top: 270px; left: 150px"><span id="s12-w1">Read it</span></div>
+    <div class="v-label f-mask" style="top: 270px; left: 330px"><span id="s12-w2">Make sense of it</span></div>
+    <div class="v-label f-mask" style="top: 270px; left: 680px"><span id="s12-w3">Predict it</span></div>
+    <div id="s12-g" class="f-glider"></div>
+    <div id="s12-p1" class="v-point" style="top: 322px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="globe"></svg>Page language declared</span></div></div>
+    <div id="s12-p2" class="v-point" style="top: 396px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="chat"></svg>Clear, plain writing</span></div></div>
+    <div id="s12-p3" class="v-point" style="top: 470px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="browser"></svg>Menus in the same place</span></div></div>
+    <div id="s12-p4" class="v-point" style="top: 544px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="bulb"></svg>No surprises</span></div></div>
+    <div id="s12-p5" class="v-point" style="top: 618px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="form"></svg>A visible label on every field</span></div></div>
+    <div id="s12-p6" class="v-point" style="top: 692px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="error"></svg>Errors that say how to fix them</span></div></div>
+    <div id="s12-p7" class="v-point" style="top: 766px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="checklist"></svg>Review before submitting</span></div></div>
+
+    <div class="v-stage f-mask">
+      <!-- 1. language in the code; plain writing -->
+      <div id="s12-d1" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <div class="v-label" style="top: 30px; left: 36px">In the page's code</div>
+        <div class="f-mask" style="top: 80px; left: 36px"><span id="s12-code" style="display: block; font-family: var(--font-mono); font-weight: 600; font-size: 44px">&lt;html lang="en"&gt;</span></div>
+        <div class="v-line v-row f-mask" style="top: 180px; left: 36px"><span id="s12-say"><svg class="f-icon" data-icon="speaker"></svg>Read aloud in English</span></div>
+        <div style="top: 280px; left: 36px; width: 700px; height: 2px; background: var(--f-line)"></div>
+        <div class="v-label" style="top: 310px; left: 36px">Plain writing</div>
+        <div class="v-line f-mask" style="top: 360px; left: 36px; font-size: 44px"><span id="s12-plain"><b>Pay the fee by May 1.</b></span></div>
+        <div class="v-label f-mask" style="top: 440px; left: 36px"><span id="s12-aaa">Part of the standard at Level AAA</span></div>
+      </div>
+      <!-- 2. predictable: same menu, same place; a form that submits itself -->
+      <div id="s12-d2" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 370px; height: 200px"></div>
+        <div class="v-white" style="top: 0; left: 400px; width: 370px; height: 200px"></div>
+        <div class="v-bar v-bar-dark" style="top: 24px; left: 24px; width: 322px; height: 22px"></div>
+        <div class="v-bar v-bar-dark" style="top: 24px; left: 424px; width: 322px; height: 22px"></div>
+        <div class="v-bar" style="top: 80px; left: 24px; width: 260px"></div>
+        <div class="v-bar" style="top: 110px; left: 24px; width: 300px"></div>
+        <div class="v-bar" style="top: 80px; left: 424px; width: 200px"></div>
+        <div class="v-bar" style="top: 110px; left: 424px; width: 280px"></div>
+        <div id="s12-same" class="v-grow-x" style="top: 56px; left: 24px; width: 722px; height: 4px; border-radius: 2px; background: var(--f-focus)"></div>
+        <div class="v-label f-mask" style="top: 144px; left: 24px"><span id="s12-same-t">Same menu, same place</span></div>
+        <div class="v-white" style="top: 230px; left: 0; width: 770px; height: 290px"></div>
+        <div style="top: 256px; left: 30px; font-size: var(--text-say)">Pick a pickup date</div>
+        <div id="s12-gd" class="f-glider"></div>
+        <div id="s12-dd" class="v-target v-outline" style="top: 302px; left: 30px; width: 400px; height: 64px; display: flex; align-items: center; padding: 0 18px; font-size: var(--text-say)">May 14 <span style="margin-left: auto">▾</span></div>
+        <div class="f-mask" style="top: 302px; left: 460px"><span id="s12-sent" class="v-key" style="display: block">Form sent!</span></div>
+        <div class="v-verdict v-fail f-mask" style="top: 396px; left: 30px"><span id="s12-auto"><svg class="f-icon" data-icon="cross"></svg>Choosing an option sent the form</span></div>
+        <div class="v-verdict v-pass f-mask" style="top: 450px; left: 30px"><span id="s12-wait"><svg class="f-icon" data-icon="check"></svg>Nothing happens until you say so</span></div>
+      </div>
+      <!-- 3. labels and errors -->
+      <div id="s12-d3" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <div id="s12-gl" class="f-glider"></div>
+        <div id="s12-label" class="v-target v-fill" style="top: 24px; left: 20px; width: 300px; height: 60px; padding: 0 16px; font-weight: 700; font-size: 36px"><div class="f-mask"><span>Date of birth</span></div></div>
+        <div class="v-outline v-grow-x" style="top: 96px; left: 36px; width: 460px; height: 68px"></div>
+        <div class="f-mask" style="top: 108px; left: 58px"><span id="s12-typed" style="display: block; font-family: var(--font-mono); font-size: 36px"><span class="s12-ch">3</span><span class="s12-ch">1</span><span class="s12-ch">/</span><span class="s12-ch">0</span><span class="s12-ch">2</span><span class="s12-ch">/</span><span class="s12-ch">9</span><span class="s12-ch">0</span></span></div>
+        <div class="v-verdict v-fail f-mask" style="top: 200px; left: 36px; font-size: 36px"><span id="s12-e1"><svg class="f-icon" data-icon="error"></svg>Invalid input</span></div>
+        <div class="v-verdict v-fail f-mask" style="top: 252px; left: 36px"><span id="s12-e1v"><svg class="f-icon" data-icon="cross"></svg>Fails: what went wrong? How to fix it?</span></div>
+        <div style="top: 316px; left: 36px; width: 700px; height: 2px; background: var(--f-line)"></div>
+        <div class="v-verdict v-fail f-mask" style="top: 344px; left: 36px; font-size: 36px"><span id="s12-e2"><svg class="f-icon" data-icon="error"></svg>Enter the date as month, day, year</span></div>
+        <div class="v-verdict v-pass f-mask" style="top: 400px; left: 36px"><span id="s12-e2v"><svg class="f-icon" data-icon="check"></svg>Passes: says what to do</span></div>
+      </div>
+      <!-- 4. review before submitting -->
+      <div id="s12-d4" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <div style="top: 26px; left: 36px; font-weight: 700; font-size: 44px">Review your answers</div>
+        <div id="s12-gr" class="f-glider"></div>
+        <div style="top: 120px; left: 36px; font-size: var(--text-say)">Permit type</div>
+        <div style="top: 120px; left: 300px; font-weight: 700; font-size: var(--text-say)">Sidewalk</div>
+        <div style="top: 190px; left: 36px; font-size: var(--text-say)">Start date</div>
+        <div style="top: 190px; left: 300px; font-weight: 700; font-size: var(--text-say)">May 14</div>
+        <div style="top: 260px; left: 36px; font-size: var(--text-say)">Fee</div>
+        <div style="top: 260px; left: 300px; font-weight: 700; font-size: var(--text-say)">$120</div>
+        <div id="s12-ed1" class="v-target v-fill" style="top: 112px; left: 590px; width: 120px; height: 56px; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><u>Edit</u></span></div></div>
+        <div id="s12-ed2" class="v-target v-fill" style="top: 182px; left: 590px; width: 120px; height: 56px; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><u>Edit</u></span></div></div>
+        <div id="s12-ed3" class="v-target v-fill" style="top: 252px; left: 590px; width: 120px; height: 56px; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><u>Edit</u></span></div></div>
+        <div id="s12-submit" class="v-target v-fill" style="top: 360px; left: 26px; width: 240px; height: 92px; font-weight: 700; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="padding: 10px 34px">Submit</span></span></div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s12-forms", 61.5); // fallback = length when written
+    const OUT = Math.max(59.9, DUR - A.D); // never before "...before they submit."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s12-forms"]');
+    function demoIn(id, at) { tl.fromTo(id, { yPercent: 105 }, { yPercent: 0, duration: A.D, ease: A.EASE }, at); }
+    function demoOut(id, at) { tl.to(id, { yPercent: 105, duration: A.D, ease: A.EASE }, at); }
+    ["#s12-d1", "#s12-d2", "#s12-d3", "#s12-d4"].forEach(function (d) { tl.set(d, { yPercent: 105 }, 0); });
+    function point(n, at) {
+      const p = $("#s12-p" + n);
+      A.rise(tl, p.querySelector(".f-mask > span"), at);
+      A.assemble(tl, p.querySelector(".f-icon"), at + 0.3);
+      return { at: at + 0.2, el: p, rect: A.box(p) };
+    }
+    function inDemo(sel, at, demo) { return { at: at, el: $(sel), rect: A.box($(sel), $(demo)) }; }
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Third: understandable. People have to be able to read the content,
+    //       make sense of it, and predict how a page will behave." -----------
+    A.rise(tl, "#s12-t1", 2.16);
+    // "...read the content, make sense of it, and predict how a page will behave."
+    A.rise(tl, "#s12-w1", 3.44);
+    A.rise(tl, "#s12-w2", 4.56);
+    A.rise(tl, "#s12-w3", 5.68);
+    // ---- "That starts with language. Each page declares its language in its
+    //       code, so screen readers pronounce the words correctly." ----------
+    demoIn("#s12-d1", 8.4);
+    const steps = [point(1, 9.52)];
+    A.rise(tl, "#s12-code", 10.16);
+    A.rise(tl, "#s12-say", 12.32);
+    A.assemble(tl, $("#s12-say .f-icon"), 12.6);
+    // "Clear, plain writing helps everyone, and at the highest level it's part
+    //  of the standard."
+    steps.push(point(2, 14.88));
+    A.rise(tl, "#s12-plain", 15.44);
+    A.rise(tl, "#s12-aaa", 17.76);
+
+    // ---- "Navigation and behavior should be predictable. Menus appear in the
+    //       same place on every page." -----------------------------------------
+    demoOut("#s12-d1", 20.08);
+    demoIn("#s12-d2", 20.68);
+    steps.push(point(3, 23.04));
+    A.growX(tl, "#s12-same", 24.16);
+    A.rise(tl, "#s12-same-t", 24.6);
+    // "Nothing unexpected happens when someone simply tabs to a field or
+    //  selects an option, like a form submitting itself..."
+    steps.push(point(4, 26.0));
+    // "...when someone simply tabs to a field or selects an option..."
+    A.hops(tl, "#s12-gd", [inDemo("#s12-dd", 28.48, "#s12-d2")], 31.2);
+    A.rise(tl, "#s12-sent", 31.6);
+    A.rise(tl, "#s12-auto", 32.08);
+    A.assemble(tl, $("#s12-auto .f-icon"), 32.4);
+    A.rise(tl, "#s12-wait", 32.8);
+    A.assemble(tl, $("#s12-wait .f-icon"), 33.1);
+
+    // ---- "And forms need to help. Every field needs a visible label." -------
+    A.sink(tl, ["#s12-t1", "#s12-w1", "#s12-w2", "#s12-w3"], 34.96);
+    A.rise(tl, "#s12-t2", 35.46);
+    demoOut("#s12-d2", 35.6);
+    demoIn("#s12-d3", 36.2);
+    steps.push(point(5, 36.88));
+    A.rise(tl, "#s12-label .f-mask > span", 37.68);
+    A.growX(tl, "#s12-d3 .v-outline", 38.1);
+    A.hops(tl, "#s12-gl", [inDemo("#s12-label", 38.56, "#s12-d3")], 40.0);
+    // "When someone makes a mistake, the error has to be identified in text,
+    //  say what went wrong, and suggest how to fix it."
+    A.rise(tl, "#s12-typed", 40.16);
+    // the mistake is typed in, a character at a time
+    tl.set($$(".s12-ch"), { visibility: "hidden" }, 0);
+    A.type(tl, $$(".s12-ch"), 40.4, 0.42);
+    steps.push(point(6, 40.96));
+    // "'Invalid input' doesn't meet that test. 'Enter the date as month, day,
+    //  year' does."
+    A.rise(tl, "#s12-e1", 46.0);
+    A.assemble(tl, $("#s12-e1 .f-icon"), 46.3);
+    A.rise(tl, "#s12-e1v", 47.28);
+    A.assemble(tl, $("#s12-e1v .f-icon"), 47.6);
+    A.rise(tl, "#s12-e2", 48.8);
+    A.assemble(tl, $("#s12-e2 .f-icon"), 49.1);
+    A.rise(tl, "#s12-e2v", 49.9);
+    A.assemble(tl, $("#s12-e2v .f-icon"), 50.2);
+
+    // ---- "For forms involving legal or financial commitments, people also need
+    //       a chance to review and correct their answers before they submit." --
+    demoOut("#s12-d3", 52.6);
+    demoIn("#s12-d4", 53.2);
+    steps.push(point(7, 52.24));
+    A.rise(tl, $$("#s12-d4 .v-target .f-mask > span"), 54.0);
+    A.hops(tl, "#s12-gr", [inDemo("#s12-ed2", 57.44, "#s12-d4"), inDemo("#s12-submit", 59.0, "#s12-d4")], OUT - A.D);
+    A.hops(tl, "#s12-g", steps, OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s12-forms"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s12-forms"] = tl;
+    tl.seek(0);
+  </script>
+</template>

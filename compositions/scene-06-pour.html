@@ -1,0 +1,202 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s6-pour"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 6 "The Four Principles: POUR" (narration: EL_Megan - scene 6.mp3).
+         Four cards, one letter at a time. Then (with the POUR rail now at the
+         top) a County building draws itself; each principle's question rises
+         on the right and its letter tag lands by the part of the building it
+         asks about. Then the building gives way to a web page; the tags stay. -->
+    <div class="v-title f-mask"><span id="s6-title">Four principles</span></div>
+    <div id="s6-bg1" class="v-field" style="top: 270px; left: 150px; width: 384px; height: 470px"></div>
+    <div id="s6-bg2" class="v-field" style="top: 270px; left: 562px; width: 384px; height: 470px"></div>
+    <div id="s6-bg3" class="v-field" style="top: 270px; left: 974px; width: 384px; height: 470px"></div>
+    <div id="s6-bg4" class="v-field" style="top: 270px; left: 1386px; width: 384px; height: 470px"></div>
+    <div id="s6-g1" class="f-glider f-glider-card"></div>
+    <div id="s6-c1" class="v-target s6-card" style="left: 150px">
+      <div class="s6-letter f-mask"><span>P</span></div>
+      <div class="f-mask"><svg class="f-icon" data-icon="eye"></svg></div>
+      <div class="s6-word f-mask"><span>Perceivable</span></div>
+    </div>
+    <div id="s6-c2" class="v-target s6-card" style="left: 562px">
+      <div class="s6-letter f-mask"><span>O</span></div>
+      <div class="f-mask"><svg class="f-icon" data-icon="hand"></svg></div>
+      <div class="s6-word f-mask"><span>Operable</span></div>
+    </div>
+    <div id="s6-c3" class="v-target s6-card" style="left: 974px">
+      <div class="s6-letter f-mask"><span>U</span></div>
+      <div class="f-mask"><svg class="f-icon" data-icon="bulb"></svg></div>
+      <div class="s6-word f-mask"><span>Understandable</span></div>
+    </div>
+    <div id="s6-c4" class="v-target s6-card" style="left: 1386px">
+      <div class="s6-letter f-mask"><span>R</span></div>
+      <div class="f-mask"><svg class="f-icon" data-icon="plug"></svg></div>
+      <div class="s6-word f-mask"><span>Robust</span></div>
+    </div>
+
+    <!-- the County building, drawn line by line (each path draws along its length) -->
+    <div class="v-title-r f-mask"><span id="s6-t2">Imagine a County building</span></div>
+    <div id="s6-building" class="f-mask">
+      <svg id="s6-svg" viewBox="0 0 780 540" width="780" height="540" aria-hidden="true">
+        <path class="s6-p s6-shell" d="M20 520H760" />
+        <path class="s6-p s6-shell" d="M120 520V160H660V520" />
+        <path class="s6-p s6-shell" d="M95 160 390 50l295 110Z" />
+        <defs><clipPath id="s6-sign-clip"><rect x="264" y="188" width="252" height="60" /></clipPath></defs>
+        <g class="s6-sign">
+          <rect class="s6-p" x="262" y="186" width="256" height="64" rx="8" />
+          <g clip-path="url(#s6-sign-clip)"><text id="s6-sign-t" x="390" y="229" text-anchor="middle">County Services</text></g>
+        </g>
+        <g class="s6-door">
+          <rect class="s6-p" x="330" y="300" width="120" height="190" rx="4" />
+          <path class="s6-p" d="M390 300V490" />
+          <path class="s6-p" d="M310 490H450" />
+          <path class="s6-p" d="M310 490V505H290V520" />
+          <path class="s6-p" d="M450 490 630 520" />
+          <path class="s6-p" d="M462 462 630 490" />
+        </g>
+        <g class="s6-counter">
+          <rect class="s6-p" x="150" y="290" width="140" height="130" rx="4" />
+          <circle class="s6-p" cx="220" cy="336" r="15" />
+          <path class="s6-p" d="M196 378a24 24 0 0 1 48 0" />
+          <path class="s6-p" d="M150 384H290" />
+        </g>
+        <rect class="s6-p s6-shell" x="500" y="300" width="130" height="110" rx="4" />
+      </svg>
+    </div>
+
+    <!-- the web page that takes its place -->
+    <div id="s6-web">
+      <div id="s6-web-in">
+        <div class="v-field" data-stay style="top: 0; left: 0; width: 780px; height: 540px"></div>
+        <div class="v-bar" style="top: 30px; left: 40px; width: 16px; height: 16px; border-radius: 50%"></div>
+        <div class="v-bar" style="top: 30px; left: 68px; width: 16px; height: 16px; border-radius: 50%"></div>
+        <div class="v-bar" style="top: 30px; left: 96px; width: 16px; height: 16px; border-radius: 50%"></div>
+        <div class="v-bar" style="top: 28px; left: 140px; width: 600px; height: 20px"></div>
+        <div style="top: 70px; left: 0; width: 780px; height: 2px; background: var(--f-line)"></div>
+        <div class="v-bar v-bar-dark" style="top: 110px; left: 40px; width: 360px; height: 30px"></div>
+        <div style="top: 170px; left: 40px; width: 300px; height: 190px; border-radius: var(--radius); background: rgba(26, 31, 54, 0.1)"></div>
+        <svg class="f-icon" data-icon="image" style="top: 225px; left: 150px; width: 80px; height: 80px"></svg>
+        <div class="v-bar" style="top: 180px; left: 380px; width: 340px"></div>
+        <div class="v-bar" style="top: 210px; left: 380px; width: 300px"></div>
+        <div style="top: 260px; left: 380px; font-size: var(--text-say)">Your name</div>
+        <div class="v-outline" style="top: 306px; left: 380px; width: 340px; height: 56px"></div>
+        <div style="top: 420px; left: 40px; width: 220px; height: 64px; border-radius: var(--radius); background: var(--f-ink); color: var(--f-on); display: grid; place-items: center; font-weight: 700; font-size: var(--text-say)">Apply</div>
+      </div>
+    </div>
+
+    <!-- letter tags: P by the sign, O by the door and ramp, U by the counter, R on the whole building -->
+    <div id="s6-tp" class="s6-tag" style="top: 506px; left: 684px"><span>P</span></div>
+    <div id="s6-to" class="s6-tag" style="top: 756px; left: 790px"><span>O</span></div>
+    <div id="s6-tu" class="s6-tag" style="top: 620px; left: 196px"><span>U</span></div>
+    <div id="s6-tr" class="s6-tag" style="top: 330px; left: 880px"><span>R</span></div>
+
+    <div id="s6-g2" class="f-glider"></div>
+    <div id="s6-q1" class="v-target v-fill s6-q" data-hold style="top: 330px"><div class="f-mask"><span><b>P</b>Can they perceive the signs?</span></div></div>
+    <div id="s6-q2" class="v-target v-fill s6-q" data-hold style="top: 450px"><div class="f-mask"><span><b>O</b>Can they operate the doors?</span></div></div>
+    <div id="s6-q3" class="v-target v-fill s6-q" data-hold style="top: 570px"><div class="f-mask"><span><b>U</b>Can they understand the counter?</span></div></div>
+    <div id="s6-q4" class="v-target v-fill s6-q" data-hold style="top: 690px"><div class="f-mask"><span><b>R</b>Does it work with what they bring?</span></div></div>
+    <div class="v-label f-mask" style="top: 800px; left: 1014px"><span id="s6-brings">A wheelchair, a cane, a service animal</span></div>
+    <div class="v-line f-mask" style="top: 790px; left: 1014px"><span id="s6-web-l"><b>A website is the same kind of building.</b></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s6-pour", 40.5); // fallback = length when written
+    const OUT = Math.max(38.4, DUR - A.D); // never before "...four questions."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => document.querySelectorAll(s);
+    A.buildAll('[data-composition-id="s6-pour"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "W-C-A-G organizes those requirements under four principles.
+    //       They spell P-O-U-R: perceivable, operable, understandable, robust."
+    A.rise(tl, "#s6-title", 0.16);
+    A.growY(tl, ["#s6-bg1", "#s6-bg2", "#s6-bg3", "#s6-bg4"], 3.68);
+    const LETTERS = [5.68, 6.16, 6.56, 6.96], WORDS = [7.68, 8.72, 9.68, 10.88];
+    const cards = [1, 2, 3, 4].map(function (n) { return $("#s6-c" + n); });
+    cards.forEach(function (c, i) {
+      A.rise(tl, c.querySelector(".s6-letter > span"), LETTERS[i]);
+      A.rise(tl, c.querySelector(".s6-word > span"), WORDS[i]);
+      A.assemble(tl, c.querySelector(".f-icon"), WORDS[i] + 0.2);
+    });
+    A.hops(tl, "#s6-g1", cards.map(function (c, i) {
+      return { at: WORDS[i], el: c, rect: A.box(c) };
+    }), 12.2);
+
+    // ---- "Here's a way to remember them. Imagine a resident arriving at a
+    //       County building." (the POUR rail arrives at the top now) --------
+    A.sink(tl, Array.from($$(".s6-card .f-mask > *")).concat(["#s6-title"]), 12.4);
+    A.shrinkY(tl, ["#s6-bg1", "#s6-bg2", "#s6-bg3", "#s6-bg4"], 12.9);
+    A.rise(tl, "#s6-t2", 14.16);
+    // the building draws itself, one line after another
+    const parts = $$("#s6-svg .s6-p");
+    parts.forEach(function (p) { p.setAttribute("pathLength", "1"); p.style.strokeDasharray = "1 3"; });
+    parts.forEach(function (p, i) {
+      tl.fromTo(p, { attr: { "stroke-dashoffset": 1.05 } },
+        { attr: { "stroke-dashoffset": 0 }, duration: 0.26, ease: A.EASE }, 14.4 + i * 0.09);
+    });
+    // the sign's words rise into the sign from behind its bottom edge
+    tl.fromTo("#s6-sign-t", { attr: { y: 290 } }, { attr: { y: 229 }, duration: A.D, ease: A.EASE }, 15.6);
+
+    // ---- The four questions: each rises, focus lands on it, and its letter
+    //       tag grows by the part of the building it asks about ------------
+    const Q = [
+      { q: "#s6-q1", at: 16.48, tag: "#s6-tp", part: ".s6-sign" },
+      { q: "#s6-q2", at: 18.96, tag: "#s6-to", part: ".s6-door" },
+      { q: "#s6-q3", at: 22.08, tag: "#s6-tu", part: ".s6-counter" },
+      { q: "#s6-q4", at: 25.28, tag: "#s6-tr", part: null }
+    ];
+    const INK = getComputedStyle(document.documentElement).getPropertyValue("--f-ink").trim() || "#1a1f36";
+    const BLUE = getComputedStyle(document.documentElement).getPropertyValue("--f-blue").trim() || "#3249c9";
+    Q.forEach(function (s, i) {
+      A.rise(tl, $(s.q + " .f-mask > span"), s.at);
+      A.growY(tl, s.tag, s.at + 0.5);
+      tl.fromTo(s.tag + " > span", { yPercent: 110 }, { yPercent: 0, duration: A.D, ease: A.EASE }, s.at + 0.8);
+      // the part it asks about is drawn in blue while its question has focus
+      const els = s.part ? $$(s.part + " .s6-p") : $$("#s6-svg .s6-p");
+      const next = Q[i + 1] ? Q[i + 1].at : 31.4;
+      tl.fromTo(els, { stroke: INK }, { stroke: BLUE, duration: 0.2, ease: "none", immediateRender: false }, s.at + 0.4);
+      tl.fromTo(els, { stroke: BLUE }, { stroke: INK, duration: 0.2, ease: "none", immediateRender: false }, next);
+    });
+    const qSteps = Q.map(function (s) {
+      return { at: s.at, el: $(s.q), rect: A.box(s.q) };
+    });
+    // "...every requirement in W-C-A-G fits one of those four questions":
+    // the highlight spreads under all four questions
+    const q1 = A.box("#s6-q1"), q4 = A.box("#s6-q4");
+    qSteps.push({ at: 34.24, el: Q.map(function (s) { return $(s.q); }),
+      rect: [q1[0], q1[1], q1[2], q4[1] + q4[3] - q1[1]] });
+    A.hops(tl, "#s6-g2", qSteps, OUT - A.D);
+
+    // "...such as a wheelchair, a cane, or a service animal?"
+    A.rise(tl, "#s6-brings", 29.04);
+
+    // ---- "A website is the same kind of building, and every requirement in
+    //       W-C-A-G fits one of those four questions." ----------------------
+    A.sink(tl, "#s6-svg", 31.68); // the building sinks behind its own bottom edge
+    A.sink(tl, "#s6-brings", 31.68);
+    tl.fromTo("#s6-web-in", { yPercent: 105 }, { yPercent: 0, duration: A.D, ease: A.EASE }, 32.3);
+    A.rise(tl, "#s6-web-l", 32.48);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s6-pour"]', OUT);
+    tl.to("#s6-web-in", { yPercent: 105, duration: A.D, ease: A.EASE }, OUT);
+    A.shrinkY(tl, ["#s6-tp", "#s6-to", "#s6-tu", "#s6-tr"], OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s6-pour"] = tl;
+    tl.seek(0);
+  </script>
+</template>

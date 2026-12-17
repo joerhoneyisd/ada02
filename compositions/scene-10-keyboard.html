@@ -1,0 +1,178 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s10-keys"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 10 "Operable: Keyboard Access and Focus" (narration:
+         EL_Megan - scene 10.mp3). The POUR rail (its own clip) moves to O.
+         No mouse: the ways people move instead. Then a page that focus moves
+         through with Tab; a pop-up that traps focus until Escape lets it out;
+         then a button with visible focus beside one whose focus was removed. -->
+    <div class="v-title-r f-mask"><span id="s10-t1">No mouse needed</span></div>
+    <div class="v-title-r f-mask"><span id="s10-t2">Reach everything</span></div>
+    <div class="v-title-r f-mask"><span id="s10-t3">Nothing can trap you</span></div>
+    <div class="v-title-r f-mask"><span id="s10-t4">See where you are</span></div>
+
+    <!-- A: without a mouse -->
+    <div class="f-mask" style="position: absolute; top: 330px; left: 150px; width: 120px; height: 120px"><svg id="s10-nomouse" class="f-icon" data-icon="mouseoff" style="width: 120px; height: 120px"></svg></div>
+    <div class="v-line f-mask" style="top: 360px; left: 300px; font-size: 48px"><span id="s10-every"><b>Every function works without a mouse</b></span></div>
+    <div id="s10-ga" class="f-glider"></div>
+    <div id="s10-w1" class="v-target v-fill" style="top: 520px; left: 150px; width: 380px; height: 96px; padding: 0 24px; font-size: var(--text-item); font-weight: 700"><div class="f-mask"><span><svg class="f-icon" data-icon="keyboard"></svg>Keyboard</span></div></div>
+    <div id="s10-w2" class="v-target v-fill" style="top: 520px; left: 555px; width: 380px; height: 96px; padding: 0 24px; font-size: var(--text-item); font-weight: 700"><div class="f-mask"><span><svg class="f-icon" data-icon="hand"></svg>Switch</span></div></div>
+    <div id="s10-w3" class="v-target v-fill" style="top: 520px; left: 960px; width: 380px; height: 96px; padding: 0 24px; font-size: var(--text-item); font-weight: 700"><div class="f-mask"><span><svg class="f-icon" data-icon="mic"></svg>Voice control</span></div></div>
+    <div id="s10-w4" class="v-target v-fill" style="top: 520px; left: 1365px; width: 405px; height: 96px; padding: 0 24px; font-size: var(--text-item); font-weight: 700"><div class="f-mask"><span><svg class="f-icon" data-icon="speaker"></svg>Screen reader</span></div></div>
+
+    <!-- B and C: a page, the keys, and a pop-up -->
+    <div id="s10-page" class="v-field" style="top: 330px; left: 150px; width: 1060px; height: 500px"></div>
+    <div id="s10-gp" class="f-glider"></div>
+    <div id="s10-home" class="v-target v-fill" style="top: 360px; left: 190px; width: 150px; height: 64px; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><u>Home</u></span></div></div>
+    <div id="s10-serv" class="v-target v-fill" style="top: 360px; left: 356px; width: 190px; height: 64px; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><u>Services</u></span></div></div>
+    <div id="s10-pay" class="v-target v-fill" style="top: 360px; left: 562px; width: 200px; height: 64px; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><u>Pay a bill</u></span></div></div>
+    <div class="v-line f-mask" style="top: 456px; left: 190px; font-size: var(--text-say)"><span id="s10-lab">Email address</span></div>
+    <div id="s10-field" class="v-target" style="top: 498px; left: 184px; width: 452px; height: 76px"><div class="v-outline v-grow-x" style="position: absolute; top: 6px; left: 6px; width: 440px; height: 64px"></div></div>
+    <div id="s10-submit" class="v-target v-fill" style="top: 596px; left: 184px; width: 212px; height: 76px; font-size: var(--text-say); font-weight: 700"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="padding: 6px 30px">Submit</span></span></div></div>
+    <div id="s10-player" class="v-target" style="top: 470px; left: 690px; width: 480px; height: 300px; padding: 10px">
+      <div class="v-player v-grow-y" style="top: 10px; left: 10px; width: 460px; height: 280px"><svg class="f-icon" data-icon="play" style="top: 104px; left: 200px; width: 64px; height: 64px; color: var(--f-on)"></svg></div>
+    </div>
+    <!-- the pop-up -->
+    <div id="s10-pop" class="v-white" style="position: absolute; top: 420px; left: 400px; width: 560px; height: 320px"></div>
+    <div id="s10-pop-in" style="position: absolute; top: 420px; left: 400px; width: 560px; height: 320px">
+      <div id="s10-gpop" class="f-glider"></div>
+      <div style="position: absolute; top: 34px; left: 40px; font-weight: 700; font-size: 44px">Get updates</div>
+      <div style="position: absolute; top: 104px; left: 40px; font-size: var(--text-say)">Email us when permits open</div>
+      <div id="s10-sub" class="v-target v-fill v-outline" style="top: 200px; left: 40px; width: 220px; height: 72px; font-size: var(--text-say); font-weight: 700"><div class="f-mask"><span style="justify-content: center">Subscribe</span></div></div>
+      <div id="s10-close" class="v-target v-fill v-outline" style="top: 200px; left: 290px; width: 220px; height: 72px; font-size: var(--text-say); font-weight: 700"><div class="f-mask"><span style="justify-content: center">Close</span></div></div>
+    </div>
+    <div class="f-mask" style="position: absolute; top: 340px; left: 1290px"><span id="s10-tab" class="v-key">Tab</span></div>
+    <div class="f-mask" style="position: absolute; top: 420px; left: 1290px"><span id="s10-enter" class="v-key">Enter</span></div>
+    <div class="f-mask" style="position: absolute; top: 500px; left: 1290px"><span id="s10-space" class="v-key">Space</span></div>
+    <div class="f-mask" style="position: absolute; top: 580px; left: 1290px"><span id="s10-arrows" class="v-key">← ↑ ↓ →</span></div>
+    <div class="f-mask" style="position: absolute; top: 660px; left: 1290px"><span id="s10-esc" class="v-key">Esc</span></div>
+    <div class="v-verdict v-fail f-mask" style="top: 744px; left: 1290px"><span id="s10-trap"><svg class="f-icon" data-icon="cross"></svg>Trapped</span></div>
+    <div class="v-verdict v-pass f-mask" style="top: 796px; left: 1290px"><span id="s10-out"><svg class="f-icon" data-icon="check"></svg>Escape works</span></div>
+
+    <!-- D and E: visible focus, then focus removed -->
+    <div id="s10-f1" class="v-field" style="top: 330px; left: 150px; width: 780px; height: 420px"></div>
+    <div id="s10-f2" class="v-field" style="top: 330px; left: 990px; width: 780px; height: 420px"></div>
+    <div class="v-label f-mask" style="top: 356px; left: 190px"><span id="s10-l1">Focus shown</span></div>
+    <div class="v-label f-mask" style="top: 356px; left: 1030px"><span id="s10-l2">Outline removed</span></div>
+    <div id="s10-gf" class="f-glider"></div>
+    <div id="s10-b1" class="v-target v-fill" style="top: 450px; left: 360px; width: 340px; height: 110px; font-weight: 700; font-size: 48px"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="padding: 6px 30px">Pay now</span></span></div></div>
+    <div id="s10-b2" class="v-target v-fill" style="top: 450px; left: 1200px; width: 340px; height: 110px; font-weight: 700; font-size: 48px"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="padding: 6px 30px">Pay now</span></span></div></div>
+    <div class="v-big f-mask" style="top: 446px; left: 1580px; font-size: 110px; color: var(--f-warm-text)"><span id="s10-q">?</span></div>
+    <div class="v-verdict v-pass f-mask" style="top: 640px; left: 190px"><span id="s10-v1"><svg class="f-icon" data-icon="check"></svg>Passes: you can see where you are</span></div>
+    <div class="v-verdict v-fail f-mask" style="top: 640px; left: 1030px"><span id="s10-v2"><svg class="f-icon" data-icon="cross"></svg>Fails: keyboard users are lost</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s10-keys", 48); // fallback = length when written
+    const OUT = Math.max(46.5, DUR - A.D); // never before "...their place entirely."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s10-keys"]');
+    function step(sel, at) { return { at: at, el: $(sel), rect: A.box(sel) }; }
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Second: operable. Every function on a page has to work for people
+    //       who don't use a mouse." ------------------------------------------
+    A.rise(tl, "#s10-t1", 0.88);
+    A.assemble(tl, $("#s10-nomouse"), 2.0);
+    A.rise(tl, "#s10-every", 3.12);
+    // "That includes people who use a keyboard, a switch, voice control, or a
+    //  screen reader."
+    const WAYS = [["#s10-w1", 7.52], ["#s10-w2", 8.4], ["#s10-w3", 9.04], ["#s10-w4", 10.32]];
+    WAYS.forEach(function (w) {
+      A.rise(tl, $(w[0] + " .f-mask > span"), w[1]);
+      A.assemble(tl, $(w[0] + " .f-icon"), w[1] + 0.2);
+    });
+    A.hops(tl, "#s10-ga", WAYS.map(function (w) { return step(w[0], w[1]); }), 11.0);
+    A.sink(tl, ["#s10-t1", "#s10-every", "#s10-nomouse"].concat($$("#s10-w1 .f-mask > span, #s10-w2 .f-mask > span, #s10-w3 .f-mask > span, #s10-w4 .f-mask > span")), 11.28);
+
+    // ---- "The test is simple: can you do everything with the Tab, Enter,
+    //       Space, and arrow keys?" -------------------------------------------
+    A.rise(tl, "#s10-t2", 11.9);
+    A.growY(tl, "#s10-page", 12.1);
+    A.rise(tl, $$("#s10-home .f-mask > span, #s10-serv .f-mask > span, #s10-pay .f-mask > span"), 12.6);
+    A.rise(tl, "#s10-lab", 12.8);
+    A.growX(tl, "#s10-field .v-outline", 12.9);
+    A.rise(tl, "#s10-submit .f-mask > span", 13.0);
+    A.growY(tl, "#s10-player .v-player", 13.2);
+    A.assemble(tl, $("#s10-player .f-icon"), 13.6);
+    A.rise(tl, "#s10-tab", 14.24);
+    A.rise(tl, "#s10-enter", 14.88);
+    A.rise(tl, "#s10-space", 15.44);
+    A.rise(tl, "#s10-arrows", 16.08);
+
+    // the pop-up waits below the frame until it is opened
+    tl.set(["#s10-pop", "#s10-pop-in"], { y: 700 }, 0);
+
+    // ---- "Menus, buttons, forms, pop-ups, and video players all have to be
+    //       reachable and usable." -- focus moves with each press of Tab -----
+    const TABS = [["#s10-home", 17.2], ["#s10-submit", 18.0], ["#s10-field", 18.72], ["#s10-player", 20.16]];
+    // "...If the Tab key takes you into a pop-up..." the pop-up opens and focus
+    // loops inside it (its own highlight, which travels with the pop-up)
+    const TRAP = [["#s10-sub", 27.2], ["#s10-close", 27.9], ["#s10-sub", 28.6]];
+    TABS.concat(TRAP).forEach(function (t) { A.press(tl, "#s10-tab", t[1] - 0.15); });
+    A.hops(tl, "#s10-gp", TABS.map(function (t) { return step(t[0], t[1]); }), 26.3);
+    A.hops(tl, "#s10-gpop", TRAP.map(function (t) {
+      return { at: t[1], el: $(t[0]), rect: A.box($(t[0]), $("#s10-pop-in")) };
+    }), 28.95);
+
+    // ---- "And nothing can trap you." ------------------------------------------
+    A.sink(tl, "#s10-t2", 23.2);
+    A.rise(tl, "#s10-t3", 23.7);
+    // the pop-up slides up into place (one move), then focus goes in
+    tl.to(["#s10-pop", "#s10-pop-in"], { y: 0, duration: A.D, ease: A.EASE }, 26.5);
+    A.rise(tl, "#s10-trap", 28.0);
+    A.assemble(tl, $("#s10-trap .f-icon"), 28.3);
+    // "...you must be able to get back out."
+    A.rise(tl, "#s10-esc", 28.8);
+    A.press(tl, "#s10-esc", 29.3);
+    tl.to(["#s10-pop", "#s10-pop-in"], { y: 700, duration: A.D, ease: A.EASE }, 29.45);
+    A.rise(tl, "#s10-out", 29.68);
+    A.assemble(tl, $("#s10-out .f-icon"), 30.0);
+
+    // ---- "Equally important, you have to be able to see where you are." -----
+    const pageBits = ["#s10-t3", "#s10-lab", "#s10-tab", "#s10-enter", "#s10-space", "#s10-arrows", "#s10-esc",
+      "#s10-trap", "#s10-out"].concat($$("#s10-home .f-mask > span, #s10-serv .f-mask > span, #s10-pay .f-mask > span, #s10-submit .f-mask > span"));
+    A.sink(tl, pageBits, 30.56);
+    A.shrinkY(tl, ["#s10-page", "#s10-player .v-player"], 31.0);
+    A.shrinkX(tl, "#s10-field .v-outline", 30.56);
+    A.rise(tl, "#s10-t4", 31.2);
+    // "A visible focus indicator, usually an outline, shows which button or
+    //  link is currently selected."
+    A.growY(tl, "#s10-f1", 33.6);
+    A.rise(tl, "#s10-l1", 34.0);
+    A.rise(tl, "#s10-b1 .f-mask > span", 34.4);
+    A.rise(tl, "#s10-v1", 37.36);
+    A.assemble(tl, $("#s10-v1 .f-icon"), 37.7);
+    // "When developers remove that outline to make the page look cleaner,
+    //  keyboard users lose their place entirely."
+    A.growY(tl, "#s10-f2", 40.24);
+    A.rise(tl, "#s10-l2", 40.6);
+    A.rise(tl, "#s10-b2 .f-mask > span", 41.0);
+    A.hops(tl, "#s10-gf", [step("#s10-b1", 34.88), step("#s10-b2", 42.2)], 42.8);
+    A.rise(tl, "#s10-q", 44.32);
+    A.rise(tl, "#s10-v2", 44.72);
+    A.assemble(tl, $("#s10-v2 .f-icon"), 45.0);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s10-keys"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s10-keys"] = tl;
+    tl.seek(0);
+  </script>
+</template>

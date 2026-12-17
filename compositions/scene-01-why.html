@@ -1,0 +1,144 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s1-why"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 1 "Why This Video Exists" (narration: EL_Megan - scene 1.mp3).
+         The standard as one chip; a question mark; the chip gives way to four
+         role cards; then a page that works beside a page that breaks. -->
+    <div class="v-label f-mask" style="top: 222px; left: 150px"><span id="s1-intro">County websites, apps and documents must meet</span></div>
+    <div id="s1-chip-bg" class="v-field" style="top: 290px; left: 150px; width: 900px; height: 220px"></div>
+    <div id="s1-g1" class="f-glider f-glider-card"></div>
+    <div id="s1-chip" class="v-target">
+      <div id="s1-book" class="f-mask"><svg id="s1-book-ic" class="f-icon" data-icon="book"></svg></div>
+      <div id="s1-wcag" class="v-big f-mask"><span id="s1-wcag-t">WCAG 2.1</span></div>
+      <div id="s1-levels" class="f-mask"><span id="s1-levels-t">Level A and AA</span></div>
+    </div>
+    <div id="s1-q-bg" class="v-grow-y" style="position: absolute"></div>
+    <div id="s1-q" class="v-big f-mask"><span id="s1-q-t">?</span></div>
+    <div class="v-line f-mask" style="top: 570px; left: 150px; font-weight: 700; font-size: 56px"><span id="s1-ask">What does it actually mean?</span></div>
+
+    <!-- four role cards: who this video is for -->
+    <div id="s1-c1-bg" class="v-field" style="top: 300px; left: 150px; width: 384px; height: 340px"></div>
+    <div id="s1-c2-bg" class="v-field" style="top: 300px; left: 562px; width: 384px; height: 340px"></div>
+    <div id="s1-c3-bg" class="v-field" style="top: 300px; left: 974px; width: 384px; height: 340px"></div>
+    <div id="s1-c4-bg" class="v-field" style="top: 300px; left: 1386px; width: 384px; height: 340px"></div>
+    <div id="s1-g2" class="f-glider f-glider-card"></div>
+    <div id="s1-c1" class="v-target s1-card" style="left: 150px">
+      <div class="s1-ic f-mask"><svg class="f-icon" data-icon="podium"></svg></div>
+      <div class="s1-verb f-mask"><span>Manage</span></div>
+      <div class="s1-obj f-mask"><span>a department</span></div>
+    </div>
+    <div id="s1-c2" class="v-target s1-card" style="left: 562px">
+      <div class="s1-ic f-mask"><svg class="f-icon" data-icon="code"></svg></div>
+      <div class="s1-verb f-mask"><span>Build</span></div>
+      <div class="s1-obj f-mask"><span>web pages</span></div>
+    </div>
+    <div id="s1-c3" class="v-target s1-card" style="left: 974px">
+      <div class="s1-ic f-mask"><svg class="f-icon" data-icon="pencildoc"></svg></div>
+      <div class="s1-verb f-mask"><span>Write</span></div>
+      <div class="s1-obj f-mask"><span>content</span></div>
+    </div>
+    <div id="s1-c4" class="v-target s1-card" style="left: 1386px">
+      <div class="s1-ic f-mask"><svg class="f-icon" data-icon="contract"></svg></div>
+      <div class="s1-verb f-mask"><span>Buy</span></div>
+      <div class="s1-obj f-mask"><span>technology</span></div>
+    </div>
+
+    <!-- a page that works, a page that breaks (status by icon AND word) -->
+    <div id="s1-ok-bg" class="v-field" style="top: 300px; left: 150px; width: 780px; height: 470px"></div>
+    <div id="s1-bad-bg" class="v-field" style="top: 300px; left: 990px; width: 780px; height: 470px"></div>
+    <div class="s1-page f-mask" style="position: absolute; left: 150px">
+      <div id="s1-ok" class="s1-page-in">
+        <div class="v-verdict v-pass" style="top: 30px; left: 40px"><span><svg class="f-icon" data-icon="check"></svg>Works</span></div>
+        <div class="v-bar v-bar-dark" style="top: 118px; left: 40px; width: 380px; height: 26px"></div>
+        <div class="v-bar" style="top: 170px; left: 40px; width: 640px"></div>
+        <div class="v-bar" style="top: 200px; left: 40px; width: 560px"></div>
+        <div class="s1-small" style="top: 246px; left: 40px">Email address</div>
+        <div class="s1-field" style="top: 292px; left: 40px"></div>
+        <div class="s1-btn" style="top: 380px; left: 40px; background: var(--f-ink); color: var(--f-on)">Submit</div>
+      </div>
+    </div>
+    <div class="s1-page f-mask" style="position: absolute; left: 990px">
+      <div id="s1-bad" class="s1-page-in">
+        <div class="v-verdict v-fail" style="top: 30px; left: 40px"><span><svg class="f-icon" data-icon="error"></svg>Breaks</span></div>
+        <div class="v-bar v-bar-dark" style="top: 118px; left: 40px; width: 380px; height: 26px"></div>
+        <div class="v-bar" style="top: 132px; left: 200px; width: 500px"></div>
+        <div class="v-bar" style="top: 150px; left: 120px; width: 520px"></div>
+        <div class="v-label" style="top: 236px; left: 40px">no label</div>
+        <div class="s1-field" style="top: 292px; left: 40px"></div>
+        <div class="s1-btn" style="top: 380px; left: 40px; background: rgba(26, 31, 54, 0.06); color: var(--f-mute)">Submit</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s1-why", 31); // fallback = length when written
+    const OUT = Math.max(29.0, DUR - A.D); // never before "...when it breaks."
+    const $ = (s) => document.querySelector(s);
+    A.buildAll('[data-composition-id="s1-why"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "In the introduction, we said that County websites, apps, and
+    //       documents must meet W-C-A-G two-point-one, Levels A and A-A." ----
+    A.growY(tl, "#s1-chip-bg", 0);
+    A.rise(tl, "#s1-intro", 1.68);
+    A.assemble(tl, $("#s1-book-ic"), 0.5);
+    A.rise(tl, "#s1-wcag-t", 4.8);
+    A.rise(tl, "#s1-levels-t", 6.9);
+    A.hops(tl, "#s1-g1", [{ at: 7.6, el: $("#s1-chip"), rect: A.box("#s1-chip") }], 15.0);
+
+    // ---- "You may have nodded along and thought: that sounds technical.
+    //       What does it actually mean?" -----------------------------------
+    A.growY(tl, "#s1-q-bg", 10.9);
+    A.rise(tl, "#s1-q-t", 11.4);
+    A.rise(tl, "#s1-ask", 12.24);
+
+    // ---- "That's what this video is for. We'll take the standard apart..." --
+    A.sink(tl, ["#s1-intro", "#s1-wcag-t", "#s1-levels-t", "#s1-q-t", "#s1-ask", "#s1-book-ic"], 15.6);
+    A.shrinkY(tl, ["#s1-chip-bg", "#s1-q-bg"], 16.1);
+    A.growY(tl, ["#s1-c1-bg", "#s1-c2-bg", "#s1-c3-bg", "#s1-c4-bg"], 16.8);
+
+    // ---- "...whether you manage a department, build web pages, write
+    //       content, or buy technology..." ---------------------------------
+    const ROLES = [["#s1-c1", 19.04], ["#s1-c2", 20.08], ["#s1-c3", 21.28], ["#s1-c4", 22.32]];
+    const steps = [];
+    ROLES.forEach(function (r) {
+      const card = $(r[0]);
+      A.rise(tl, card.querySelectorAll(".s1-verb > span, .s1-obj > span"), r[1]);
+      A.assemble(tl, card.querySelector(".f-icon"), r[1] + 0.2);
+      steps.push({ at: r[1], el: card, rect: A.box(card) });
+    });
+    A.hops(tl, "#s1-g2", steps, 23.2);
+
+    // ---- "...you'll know what 'accessible' really looks like, and what it
+    //       looks like when it breaks." -----------------------------------
+    A.sink(tl, document.querySelectorAll(".s1-card .f-mask > *"), 23.6);
+    A.shrinkY(tl, ["#s1-c1-bg", "#s1-c2-bg", "#s1-c3-bg", "#s1-c4-bg"], 24.0);
+    A.growY(tl, "#s1-ok-bg", 24.3);
+    A.rise(tl, "#s1-ok", 24.8);
+    A.assemble(tl, $("#s1-ok .f-icon"), 25.3);
+    A.growY(tl, "#s1-bad-bg", 26.4);
+    A.rise(tl, "#s1-bad", 27.0);
+    A.assemble(tl, $("#s1-bad .f-icon"), 27.5);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s1-why"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s1-why"] = tl;
+    tl.seek(0);
+  </script>
+</template>

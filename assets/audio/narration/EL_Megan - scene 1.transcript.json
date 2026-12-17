@@ -1,0 +1,396 @@
+{
+ "audio": "EL_Megan - scene 1.mp3",
+ "language": "en",
+ "words": [
+  {
+   "text": "In",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "the",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "introduction,",
+   "start": 0.4,
+   "end": 1.12
+  },
+  {
+   "text": "we",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "text": "said",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "text": "that",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "text": "county",
+   "start": 1.68,
+   "end": 2.24
+  },
+  {
+   "text": "websites,",
+   "start": 2.24,
+   "end": 2.88
+  },
+  {
+   "text": "apps,",
+   "start": 2.88,
+   "end": 3.36
+  },
+  {
+   "text": "and",
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "text": "documents",
+   "start": 3.52,
+   "end": 4.16
+  },
+  {
+   "text": "must",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "text": "meet",
+   "start": 4.4,
+   "end": 4.8
+  },
+  {
+   "text": "WCAG",
+   "start": 4.8,
+   "end": 5.92
+  },
+  {
+   "text": "2.1",
+   "start": 6.08,
+   "end": 6.72
+  },
+  {
+   "text": "levels",
+   "start": 6.88,
+   "end": 7.44
+  },
+  {
+   "text": "A",
+   "start": 7.44,
+   "end": 7.76
+  },
+  {
+   "text": "and",
+   "start": 7.76,
+   "end": 8
+  },
+  {
+   "text": "AA.",
+   "start": 8,
+   "end": 8.88
+  },
+  {
+   "text": "You",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "text": "may",
+   "start": 9.04,
+   "end": 9.2
+  },
+  {
+   "text": "have",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "text": "nodded",
+   "start": 9.36,
+   "end": 9.92
+  },
+  {
+   "text": "along",
+   "start": 9.92,
+   "end": 10.16
+  },
+  {
+   "text": "and",
+   "start": 10.16,
+   "end": 10.32
+  },
+  {
+   "text": "thought,",
+   "start": 10.32,
+   "end": 10.88
+  },
+  {
+   "text": "that",
+   "start": 10.88,
+   "end": 11.12
+  },
+  {
+   "text": "sounds",
+   "start": 11.12,
+   "end": 11.6
+  },
+  {
+   "text": "technical.",
+   "start": 11.6,
+   "end": 12.24
+  },
+  {
+   "text": "What",
+   "start": 12.24,
+   "end": 12.48
+  },
+  {
+   "text": "does",
+   "start": 12.48,
+   "end": 12.72
+  },
+  {
+   "text": "it",
+   "start": 12.72,
+   "end": 12.88
+  },
+  {
+   "text": "actually",
+   "start": 12.88,
+   "end": 13.28
+  },
+  {
+   "text": "mean?",
+   "start": 13.28,
+   "end": 13.92
+  },
+  {
+   "text": "That's",
+   "start": 13.92,
+   "end": 14.32
+  },
+  {
+   "text": "what",
+   "start": 14.32,
+   "end": 14.48
+  },
+  {
+   "text": "this",
+   "start": 14.48,
+   "end": 14.72
+  },
+  {
+   "text": "video",
+   "start": 14.72,
+   "end": 15.04
+  },
+  {
+   "text": "is",
+   "start": 15.04,
+   "end": 15.28
+  },
+  {
+   "text": "for.",
+   "start": 15.28,
+   "end": 15.68
+  },
+  {
+   "text": "We'll",
+   "start": 15.68,
+   "end": 16
+  },
+  {
+   "text": "take",
+   "start": 16,
+   "end": 16.24
+  },
+  {
+   "text": "the",
+   "start": 16.24,
+   "end": 16.4
+  },
+  {
+   "text": "standard",
+   "start": 16.4,
+   "end": 16.8
+  },
+  {
+   "text": "apart",
+   "start": 16.8,
+   "end": 17.12
+  },
+  {
+   "text": "in",
+   "start": 17.12,
+   "end": 17.28
+  },
+  {
+   "text": "plain",
+   "start": 17.28,
+   "end": 17.68
+  },
+  {
+   "text": "language,",
+   "start": 17.68,
+   "end": 18.24
+  },
+  {
+   "text": "so",
+   "start": 18.24,
+   "end": 18.4
+  },
+  {
+   "text": "that",
+   "start": 18.4,
+   "end": 18.64
+  },
+  {
+   "text": "whether",
+   "start": 18.64,
+   "end": 18.88
+  },
+  {
+   "text": "you",
+   "start": 18.88,
+   "end": 19.04
+  },
+  {
+   "text": "manage",
+   "start": 19.04,
+   "end": 19.36
+  },
+  {
+   "text": "a",
+   "start": 19.36,
+   "end": 19.44
+  },
+  {
+   "text": "department,",
+   "start": 19.44,
+   "end": 20.08
+  },
+  {
+   "text": "build",
+   "start": 20.08,
+   "end": 20.4
+  },
+  {
+   "text": "web",
+   "start": 20.4,
+   "end": 20.72
+  },
+  {
+   "text": "pages,",
+   "start": 20.72,
+   "end": 21.28
+  },
+  {
+   "text": "write",
+   "start": 21.28,
+   "end": 21.6
+  },
+  {
+   "text": "content,",
+   "start": 21.6,
+   "end": 22.08
+  },
+  {
+   "text": "or",
+   "start": 22.08,
+   "end": 22.32
+  },
+  {
+   "text": "buy",
+   "start": 22.32,
+   "end": 22.72
+  },
+  {
+   "text": "technology,",
+   "start": 22.72,
+   "end": 23.52
+  },
+  {
+   "text": "you'll",
+   "start": 23.52,
+   "end": 23.84
+  },
+  {
+   "text": "know",
+   "start": 23.84,
+   "end": 24.08
+  },
+  {
+   "text": "what",
+   "start": 24.08,
+   "end": 24.32
+  },
+  {
+   "text": "accessible",
+   "start": 24.32,
+   "end": 25.2
+  },
+  {
+   "text": "really",
+   "start": 25.2,
+   "end": 25.52
+  },
+  {
+   "text": "looks",
+   "start": 25.52,
+   "end": 25.92
+  },
+  {
+   "text": "like,",
+   "start": 25.92,
+   "end": 26.32
+  },
+  {
+   "text": "and",
+   "start": 26.32,
+   "end": 26.64
+  },
+  {
+   "text": "what",
+   "start": 26.64,
+   "end": 26.88
+  },
+  {
+   "text": "it",
+   "start": 26.88,
+   "end": 27.04
+  },
+  {
+   "text": "looks",
+   "start": 27.04,
+   "end": 27.2
+  },
+  {
+   "text": "like",
+   "start": 27.2,
+   "end": 27.44
+  },
+  {
+   "text": "when",
+   "start": 27.44,
+   "end": 27.6
+  },
+  {
+   "text": "it",
+   "start": 27.6,
+   "end": 27.76
+  },
+  {
+   "text": "breaks.",
+   "start": 27.76,
+   "end": 28.24
+  }
+ ]
+}

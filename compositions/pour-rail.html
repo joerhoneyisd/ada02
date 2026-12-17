@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="pour-rail"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Treatment E, the POUR rail: P O U R across the top from Scene 6's
+         building to the end of Scene 13. The highlight sits on the principle
+         being talked about, and its name and icon sit beside the letters (so
+         it is never shown by colour alone). Every time is read from the scene
+         clips in index.html, so moving a scene moves this with it. -->
+    <div id="rail-glider" class="f-glider"></div>
+    <div id="rail-p" class="v-rail-box f-mask" style="left: 150px"><span>P</span></div>
+    <div id="rail-o" class="v-rail-box f-mask" style="left: 234px"><span>O</span></div>
+    <div id="rail-u" class="v-rail-box f-mask" style="left: 318px"><span>U</span></div>
+    <div id="rail-r" class="v-rail-box f-mask" style="left: 402px"><span>R</span></div>
+    <div class="v-rail-name f-mask"><span id="rail-n-p"><svg class="f-icon" data-icon="eye"></svg>Perceivable</span></div>
+    <div class="v-rail-name f-mask"><span id="rail-n-o"><svg class="f-icon" data-icon="hand"></svg>Operable</span></div>
+    <div class="v-rail-name f-mask"><span id="rail-n-u"><svg class="f-icon" data-icon="bulb"></svg>Understandable</span></div>
+    <div class="v-rail-name f-mask"><span id="rail-n-r"><svg class="f-icon" data-icon="plug"></svg>Robust</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("pour-rail", 348.3); // fallback = length when written
+    const OUT = DUR - A.D; // when the exit starts (with the end of Scene 13)
+    const $ = (s) => document.querySelector(s);
+    A.buildAll('[data-composition-id="pour-rail"]');
+
+    // When each principle gets focus: seconds into a scene's narration (the
+    // scene clips start with their narration), turned into this clip's time.
+    const T0 = A.clipStart("pour-rail");
+    function at(scene, cue, fallback) {
+      const s = A.clipStart(scene) - T0 + cue;
+      return isFinite(s) && s >= 0 ? s : fallback;
+    }
+    const STOPS = [
+      // Scene 6: the four questions about the building
+      ["p", at("s6-pour", 16.48, 3.28)],
+      ["o", at("s6-pour", 18.96, 5.76)],
+      ["u", at("s6-pour", 22.08, 8.88)],
+      ["r", at("s6-pour", 25.28, 12.08)],
+      // Scenes 7, 10, 12 and 13: "First: perceivable." ... "Fourth: robust."
+      ["p", at("s7-text", 0.8, 28.1)],
+      ["o", at("s10-keys", 0.88, 145.5)],
+      ["u", at("s12-forms", 0.8, 239.8)],
+      ["r", at("s13-robust", 0.8, 301.3)]
+    ];
+
+    // ---- The four letters rise in, one after another ------------------------
+    ["p", "o", "u", "r"].forEach(function (k, i) { A.rise(tl, "#rail-" + k + " > span", i * 0.15); });
+
+    // ---- The highlight moves to each principle; its name swaps in beside ----
+    A.hops(tl, "#rail-glider", STOPS.map(function (s) {
+      return { at: s[1], el: $("#rail-" + s[0]), rect: A.box("#rail-" + s[0]) };
+    }), OUT - A.D);
+    STOPS.forEach(function (s, i) {
+      A.rise(tl, "#rail-n-" + s[0], s[1] + 0.2);
+      A.assemble(tl, $("#rail-n-" + s[0] + " .f-icon"), s[1] + 0.5);
+      const next = STOPS[i + 1];
+      if (next) A.sink(tl, "#rail-n-" + s[0], next[1] - 0.3);
+    });
+
+    // ---- Exit (with the end of Scene 13) -------------------------------------
+    A.clear(tl, '[data-composition-id="pour-rail"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["pour-rail"] = tl;
+    tl.seek(0);
+  </script>
+</template>

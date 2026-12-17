@@ -1,0 +1,123 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s16-roles"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 16 "What This Means for Your Role" (narration: EL_Megan -
+         scene 16.mp3). Five role cards (Video 1's role icons); focus lands on
+         each as it is named. Under each card, the four POUR letters: the ones
+         that role carries most are filled and bold (never colour alone; the
+         card's own line says it in words too). Then "Find your guide". -->
+    <div class="v-title f-mask"><span id="s16-title">What this means for your role</span></div>
+    <div id="s16-bg1" class="v-field" style="top: 250px; left: 150px; width: 308px; height: 340px"></div>
+    <div id="s16-bg2" class="v-field" style="top: 250px; left: 478px; width: 308px; height: 340px"></div>
+    <div id="s16-bg3" class="v-field" style="top: 250px; left: 806px; width: 308px; height: 340px"></div>
+    <div id="s16-bg4" class="v-field" style="top: 250px; left: 1134px; width: 308px; height: 340px"></div>
+    <div id="s16-bg5" class="v-field" style="top: 250px; left: 1462px; width: 308px; height: 340px"></div>
+    <div id="s16-g" class="f-glider f-glider-card"></div>
+    <div id="s16-c1" class="v-target s16-card" style="left: 150px">
+      <div class="f-mask"><svg class="f-icon" data-icon="podium"></svg></div>
+      <div class="s16-n f-mask"><span>Executive</span></div>
+      <div class="s16-d f-mask"><span>Ask for evidence on all four</span></div>
+    </div>
+    <div id="s16-c2" class="v-target s16-card" style="left: 478px">
+      <div class="f-mask"><svg class="f-icon" data-icon="house"></svg></div>
+      <div class="s16-n f-mask"><span>Website owner</span></div>
+      <div class="s16-d f-mask"><span>Know what matters most to residents</span></div>
+    </div>
+    <div id="s16-c3" class="v-target s16-card" style="left: 806px">
+      <div class="f-mask"><svg class="f-icon" data-icon="clipboard"></svg></div>
+      <div class="s16-n f-mask"><span>Web Accessibility Coordinator</span></div>
+      <div class="s16-d f-mask"><span>Track all four</span></div>
+    </div>
+    <div id="s16-c4" class="v-target s16-card" style="left: 1134px">
+      <div class="f-mask"><svg class="f-icon" data-icon="code"></svg></div>
+      <div class="s16-n f-mask"><span>Designer or developer</span></div>
+      <div class="s16-d f-mask"><span>O and R, plus contrast</span></div>
+    </div>
+    <div id="s16-c5" class="v-target s16-card" style="left: 1462px">
+      <div class="f-mask"><svg class="f-icon" data-icon="pencildoc"></svg></div>
+      <div class="s16-n f-mask"><span>Content author</span></div>
+      <div class="s16-d f-mask"><span>P and U</span></div>
+    </div>
+
+    <!-- the POUR letters under each card: s16-on = a principle that role carries
+         (filled and bold); s16-off = outlined only -->
+    <div class="s16-strip" data-card="1" style="left: 170px">
+      <div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>P</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>O</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>U</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>R</span></div>
+    </div>
+    <div class="s16-strip" data-card="3" style="left: 826px">
+      <div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>P</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>O</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>U</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>R</span></div>
+    </div>
+    <div class="s16-strip" data-card="4" style="left: 1154px">
+      <div class="s16-l f-mask s16-off"><span>P</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>O</span></div><div class="s16-l f-mask s16-off"><span>U</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>R</span></div>
+    </div>
+    <div class="s16-strip" data-card="5" style="left: 1482px">
+      <div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>P</span></div><div class="s16-l f-mask s16-off"><span>O</span></div><div class="s16-l f-mask s16-on"><div class="s16-fill"></div><span>U</span></div><div class="s16-l f-mask s16-off"><span>R</span></div>
+    </div>
+
+    <div class="v-label f-mask" style="top: 690px; left: 150px"><span id="s16-dev">Designers and developers: keyboard access, focus, code, contrast</span></div>
+    <div class="v-label f-mask" style="top: 690px; left: 150px"><span id="s16-auth" data-hold>Content authors: alt text, headings, captions, structure, writing</span></div>
+    <div id="s16-gg" class="f-glider"></div>
+    <div id="s16-find" class="v-target v-fill" style="top: 740px; left: 150px; width: 440px; height: 88px; padding: 0 24px; font-weight: 700; font-size: var(--text-item)"><div class="f-mask"><span><svg class="f-icon" data-icon="people"></svg>Find your guide</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s16-roles", 45); // fallback = length when written
+    const OUT = Math.max(43.2, DUR - A.D); // never before "...your daily work."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s16-roles"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "So what does this mean for your role?" ----------------------------
+    A.rise(tl, "#s16-title", 0.32);
+    A.growY(tl, ["#s16-bg1", "#s16-bg2", "#s16-bg3", "#s16-bg4", "#s16-bg5"], 1.2);
+    // ---- Each role as it is named; its letters fill in after it lands --------
+    const ROLES = [2.4, 8.16, 13.12, 17.68, 26.16];
+    const steps = ROLES.map(function (t, i) {
+      const c = $("#s16-c" + (i + 1));
+      A.rise(tl, c.querySelectorAll(".s16-n > span, .s16-d > span"), t);
+      A.assemble(tl, c.querySelector(".f-icon"), t + 0.2);
+      const strip = $('.s16-strip[data-card="' + (i + 1) + '"]');
+      if (strip) {
+        A.rise(tl, strip.querySelectorAll(".s16-l > span"), t + 0.9);
+        strip.querySelectorAll(".s16-on .s16-fill").forEach(function (f, k) { A.growX(tl, f, t + 1.4 + k * 0.15); });
+      }
+      return { at: t, el: c, rect: A.box(c) };
+    });
+    A.hops(tl, "#s16-g", steps, 35.2);
+    // "...keyboard access, focus, code, and contrast." / "...alt text, headings,
+    //  captions, document structure, and clear writing."
+    A.rise(tl, "#s16-dev", 22.56);
+    A.sink(tl, "#s16-dev", 26.0);
+    A.rise(tl, "#s16-auth", 30.56);
+    A.sink(tl, "#s16-auth", 35.4);
+    // ---- "Each of these roles has its own video in this series. Find yours,
+    //       and you'll see these same principles applied to your daily work." --
+    A.rise(tl, "#s16-find .f-mask > span", 38.64);
+    A.assemble(tl, $("#s16-find .f-icon"), 38.9);
+    A.hops(tl, "#s16-gg", [{ at: 39.04, el: $("#s16-find"), rect: A.box("#s16-find") }], OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s16-roles"]', OUT);
+    A.sink(tl, $$(".s16-l > span"), OUT);
+    A.shrinkX(tl, $$(".s16-on .s16-fill"), OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s16-roles"] = tl;
+    tl.seek(0);
+  </script>
+</template>

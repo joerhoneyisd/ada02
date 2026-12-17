@@ -1,0 +1,491 @@
+{
+ "audio": "EL_Megan - scene 6.mp3",
+ "language": "en",
+ "words": [
+  {
+   "text": "WCAG",
+   "start": 0.16,
+   "end": 1.44
+  },
+  {
+   "text": "organizes",
+   "start": 1.76,
+   "end": 2.48
+  },
+  {
+   "text": "those",
+   "start": 2.48,
+   "end": 2.72
+  },
+  {
+   "text": "requirements",
+   "start": 2.72,
+   "end": 3.36
+  },
+  {
+   "text": "under",
+   "start": 3.36,
+   "end": 3.68
+  },
+  {
+   "text": "four",
+   "start": 3.68,
+   "end": 4
+  },
+  {
+   "text": "principles.",
+   "start": 4,
+   "end": 4.88
+  },
+  {
+   "text": "They",
+   "start": 4.88,
+   "end": 5.2
+  },
+  {
+   "text": "spell",
+   "start": 5.2,
+   "end": 5.68
+  },
+  {
+   "text": "P",
+   "start": 5.68,
+   "end": 5.84
+  },
+  {
+   "text": "O",
+   "start": 6.16,
+   "end": 6.32
+  },
+  {
+   "text": "U",
+   "start": 6.56,
+   "end": 6.8
+  },
+  {
+   "text": "R.",
+   "start": 6.96,
+   "end": 7.68
+  },
+  {
+   "text": "Perceivable,",
+   "start": 7.68,
+   "end": 8.56
+  },
+  {
+   "text": "Operable,",
+   "start": 8.72,
+   "end": 9.68
+  },
+  {
+   "text": "Understandable,",
+   "start": 9.68,
+   "end": 10.56
+  },
+  {
+   "text": "and",
+   "start": 10.64,
+   "end": 10.88
+  },
+  {
+   "text": "Robust.",
+   "start": 10.88,
+   "end": 11.84
+  },
+  {
+   "text": "Here's",
+   "start": 11.84,
+   "end": 12.16
+  },
+  {
+   "text": "a",
+   "start": 12.16,
+   "end": 12.32
+  },
+  {
+   "text": "way",
+   "start": 12.32,
+   "end": 12.48
+  },
+  {
+   "text": "to",
+   "start": 12.48,
+   "end": 12.64
+  },
+  {
+   "text": "remember",
+   "start": 12.64,
+   "end": 12.96
+  },
+  {
+   "text": "them.",
+   "start": 12.96,
+   "end": 13.52
+  },
+  {
+   "text": "Imagine",
+   "start": 13.52,
+   "end": 14.08
+  },
+  {
+   "text": "a",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "text": "resident",
+   "start": 14.16,
+   "end": 14.72
+  },
+  {
+   "text": "arriving",
+   "start": 14.72,
+   "end": 15.12
+  },
+  {
+   "text": "at",
+   "start": 15.12,
+   "end": 15.28
+  },
+  {
+   "text": "a",
+   "start": 15.28,
+   "end": 15.36
+  },
+  {
+   "text": "county",
+   "start": 15.36,
+   "end": 15.84
+  },
+  {
+   "text": "building.",
+   "start": 15.84,
+   "end": 16.48
+  },
+  {
+   "text": "Can",
+   "start": 16.48,
+   "end": 16.72
+  },
+  {
+   "text": "they",
+   "start": 16.72,
+   "end": 16.96
+  },
+  {
+   "text": "perceive",
+   "start": 16.96,
+   "end": 17.36
+  },
+  {
+   "text": "the",
+   "start": 17.36,
+   "end": 17.52
+  },
+  {
+   "text": "signs",
+   "start": 17.52,
+   "end": 17.92
+  },
+  {
+   "text": "and",
+   "start": 17.92,
+   "end": 18.08
+  },
+  {
+   "text": "directions?",
+   "start": 18.08,
+   "end": 18.96
+  },
+  {
+   "text": "Can",
+   "start": 18.96,
+   "end": 19.2
+  },
+  {
+   "text": "they",
+   "start": 19.2,
+   "end": 19.36
+  },
+  {
+   "text": "operate",
+   "start": 19.36,
+   "end": 19.84
+  },
+  {
+   "text": "the",
+   "start": 19.84,
+   "end": 20
+  },
+  {
+   "text": "doors,",
+   "start": 20,
+   "end": 20.56
+  },
+  {
+   "text": "ramps,",
+   "start": 20.56,
+   "end": 21.04
+  },
+  {
+   "text": "and",
+   "start": 21.04,
+   "end": 21.12
+  },
+  {
+   "text": "elevators?",
+   "start": 21.12,
+   "end": 22.08
+  },
+  {
+   "text": "Can",
+   "start": 22.08,
+   "end": 22.32
+  },
+  {
+   "text": "they",
+   "start": 22.32,
+   "end": 22.56
+  },
+  {
+   "text": "understand",
+   "start": 22.56,
+   "end": 22.96
+  },
+  {
+   "text": "what's",
+   "start": 22.96,
+   "end": 23.36
+  },
+  {
+   "text": "being",
+   "start": 23.36,
+   "end": 23.6
+  },
+  {
+   "text": "asked",
+   "start": 23.6,
+   "end": 23.84
+  },
+  {
+   "text": "of",
+   "start": 23.84,
+   "end": 24
+  },
+  {
+   "text": "them",
+   "start": 24,
+   "end": 24.16
+  },
+  {
+   "text": "at",
+   "start": 24.16,
+   "end": 24.32
+  },
+  {
+   "text": "the",
+   "start": 24.32,
+   "end": 24.4
+  },
+  {
+   "text": "counter?",
+   "start": 24.4,
+   "end": 25.28
+  },
+  {
+   "text": "And",
+   "start": 25.28,
+   "end": 25.52
+  },
+  {
+   "text": "does",
+   "start": 25.6,
+   "end": 25.92
+  },
+  {
+   "text": "the",
+   "start": 25.92,
+   "end": 26.08
+  },
+  {
+   "text": "building",
+   "start": 26.08,
+   "end": 26.48
+  },
+  {
+   "text": "work",
+   "start": 26.48,
+   "end": 26.72
+  },
+  {
+   "text": "with",
+   "start": 26.72,
+   "end": 26.88
+  },
+  {
+   "text": "whatever",
+   "start": 26.88,
+   "end": 27.36
+  },
+  {
+   "text": "each",
+   "start": 27.36,
+   "end": 27.6
+  },
+  {
+   "text": "visitor",
+   "start": 27.6,
+   "end": 28.08
+  },
+  {
+   "text": "brings,",
+   "start": 28.08,
+   "end": 28.64
+  },
+  {
+   "text": "such",
+   "start": 28.64,
+   "end": 28.8
+  },
+  {
+   "text": "as",
+   "start": 28.8,
+   "end": 28.96
+  },
+  {
+   "text": "a",
+   "start": 28.96,
+   "end": 29.04
+  },
+  {
+   "text": "wheelchair,",
+   "start": 29.04,
+   "end": 29.76
+  },
+  {
+   "text": "a",
+   "start": 29.76,
+   "end": 29.92
+  },
+  {
+   "text": "cane,",
+   "start": 29.92,
+   "end": 30.4
+  },
+  {
+   "text": "or",
+   "start": 30.4,
+   "end": 30.56
+  },
+  {
+   "text": "a",
+   "start": 30.56,
+   "end": 30.64
+  },
+  {
+   "text": "service",
+   "start": 30.64,
+   "end": 31.04
+  },
+  {
+   "text": "animal?",
+   "start": 31.04,
+   "end": 31.68
+  },
+  {
+   "text": "A",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "text": "website",
+   "start": 31.84,
+   "end": 32.48
+  },
+  {
+   "text": "is",
+   "start": 32.48,
+   "end": 32.64
+  },
+  {
+   "text": "the",
+   "start": 32.64,
+   "end": 32.8
+  },
+  {
+   "text": "same",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "text": "kind",
+   "start": 33.04,
+   "end": 33.28
+  },
+  {
+   "text": "of",
+   "start": 33.28,
+   "end": 33.44
+  },
+  {
+   "text": "building,",
+   "start": 33.44,
+   "end": 34
+  },
+  {
+   "text": "and",
+   "start": 34,
+   "end": 34.24
+  },
+  {
+   "text": "every",
+   "start": 34.24,
+   "end": 34.56
+  },
+  {
+   "text": "requirement",
+   "start": 34.56,
+   "end": 35.12
+  },
+  {
+   "text": "in",
+   "start": 35.12,
+   "end": 35.36
+  },
+  {
+   "text": "WCAG",
+   "start": 35.36,
+   "end": 36.64
+  },
+  {
+   "text": "fits",
+   "start": 36.64,
+   "end": 37.12
+  },
+  {
+   "text": "one",
+   "start": 37.12,
+   "end": 37.28
+  },
+  {
+   "text": "of",
+   "start": 37.28,
+   "end": 37.44
+  },
+  {
+   "text": "those",
+   "start": 37.44,
+   "end": 37.68
+  },
+  {
+   "text": "four",
+   "start": 37.68,
+   "end": 38
+  },
+  {
+   "text": "questions.",
+   "start": 38,
+   "end": 38.56
+  }
+ ]
+}

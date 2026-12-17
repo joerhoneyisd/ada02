@@ -1,0 +1,153 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s13-robust"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 13 "Robust: Works With Real Tools" (narration: EL_Megan -
+         scene 13.mp3). The POUR rail moves to R. A page, with browsers and
+         assistive technology connecting to it from either side. Then three
+         controls and what a screen reader hears for each (name, role, state);
+         a custom switch that says nothing, then says the right thing. Then a
+         status message that is announced, beside one that is silent. -->
+    <div class="v-title-r f-mask"><span id="s13-t1">Works with real tools</span></div>
+    <div class="v-title-r f-mask"><span id="s13-t2">Name, role and state</span></div>
+    <div class="v-title-r f-mask"><span id="s13-t3">Status messages</span></div>
+
+    <!-- A: a page with tools connecting from both sides -->
+    <div id="s13-page" class="v-field" style="top: 360px; left: 760px; width: 400px; height: 300px"></div>
+    <div class="v-bar v-bar-dark v-grow-x" style="top: 396px; left: 796px; width: 220px; height: 24px"></div>
+    <div class="v-bar v-grow-x" style="top: 446px; left: 796px; width: 320px"></div>
+    <div class="v-bar v-grow-x" style="top: 476px; left: 796px; width: 280px"></div>
+    <div class="v-bar v-grow-x" style="top: 506px; left: 796px; width: 300px"></div>
+    <div class="v-bar v-grow-x" style="top: 536px; left: 796px; width: 200px"></div>
+    <div id="s13-link-l" class="v-grow-x" style="position: absolute; top: 508px; left: 560px; width: 190px; height: 5px; border-radius: 3px; background: var(--f-focus)"></div>
+    <div id="s13-link-r" class="v-grow-x" style="position: absolute; top: 508px; left: 1170px; width: 190px; height: 5px; border-radius: 3px; background: var(--f-focus)"></div>
+    <div class="v-line v-row f-mask" style="top: 486px; left: 210px; font-weight: 700"><span id="s13-browsers"><svg class="f-icon" data-icon="browser"></svg>Browsers</span></div>
+    <div class="v-line v-row f-mask" style="top: 486px; left: 1380px; font-weight: 700"><span id="s13-at"><svg class="f-icon" data-icon="speaker"></svg>Assistive tech</span></div>
+    <div class="v-line f-mask" style="top: 700px; left: 760px"><span id="s13-keep">…and keep working as they change</span></div>
+
+    <!-- B and C: controls and what a screen reader hears -->
+    <div class="v-label v-row f-mask" style="top: 300px; left: 870px"><span id="s13-hears"><svg class="f-icon" data-icon="speaker"></svg>A screen reader hears</span></div>
+    <div id="s13-g" class="f-glider"></div>
+    <div class="f-mask" style="position: absolute; top: 368px; left: 150px"><span id="s13-c1" style="display: flex; align-items: center; gap: 16px; font-weight: 700; font-size: var(--text-item)"><span class="v-outline" style="padding: 8px 26px">Menu ▾</span></span></div>
+    <div class="f-mask" style="position: absolute; top: 478px; left: 150px"><span id="s13-c2" style="display: flex; align-items: center; gap: 16px; font-size: var(--text-item)"><span style="border-radius: var(--radius); background: rgba(50, 73, 201, 0.12); padding: 8px 26px">Permits</span></span></div>
+    <div class="f-mask" style="position: absolute; top: 588px; left: 150px"><span id="s13-c3" style="display: flex; align-items: center; gap: 16px; font-size: var(--text-item)"><svg class="f-icon" data-icon="check" style="width: 52px; height: 52px"></svg>Email me updates</span></div>
+    <div class="f-mask" style="position: absolute; top: 698px; left: 150px"><span id="s13-c4" style="display: flex; align-items: center; gap: 20px; font-size: var(--text-item)"><span style="position: relative; width: 96px; height: 52px; border-radius: 26px; background: rgba(26, 31, 54, 0.25)"><span style="position: absolute; top: 6px; left: 6px; width: 40px; height: 40px; border-radius: 50%; background: #ffffff"></span></span>Dark mode</span></div>
+    <div id="s13-h1" class="v-target v-fill" style="top: 360px; left: 846px; width: 924px; height: 84px; padding: 0 24px; font-family: var(--font-mono); font-size: 34px"><div class="f-mask"><span>“Menu, button, collapsed”</span></div></div>
+    <div id="s13-h2" class="v-target v-fill" style="top: 470px; left: 846px; width: 924px; height: 84px; padding: 0 24px; font-family: var(--font-mono); font-size: 34px"><div class="f-mask"><span>“Permits, menu item, selected”</span></div></div>
+    <div id="s13-h3" class="v-target v-fill" style="top: 580px; left: 846px; width: 924px; height: 84px; padding: 0 24px; font-family: var(--font-mono); font-size: 34px"><div class="f-mask"><span>“Email me updates, checkbox, checked”</span></div></div>
+    <div id="s13-h4" class="v-target" style="top: 690px; left: 846px; width: 924px; height: 84px; padding: 0 24px; font-family: var(--font-mono); font-size: 34px">
+      <div class="f-mask" style="position: absolute; top: 18px; left: 24px"><span id="s13-h4a">“…”</span></div>
+      <div class="f-mask" style="position: absolute; top: 18px; left: 24px"><span id="s13-h4b">“Dark mode, switch, off”</span></div>
+    </div>
+    <div class="v-label f-mask" style="top: 800px; left: 150px"><span id="s13-std">Standard code does this for you</span></div>
+    <div class="v-verdict v-fail f-mask" style="top: 790px; left: 870px"><span id="s13-v4a"><svg class="f-icon" data-icon="cross"></svg>Custom-built: says nothing</span></div>
+    <div class="v-verdict v-pass f-mask" style="top: 790px; left: 870px"><span id="s13-v4b"><svg class="f-icon" data-icon="check"></svg>Fixed: name, role and state</span></div>
+
+    <!-- D: status messages -->
+    <div id="s13-f1" class="v-field" style="top: 320px; left: 150px; width: 780px; height: 480px"></div>
+    <div id="s13-f2" class="v-field" style="top: 320px; left: 990px; width: 780px; height: 480px"></div>
+    <div class="f-mask" style="position: absolute; top: 356px; left: 190px"><span id="s13-toast1" style="display: flex; align-items: center; gap: 16px; border-radius: var(--radius); background: #ffffff; padding: 18px 26px; font-weight: 700; font-size: 36px"><svg class="f-icon" data-icon="check" style="width: 48px; height: 48px; color: var(--f-green)"></svg>Your form was submitted</span></div>
+    <div class="f-mask" style="position: absolute; top: 356px; left: 1030px"><span id="s13-toast2" style="display: flex; align-items: center; gap: 16px; border-radius: var(--radius); background: #ffffff; padding: 18px 26px; font-weight: 700; font-size: 36px"><svg class="f-icon" data-icon="check" style="width: 48px; height: 48px; color: var(--f-green)"></svg>Your form was submitted</span></div>
+    <div class="v-label v-row f-mask" style="top: 490px; left: 190px"><span id="s13-sr1"><svg class="f-icon" data-icon="speaker"></svg>A screen reader hears</span></div>
+    <div class="v-label v-row f-mask" style="top: 490px; left: 1030px"><span id="s13-sr2"><svg class="f-icon" data-icon="speaker"></svg>A screen reader hears</span></div>
+    <div id="s13-gd" class="f-glider"></div>
+    <div id="s13-say1" class="v-target v-fill" style="top: 556px; left: 166px; width: 748px; height: 84px; padding: 0 24px; font-size: 36px"><div class="f-mask"><span>“Your form was submitted”</span></div></div>
+    <div id="s13-say2" class="v-target v-fill" style="top: 556px; left: 1006px; width: 748px; height: 84px; padding: 0 24px; font-size: 36px"><div class="f-mask"><span>(nothing)</span></div></div>
+    <div class="v-verdict v-pass f-mask" style="top: 680px; left: 190px"><span id="s13-dv1"><svg class="f-icon" data-icon="check"></svg>Passes: announced</span></div>
+    <div class="v-verdict v-fail f-mask" style="top: 680px; left: 1030px"><span id="s13-dv2"><svg class="f-icon" data-icon="cross"></svg>Fails: only sighted users know</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s13-robust", 48); // fallback = length when written
+    const OUT = Math.max(46.5, DUR - A.D); // never before "...it happened."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s13-robust"]');
+    function step(sel, at) { return { at: at, el: $(sel), rect: A.box(sel) }; }
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Fourth: robust. Pages have to work reliably with today's browsers
+    //       and with the assistive technologies people use..." ----------------
+    A.rise(tl, "#s13-t1", 1.0);
+    A.growY(tl, "#s13-page", 1.92);
+    $$('[data-composition-id="s13-robust"] #s13-page ~ .v-bar').forEach(function (b, i) { A.growX(tl, b, 2.4 + i * 0.1); });
+    A.rise(tl, "#s13-browsers", 4.32);
+    A.assemble(tl, $("#s13-browsers .f-icon"), 4.6);
+    A.growX(tl, "#s13-link-l", 4.96);
+    A.rise(tl, "#s13-at", 5.44);
+    A.assemble(tl, $("#s13-at .f-icon"), 5.7);
+    A.growX(tl, "#s13-link-r", 6.0, "100% 50%");
+    // "...and keep working as those tools change."
+    A.rise(tl, "#s13-keep", 7.76);
+
+    // ---- "Behind the scenes, this means every interactive element, like a
+    //       button, a menu, or a checkbox, tells assistive technology its name,
+    //       what it is, and its current state..." ---------------------------
+    A.sink(tl, ["#s13-t1", "#s13-browsers", "#s13-at", "#s13-keep"], 9.6);
+    A.shrinkX(tl, ["#s13-link-l", "#s13-link-r"].concat($$('#s13-page ~ .v-bar')), 9.6);
+    A.shrinkY(tl, "#s13-page", 10.1);
+    A.rise(tl, "#s13-t2", 10.3);
+    A.rise(tl, "#s13-c1", 13.76);
+    A.rise(tl, "#s13-c2", 14.4);
+    A.rise(tl, "#s13-c3", 15.04);
+    A.assemble(tl, $("#s13-c3 .f-icon"), 15.4);
+    A.rise(tl, "#s13-hears", 15.76);
+    A.assemble(tl, $("#s13-hears .f-icon"), 16.0);
+    A.rise(tl, "#s13-h1 .f-mask > span", 17.52);
+    A.rise(tl, "#s13-h2 .f-mask > span", 18.48);
+    A.rise(tl, "#s13-h3 .f-mask > span", 19.68);
+    // ---- "Standard, well-formed code does most of this automatically.
+    //       Custom-built components need extra work to get it right." ---------
+    A.rise(tl, "#s13-c4", 26.64);
+    A.rise(tl, "#s13-h4a", 26.8);
+    A.rise(tl, "#s13-v4a", 26.9);
+    A.assemble(tl, $("#s13-v4a .f-icon"), 27.2);
+    A.sink(tl, ["#s13-h4a", "#s13-v4a"], 28.9);
+    A.rise(tl, ["#s13-h4b", "#s13-v4b"], 29.4);
+    A.assemble(tl, $("#s13-v4b .f-icon"), 29.7);
+    // "...such as expanded, selected, or checked." focus visits each state again
+    A.hops(tl, "#s13-g", [step("#s13-h1", 17.52), step("#s13-h2", 18.48), step("#s13-h3", 19.68),
+      step("#s13-h1", 20.72), step("#s13-h2", 21.52), step("#s13-h3", 22.4), step("#s13-h4", 29.4)], 31.3);
+    A.rise(tl, "#s13-std", 23.84); // "Standard, well-formed code does most of this automatically."
+
+    // ---- "Version two point one also added a requirement for status
+    //       messages..." --------------------------------------------------------
+    const partB = ["#s13-t2", "#s13-std", "#s13-hears", "#s13-c1", "#s13-c2", "#s13-c3", "#s13-c4", "#s13-h4b", "#s13-v4b"]
+      .concat($$("#s13-h1 .f-mask > span, #s13-h2 .f-mask > span, #s13-h3 .f-mask > span"));
+    A.sink(tl, partB, 31.6);
+    A.rise(tl, "#s13-t3", 32.1);
+    // "When something changes on screen without moving focus, like 'Item added
+    //  to cart' or 'Your form was submitted,' a screen reader user has to be
+    //  told about it, too. Otherwise, only sighted users know it happened."
+    A.growY(tl, ["#s13-f1", "#s13-f2"], 34.16);
+    A.rise(tl, ["#s13-toast1", "#s13-toast2"], 35.84); // "...changes on screen without moving focus"
+    A.rise(tl, ["#s13-sr1", "#s13-sr2"], 38.4);
+    A.rise(tl, "#s13-say1 .f-mask > span", 41.3);
+    A.rise(tl, "#s13-dv1", 42.48);
+    A.assemble(tl, $("#s13-dv1 .f-icon"), 42.8);
+    A.rise(tl, "#s13-say2 .f-mask > span", 43.68);
+    A.rise(tl, "#s13-dv2", 44.32);
+    A.assemble(tl, $("#s13-dv2 .f-icon"), 44.6);
+    A.hops(tl, "#s13-gd", [step("#s13-say1", 41.3), step("#s13-say2", 43.68)], OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s13-robust"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s13-robust"] = tl;
+    tl.seek(0);
+  </script>
+</template>

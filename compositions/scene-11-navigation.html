@@ -1,0 +1,178 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s11-nav"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 11 "Operable: Navigation, Time, Flashing, and Gestures"
+         (narration: EL_Megan - scene 11.mp3). The POUR rail stays on O. Left:
+         the six points build as they are said. Right: five calm demos, one at
+         a time. Nothing in this scene flashes: the flashing rule is a still card. -->
+    <div class="v-title-r f-mask"><span id="s11-t1">Finding the way</span></div>
+    <div class="v-title-r f-mask"><span id="s11-t2">Time, flashing, gestures</span></div>
+
+    <div id="s11-g" class="f-glider"></div>
+    <div id="s11-p1" class="v-point" style="top: 330px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="skip"></svg>Skip links</span></div></div>
+    <div id="s11-p2" class="v-point" style="top: 406px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="permit"></svg>Clear titles and headings</span></div></div>
+    <div id="s11-p3" class="v-point" style="top: 482px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="link"></svg>Links that make sense alone</span></div></div>
+    <div id="s11-p4" class="v-point" style="top: 558px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="clock"></svg>Enough time</span></div></div>
+    <div id="s11-p5" class="v-point" style="top: 634px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="bolt"></svg>No more than 3 flashes a second</span></div></div>
+    <div id="s11-p6" class="v-point" style="top: 710px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="pinch"></svg>A simple option for gestures</span></div></div>
+
+    <div class="v-stage f-mask">
+      <!-- 1. skip link -->
+      <div id="s11-d1" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <div id="s11-gs" class="f-glider"></div>
+        <div id="s11-skip" class="v-target v-fill" style="top: 20px; left: 20px; width: 420px; height: 64px; padding: 0 16px; font-size: var(--text-say)"><div class="f-mask"><span><u>Skip to main content</u></span></div></div>
+        <div class="v-label f-mask" style="top: 104px; left: 36px"><span id="s11-20">Menu: 20 links</span></div>
+        <div id="s11-menu" style="top: 150px; left: 36px; width: 700px; height: 90px; background:
+          repeating-linear-gradient(90deg, rgba(26, 31, 54, 0.22) 0 56px, transparent 56px 70px) 0 0 / 700px 16px no-repeat,
+          repeating-linear-gradient(90deg, rgba(26, 31, 54, 0.22) 0 56px, transparent 56px 70px) 0 46px / 700px 16px no-repeat"></div>
+        <div id="s11-main" class="v-target v-fill" style="top: 262px; left: 20px; width: 380px; height: 72px; padding: 0 16px; font-weight: 700; font-size: 44px"><div class="f-mask"><span>Main content</span></div></div>
+        <div class="v-bar v-grow-x s11-mainbar" style="top: 360px; left: 36px; width: 640px"></div>
+        <div class="v-bar v-grow-x s11-mainbar" style="top: 392px; left: 36px; width: 600px"></div>
+        <div class="v-bar v-grow-x s11-mainbar" style="top: 424px; left: 36px; width: 660px"></div>
+      </div>
+      <!-- 2. titles, headings, link text -->
+      <div id="s11-d2" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <div class="f-mask" style="top: 24px; left: 30px"><span id="s11-tab" class="v-label" style="position: static; display: block; border-radius: 8px 8px 0 0; background: rgba(26, 31, 54, 0.08); padding: 8px 18px">Permit fees | LA County</span></div>
+        <div class="v-big f-mask" style="top: 96px; left: 30px; font-size: 56px"><span id="s11-h1">Permit fees</span></div>
+        <div class="v-line f-mask" style="top: 176px; left: 30px"><span id="s11-h2"><b>How to pay</b></span></div>
+        <div class="v-line f-mask" style="top: 270px; left: 30px"><span id="s11-rm"><u>Read more</u></span></div>
+        <div class="v-verdict v-fail f-mask" style="top: 320px; left: 30px"><span id="s11-rm-v"><svg class="f-icon" data-icon="cross"></svg>Read more about what?</span></div>
+        <div class="v-line f-mask" style="top: 388px; left: 30px"><span id="s11-rmp"><u>Read more about permit fees</u></span></div>
+        <div class="v-verdict v-pass f-mask" style="top: 438px; left: 30px"><span id="s11-rmp-v"><svg class="f-icon" data-icon="check"></svg>Makes sense on its own</span></div>
+      </div>
+      <!-- 3. time-out warning -->
+      <div id="s11-d3" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <svg class="f-icon" data-icon="clock" style="top: 36px; left: 36px; width: 96px; height: 96px"></svg>
+        <div class="v-line f-mask" style="top: 170px; left: 36px; font-size: 44px"><span id="s11-to1"><b>Your session ends in 2 minutes</b></span></div>
+        <div class="v-line f-mask" style="top: 236px; left: 36px"><span id="s11-to2">Do you need more time?</span></div>
+        <div id="s11-gt" class="f-glider"></div>
+        <div id="s11-ext" class="v-target v-fill" style="top: 330px; left: 26px; width: 410px; height: 92px; font-weight: 700; font-size: var(--text-say)"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="padding: 10px 28px">Extend my session</span></span></div></div>
+      </div>
+      <!-- 4. flashing: a still card (nothing here moves except the words arriving) -->
+      <div id="s11-d4" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <svg id="s11-bolt" class="f-icon" data-icon="bolt" style="top: 40px; left: 36px; width: 120px; height: 120px; color: var(--f-warm-text)"></svg>
+        <div class="v-big f-mask" style="top: 190px; left: 36px; font-size: 56px"><span id="s11-f1">No more than 3 flashes</span></div>
+        <div class="v-line f-mask" style="top: 270px; left: 36px; font-size: 44px"><span id="s11-f2">in any one second</span></div>
+        <div class="v-label f-mask" style="top: 360px; left: 36px"><span id="s11-f3">Flashing can trigger seizures</span></div>
+      </div>
+      <!-- 5. gestures: a button does the same job -->
+      <div id="s11-d5" class="v-demo">
+        <div class="v-white" style="top: 0; left: 0; width: 770px; height: 520px"></div>
+        <svg id="s11-pinch" class="f-icon" data-icon="pinch" style="top: 60px; left: 60px; width: 200px; height: 200px"></svg>
+        <div class="v-label" style="top: 290px; left: 70px">Pinch to zoom</div>
+        <div id="s11-gg" class="f-glider"></div>
+        <div id="s11-plus" class="v-target v-fill" style="top: 90px; left: 430px; width: 110px; height: 110px; font-weight: 700; font-size: 64px"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="display: grid; place-items: center; width: 90px; height: 90px">+</span></span></div></div>
+        <div id="s11-minus" class="v-target v-fill" style="top: 90px; left: 560px; width: 110px; height: 110px; font-weight: 700; font-size: 64px"><div class="f-mask"><span style="justify-content: center"><span class="v-outline" style="display: grid; place-items: center; width: 90px; height: 90px">−</span></span></div></div>
+        <div class="v-verdict v-pass f-mask" style="top: 240px; left: 430px"><span id="s11-btn-v"><svg class="f-icon" data-icon="check"></svg>A button works too</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s11-nav", 46); // fallback = length when written
+    const OUT = Math.max(44.4, DUR - A.D); // never before "...those gestures."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s11-nav"]');
+    const stage = $('[data-composition-id="s11-nav"] .v-stage');
+    function demoIn(id, at) { tl.fromTo(id, { yPercent: 105 }, { yPercent: 0, duration: A.D, ease: A.EASE }, at); }
+    function demoOut(id, at) { tl.to(id, { yPercent: 105, duration: A.D, ease: A.EASE }, at); }
+    ["#s11-d1", "#s11-d2", "#s11-d3", "#s11-d4", "#s11-d5"].forEach(function (d) { tl.set(d, { yPercent: 105 }, 0); });
+    function point(n, at) {
+      const p = $("#s11-p" + n);
+      A.rise(tl, p.querySelector(".f-mask > span"), at);
+      A.assemble(tl, p.querySelector(".f-icon"), at + 0.3);
+      return { at: at + 0.2, el: p, rect: A.box(p) };
+    }
+    // a highlight inside one demo: rects measured inside that demo
+    function inDemo(sel, at, demo) { return { at: at, el: $(sel), rect: A.box($(sel), $(demo)) }; }
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Operable also covers how people find their way. A skip link lets
+    //       keyboard and screen reader users jump past the navigation menu to
+    //       the main content, instead of tabbing through the same twenty links."
+    A.rise(tl, "#s11-t1", 0.4);
+    demoIn("#s11-d1", 1.6);
+    const steps = [point(1, 3.28)];
+    A.rise(tl, "#s11-skip .f-mask > span", 2.2);
+    A.rise(tl, "#s11-main .f-mask > span", 2.4);
+    A.hops(tl, "#s11-gs", [inDemo("#s11-skip", 3.76, "#s11-d1"), inDemo("#s11-main", 6.48, "#s11-d1")], 11.6);
+    $$(".s11-mainbar").forEach(function (b, i) { A.growX(tl, b, 8.0 + i * 0.12); }); // "...to the main content"
+    A.rise(tl, "#s11-20", 10.56); // "...the same twenty links on every page"
+
+    // ---- "Pages need clear titles, headings that describe their sections, and
+    //       links that make sense out of context, so 'Read more' becomes 'Read
+    //       more about permit fees.'" ---------------------------------------
+    demoOut("#s11-d1", 12.0);
+    demoIn("#s11-d2", 12.6);
+    steps.push(point(2, 12.56));
+    A.rise(tl, "#s11-tab", 13.76);
+    A.rise(tl, "#s11-h1", 14.4);
+    A.rise(tl, "#s11-h2", 15.6);
+    steps.push(point(3, 16.4));
+    A.rise(tl, "#s11-rm", 19.12);
+    A.rise(tl, "#s11-rm-v", 19.6);
+    A.rise(tl, "#s11-rmp", 20.64);
+    A.rise(tl, "#s11-rmp-v", 21.4);
+
+    // ---- "People also need enough time. If a session is going to time out,
+    //       users should be warned and able to extend it." -------------------
+    A.sink(tl, "#s11-t1", 22.4);
+    A.rise(tl, "#s11-t2", 22.9);
+    demoOut("#s11-d2", 23.6);
+    demoIn("#s11-d3", 24.2);
+    steps.push(point(4, 22.72));
+    A.assemble(tl, $("#s11-d3 .f-icon"), 24.0);
+    A.rise(tl, "#s11-to1", 25.2);
+    A.rise(tl, "#s11-to2", 27.6);
+    A.rise(tl, "#s11-ext .f-mask > span", 28.4);
+    A.hops(tl, "#s11-gt", [inDemo("#s11-ext", 28.72, "#s11-d3")], 29.2);
+
+    // ---- "Nothing may flash more than three times in any one second, because
+    //       flashing can trigger seizures." (a still card: nothing flashes) --
+    demoOut("#s11-d3", 29.68);
+    demoIn("#s11-d4", 30.28);
+    steps.push(point(5, 29.68));
+    A.assemble(tl, $("#s11-bolt"), 30.8);
+    A.rise(tl, "#s11-f1", 31.12);
+    A.rise(tl, "#s11-f2", 31.84);
+    A.rise(tl, "#s11-f3", 33.36);
+
+    // ---- "And functions that depend on complex gestures, like pinching or
+    //       swiping, need a simple alternative, such as a button..." --------
+    demoOut("#s11-d4", 35.28);
+    demoIn("#s11-d5", 35.88);
+    steps.push(point(6, 35.28));
+    A.assemble(tl, $("#s11-pinch"), 38.08);
+    A.rise(tl, $$("#s11-plus .f-mask > span, #s11-minus .f-mask > span"), 40.24);
+    A.hops(tl, "#s11-gg", [inDemo("#s11-plus", 41.44, "#s11-d5")], OUT - A.D);
+    A.rise(tl, "#s11-btn-v", 42.0);
+    A.assemble(tl, $("#s11-btn-v .f-icon"), 42.3);
+    A.hops(tl, "#s11-g", steps, OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s11-nav"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s11-nav"] = tl;
+    tl.seek(0);
+  </script>
+</template>

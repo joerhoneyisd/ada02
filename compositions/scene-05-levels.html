@@ -1,0 +1,142 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s5-levels"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 5 "Success Criteria and the Three Levels" (narration:
+         EL_Megan - scene 5.mp3). Left: one success criterion, which a page
+         passes or fails. Right: Level A inside AA inside AAA, with counts.
+         The highlight lands on each level as it is named; a bar marks A + AA,
+         the 50 that TD 24-03 requires. -->
+    <div class="v-title f-mask"><span id="s5-title">Success criteria</span></div>
+
+    <!-- left: one criterion -->
+    <div id="s5-card" class="v-field" style="top: 250px; left: 150px; width: 700px; height: 360px"></div>
+    <div class="v-label f-mask" style="top: 284px; left: 190px"><span id="s5-one">One requirement in WCAG</span></div>
+    <div class="v-big f-mask" style="top: 334px; left: 190px; font-size: 64px"><span id="s5-sc">Success criterion</span></div>
+    <div class="v-line f-mask" style="top: 424px; left: 190px"><span id="s5-test">Written so it can be tested</span></div>
+    <div id="s5-pf-glider" class="f-glider"></div>
+    <div id="s5-pass" class="v-target v-fill s5-verdict v-pass" style="left: 174px"><div class="f-mask"><span><svg class="f-icon" data-icon="check"></svg>Passes</span></div></div>
+    <div id="s5-fail" class="v-target v-fill s5-verdict v-fail" style="left: 454px"><div class="f-mask"><span><svg class="f-icon" data-icon="cross"></svg>Fails</span></div></div>
+    <div class="s5-fifty f-mask" style="top: 640px; font-size: 120px"><span id="s5-78">78</span></div>
+    <div class="v-line f-mask" style="top: 676px; left: 340px"><span id="s5-78-t"><b>success criteria</b> in version 2.1</span></div>
+
+    <!-- right: three nested levels -->
+    <div id="s5-aaa" class="s5-lvl v-grow-y"></div>
+    <div id="s5-aa" class="s5-lvl v-grow-y"></div>
+    <div id="s5-a" class="s5-lvl v-grow-y"></div>
+    <div id="s5-bracket" class="v-grow-y"></div>
+    <div id="s5-glider" class="f-glider"></div>
+    <div id="s5-n-aaa" class="v-target v-fill s5-name" style="top: 264px; left: 946px"><div class="f-mask"><span>Level AAA</span></div></div>
+    <div id="s5-n-aa" class="v-target v-fill s5-name" style="top: 364px; left: 986px"><div class="f-mask"><span>Level AA</span></div></div>
+    <div id="s5-n-a" class="v-target v-fill s5-name" style="top: 464px; left: 1026px"><div class="f-mask"><span>Level A</span></div></div>
+    <div class="s5-count f-mask" style="top: 264px; left: 1650px"><span id="s5-k-aaa">28</span></div>
+    <div class="s5-count f-mask" style="top: 364px; left: 1610px"><span id="s5-k-aa">20</span></div>
+    <div class="s5-count f-mask" style="top: 464px; left: 1570px"><span id="s5-k-a">30</span></div>
+    <div class="s5-tag f-mask" style="top: 568px; left: 1050px"><span id="s5-t-a"><svg class="f-icon" data-icon="shield"></svg>Essentials</span></div>
+    <div class="v-label f-mask" style="top: 632px; left: 1050px"><span id="s5-t-a2">Barriers that block people</span></div>
+    <div class="s5-tag f-mask" style="top: 378px; left: 1270px"><span id="s5-t-aa"><svg class="f-icon" data-icon="contrast"></svg>Usable</span></div>
+    <div class="s5-tag f-mask" style="top: 278px; left: 1250px"><span id="s5-t-aaa">Highest level</span></div>
+    <div class="s5-tag f-mask" style="top: 278px; left: 1250px"><span id="s5-t-aaa2">Not required</span></div>
+
+    <!-- left, last: what the County requires -->
+    <div class="v-label f-mask" style="top: 270px; left: 150px"><span id="s5-td-l">County directive</span></div>
+    <div class="v-big f-mask" style="top: 314px; left: 150px; font-size: 80px"><span id="s5-td">TD 24-03</span></div>
+    <div class="v-line f-mask" style="top: 424px; left: 150px"><span id="s5-req"><b>Requires Level A and AA</b></span></div>
+    <div class="s5-fifty f-mask" style="top: 500px"><span id="s5-50">50</span></div>
+    <div class="v-line f-mask" style="top: 600px; left: 440px"><span id="s5-50-t"><b>success</b></span></div>
+    <div class="v-line f-mask" style="top: 650px; left: 440px"><span id="s5-50-t2"><b>criteria</b></span></div>
+    <div class="v-line v-row f-mask" style="top: 740px; left: 150px"><span id="s5-apps"><svg class="f-icon" data-icon="browser"></svg><svg class="f-icon" data-icon="phone"></svg>Websites and mobile apps</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s5-levels", 47.5); // fallback = length when written
+    const OUT = Math.max(46.0, DUR - A.D); // never before "...measured against."
+    const $ = (s) => document.querySelector(s);
+    A.buildAll('[data-composition-id="s5-levels"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Each requirement in W-C-A-G is called a success criterion." ------
+    A.rise(tl, "#s5-title", 0);
+    A.growY(tl, "#s5-card", 0.4);
+    A.rise(tl, "#s5-one", 0.88);
+    A.rise(tl, "#s5-sc", 3.2);
+    // ---- "...written so it can be tested: a page either meets it or it doesn't."
+    A.rise(tl, "#s5-test", 6.0);
+    A.rise(tl, "#s5-pass .f-mask > span", 7.84);
+    A.rise(tl, "#s5-fail .f-mask > span", 8.4);
+    A.assemble(tl, $("#s5-pass .f-icon"), 8.2);
+    A.assemble(tl, $("#s5-fail .f-icon"), 8.76);
+    A.hops(tl, "#s5-pf-glider", [
+      { at: 8.56, el: $("#s5-pass"), rect: A.box("#s5-pass") },
+      { at: 9.44, el: $("#s5-fail"), rect: A.box("#s5-fail") },
+      { at: 10.2, el: $("#s5-pass"), rect: A.box("#s5-pass") }
+    ], 12.6);
+
+    // ---- "Version two point one has seventy-eight of them, sorted into three
+    //       levels." ---------------------------------------------------------
+    A.growY(tl, "#s5-aaa", 10.9);
+    A.growY(tl, "#s5-aa", 11.4);
+    A.growY(tl, "#s5-a", 11.9);
+    A.rise(tl, "#s5-78", 11.76);
+    A.rise(tl, "#s5-78-t", 12.2);
+    ["aaa", "aa", "a"].forEach(function (k, i) {
+      A.rise(tl, "#s5-n-" + k + " .f-mask > span", 12.9 + i * 0.25);
+      A.rise(tl, "#s5-k-" + k, 13.1 + i * 0.25);
+    });
+
+    // ---- Each level as it is named ------------------------------------------
+    // "Level A is the essentials: the barriers that would completely block..."
+    A.rise(tl, "#s5-t-a", 15.76);
+    A.assemble(tl, $("#s5-t-a .f-icon"), 16.1);
+    A.rise(tl, "#s5-t-a2", 16.88);
+    // "Level A-A builds on those... such as low color contrast."
+    A.rise(tl, "#s5-t-aa", 22.16);
+    A.assemble(tl, $("#s5-t-aa .f-icon"), 24.88);
+    // "Level triple-A is the highest level. It's valuable, but it's not
+    //  realistic to require every page on every site to meet it."
+    A.rise(tl, "#s5-t-aaa", 27.68);
+    A.sink(tl, "#s5-t-aaa", 30.16);
+    A.rise(tl, "#s5-t-aaa2", 30.7);
+    A.hops(tl, "#s5-glider", [
+      { at: 14.64, el: $("#s5-n-a"), rect: A.box("#s5-n-a") },
+      { at: 19.6, el: $("#s5-n-aa"), rect: A.box("#s5-n-aa") },
+      { at: 26.16, el: $("#s5-n-aaa"), rect: A.box("#s5-n-aaa") }
+    ], 33.4);
+
+    // ---- "The County's directive, T-D twenty-four dash oh-three, requires
+    //       Level A and Level A-A. Together, that's fifty success criteria." --
+    A.sink(tl, ["#s5-one", "#s5-sc", "#s5-test", "#s5-pass .f-mask > span", "#s5-fail .f-mask > span",
+      "#s5-78", "#s5-78-t"], 33.2);
+    A.shrinkY(tl, "#s5-card", 33.7);
+    A.rise(tl, "#s5-td-l", 34.08);
+    A.rise(tl, "#s5-td", 35.36);
+    A.rise(tl, "#s5-req", 37.44);
+    A.growY(tl, "#s5-bracket", 38.0, "50% 0%"); // the bar marks A and AA together
+    A.rise(tl, "#s5-50", 40.96);
+    A.rise(tl, "#s5-50-t", 41.44);
+    A.rise(tl, "#s5-50-t2", 41.7);
+    // ---- "That's the list your websites and mobile apps are measured against."
+    A.rise(tl, "#s5-apps", 43.68);
+    $("#s5-apps").querySelectorAll(".f-icon").forEach(function (ic, i) { A.assemble(tl, ic, 44.0 + i * 0.6); });
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s5-levels"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s5-levels"] = tl;
+    tl.seek(0);
+  </script>
+</template>

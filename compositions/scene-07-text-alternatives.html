@@ -1,0 +1,174 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s7-text"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 7 "Perceivable: Text Alternatives and Structure" (narration:
+         EL_Megan - scene 7.mp3). The POUR rail (its own clip) sits on P.
+         See it / hear it / braille or speech; then a chart (Example) and two
+         alt texts, the good one and the weak one, each marked by icon and word;
+         a decorative image marked "skipped"; then a real heading beside big
+         bold text, with what a screen reader says for each. -->
+    <div class="v-title-r f-mask"><span id="s7-t1">Every resident can take it in</span></div>
+    <div class="v-title-r f-mask"><span id="s7-t2">Text alternatives</span></div>
+    <div class="v-title-r f-mask"><span id="s7-t3">Structure</span></div>
+
+    <div class="v-label f-mask" style="top: 290px; left: 150px"><span id="s7-way">Information has to work for everyone</span></div>
+    <div class="v-line v-row f-mask" style="top: 380px; left: 150px; font-size: 56px; font-weight: 700"><span id="s7-see"><svg class="f-icon" data-icon="eye" style="width: 72px; height: 72px"></svg>See it</span></div>
+    <div class="v-line v-row f-mask" style="top: 380px; left: 640px; font-size: 56px; font-weight: 700"><span id="s7-hear"><svg class="f-icon" data-icon="speaker" style="width: 72px; height: 72px"></svg>Hear it</span></div>
+    <div class="v-line v-row f-mask" style="top: 380px; left: 1150px; font-size: 56px; font-weight: 700"><span id="s7-read"><svg class="f-icon" data-icon="chat" style="width: 72px; height: 72px"></svg>Braille or speech</span></div>
+
+    <!-- the chart (left) and its alt text (right) -->
+    <div id="s7-chart-bg" class="v-field" style="top: 320px; left: 150px; width: 780px; height: 520px"></div>
+    <div class="v-line f-mask" style="top: 348px; left: 190px"><span id="s7-ct"><b>Permit wait times</b></span></div>
+    <div class="v-label f-mask" style="top: 356px; left: 770px"><span id="s7-ex">Example</span></div>
+    <div id="s7-axis" class="v-grow-x" style="position: absolute; top: 790px; left: 190px; width: 700px; height: 3px; background: var(--f-ink)"></div>
+    <div class="v-grow-y s7-bar" style="position: absolute; top: 450px; left: 220px; width: 70px; height: 340px; border-radius: 6px 6px 0 0; background: var(--f-focus)"></div>
+    <div class="v-grow-y s7-bar" style="position: absolute; top: 500px; left: 330px; width: 70px; height: 290px; border-radius: 6px 6px 0 0; background: var(--f-focus)"></div>
+    <div class="v-grow-y s7-bar" style="position: absolute; top: 560px; left: 440px; width: 70px; height: 230px; border-radius: 6px 6px 0 0; background: var(--f-focus)"></div>
+    <div class="v-grow-y s7-bar" style="position: absolute; top: 610px; left: 550px; width: 70px; height: 180px; border-radius: 6px 6px 0 0; background: var(--f-focus)"></div>
+    <div class="v-grow-y s7-bar" style="position: absolute; top: 660px; left: 660px; width: 70px; height: 130px; border-radius: 6px 6px 0 0; background: var(--f-focus)"></div>
+    <div class="v-grow-y s7-bar" style="position: absolute; top: 700px; left: 770px; width: 70px; height: 90px; border-radius: 6px 6px 0 0; background: var(--f-focus)"></div>
+
+    <div class="v-label f-mask" style="top: 330px; left: 1014px"><span id="s7-alt-l">Alt text</span></div>
+    <div class="v-line v-row f-mask" style="top: 400px; left: 1014px"><span id="s7-aloud"><svg class="f-icon" data-icon="speaker"></svg>Read aloud by screen readers</span></div>
+    <div id="s7-g1" class="f-glider"></div>
+    <div id="s7-good" class="v-target v-quote" style="top: 380px; left: 990px; width: 780px; height: 130px">
+      <div class="f-mask"><span>“Chart of permit wait times by month, falling steadily.”</span></div>
+    </div>
+    <div class="v-verdict v-pass f-mask" style="top: 520px; left: 1014px"><span id="s7-vg"><svg class="f-icon" data-icon="check"></svg>Passes: says what it shows</span></div>
+    <div id="s7-weak" class="v-target v-quote" style="top: 586px; left: 990px; width: 780px; height: 84px">
+      <div class="f-mask"><span>“Bar chart.”</span></div>
+    </div>
+    <div class="v-verdict v-fail f-mask" style="top: 680px; left: 1014px"><span id="s7-vw"><svg class="f-icon" data-icon="cross"></svg>Fails: says nothing useful</span></div>
+    <div class="f-mask" style="position: absolute; top: 762px; left: 1014px; width: 200px; height: 60px"><svg id="s7-deco" viewBox="0 0 200 60" width="200" height="60" aria-hidden="true" style="display: block; fill: none; stroke: var(--f-mute); stroke-width: 4; stroke-linecap: round"><path d="M6 30c16-22 32-22 48 0s32 22 48 0 32-22 48 0 32 22 44 6" /></svg></div>
+    <div class="v-label v-row f-mask" style="top: 770px; left: 1240px"><span id="s7-skip"><svg class="f-icon" data-icon="skip"></svg>Decorative: skipped</span></div>
+
+    <!-- structure: a real heading beside big bold text -->
+    <div id="s7-h-bg1" class="v-field" style="top: 320px; left: 150px; width: 780px; height: 520px"></div>
+    <div id="s7-h-bg2" class="v-field" style="top: 320px; left: 990px; width: 780px; height: 520px"></div>
+    <div class="v-label f-mask" style="top: 346px; left: 190px"><span id="s7-l-real">A real heading</span></div>
+    <div class="v-label f-mask" style="top: 346px; left: 1030px"><span id="s7-l-bold">Big, bold text</span></div>
+    <div class="v-big f-mask" style="top: 396px; left: 190px; font-size: 56px"><span id="s7-pf1">Permit fees</span></div>
+    <div class="v-big f-mask" style="top: 396px; left: 1030px; font-size: 56px"><span id="s7-pf2">Permit fees</span></div>
+    <div class="v-grow-x v-bar" style="top: 488px; left: 190px; width: 560px"></div>
+    <div class="v-grow-x v-bar" style="top: 518px; left: 190px; width: 480px"></div>
+    <div class="v-grow-x v-bar" style="top: 488px; left: 1030px; width: 560px"></div>
+    <div class="v-grow-x v-bar" style="top: 518px; left: 1030px; width: 480px"></div>
+    <div class="v-label v-row f-mask" style="top: 566px; left: 190px"><span id="s7-sr1"><svg class="f-icon" data-icon="speaker"></svg>Screen reader says</span></div>
+    <div class="v-label v-row f-mask" style="top: 566px; left: 1030px"><span id="s7-sr2"><svg class="f-icon" data-icon="speaker"></svg>Screen reader says</span></div>
+    <div id="s7-g2" class="f-glider"></div>
+    <div id="s7-say1" class="v-target v-quote" style="top: 626px; left: 166px; width: 748px; height: 120px">
+      <div class="f-mask"><span>“Heading level 1,</span></div>
+      <div class="f-mask"><span>Permit fees”</span></div>
+    </div>
+    <div id="s7-say2" class="v-target v-quote" style="top: 626px; left: 1006px; width: 748px; height: 120px; font-size: 34px">
+      <div class="f-mask"><span>“Permit fees fees are due by May 1 pay</span></div>
+      <div class="f-mask"><span>online or in person the office is open…”</span></div>
+    </div>
+    <div class="v-verdict v-pass f-mask" style="top: 768px; left: 190px"><span id="s7-v1"><svg class="f-icon" data-icon="check"></svg>Passes: structure announced</span></div>
+    <div class="v-verdict v-fail f-mask" style="top: 768px; left: 1030px"><span id="s7-v2"><svg class="f-icon" data-icon="cross"></svg>Fails: no structure</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s7-text", 51.5); // fallback = length when written
+    const OUT = Math.max(49.9, DUR - A.D); // never before "...wall of text."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s7-text"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "First: perceivable. Information has to be presented in a way every
+    //       resident can take in, whether they see it, hear it, or read it
+    //       through braille or speech." -----------------------------------
+    A.rise(tl, "#s7-t1", 2.16);
+    A.rise(tl, "#s7-way", 3.36); // "...presented in a way every resident can take in"
+    [["#s7-see", 6.56], ["#s7-hear", 7.2], ["#s7-read", 8.56]].forEach(function (r) {
+      A.rise(tl, r[0], r[1]);
+      A.assemble(tl, $(r[0] + " .f-icon"), r[1] + 0.3);
+    });
+
+    // ---- "The most familiar example is text alternatives." ------------------
+    A.sink(tl, ["#s7-t1", "#s7-way", "#s7-see", "#s7-hear", "#s7-read"], 9.9);
+    A.rise(tl, "#s7-t2", 10.6);
+    // "Every meaningful image needs a short text description, called alt text..."
+    A.growY(tl, "#s7-chart-bg", 13.28);
+    A.rise(tl, "#s7-ct", 21.04); // "A chart of permit wait times..."
+    A.rise(tl, "#s7-ex", 22.0);
+    A.growX(tl, "#s7-axis", 14.24);
+    $$(".s7-bar").forEach(function (b, i) { A.growY(tl, b, 14.74 + i * 0.12); });
+    A.rise(tl, "#s7-alt-l", 16.56);
+    // "...so a screen reader can tell the user what the image shows."
+    A.rise(tl, "#s7-aloud", 17.84);
+    A.assemble(tl, $("#s7-aloud .f-icon"), 18.2);
+    A.sink(tl, "#s7-aloud", 23.9);
+    // "...needs alt text that conveys what the chart shows, not just the words
+    //  'bar chart.'"
+    A.rise(tl, $$("#s7-good .f-mask > span"), 24.48);
+    A.rise(tl, "#s7-vg", 25.1);
+    A.assemble(tl, $("#s7-vg .f-icon"), 25.4);
+    A.rise(tl, $$("#s7-weak .f-mask > span"), 26.64);
+    A.rise(tl, "#s7-vw", 27.3);
+    A.assemble(tl, $("#s7-vw .f-icon"), 27.6);
+    A.hops(tl, "#s7-g1", [
+      { at: 24.6, el: $("#s7-good"), rect: A.box("#s7-good") },
+      { at: 27.12, el: $("#s7-weak"), rect: A.box("#s7-weak") }
+    ], 31.6);
+    // "Decorative images, on the other hand, should be marked so screen
+    //  readers skip them."
+    A.rise(tl, "#s7-deco", 28.16);
+    A.rise(tl, "#s7-skip", 31.84);
+    A.assemble(tl, $("#s7-skip .f-icon"), 32.1);
+
+    // ---- "Structure is part of this, too." ----------------------------------
+    const part1 = ["#s7-t2", "#s7-ct", "#s7-ex", "#s7-alt-l", "#s7-deco", "#s7-skip", "#s7-vg", "#s7-vw"]
+      .concat($$("#s7-good .f-mask > span, #s7-weak .f-mask > span"));
+    A.sink(tl, part1, 32.72);
+    A.shrinkX(tl, "#s7-axis", 32.72);
+    A.shrinkY(tl, $$(".s7-bar").concat(["#s7-chart-bg"]), 33.2);
+    A.rise(tl, "#s7-t3", 33.4);
+    // "When a page uses real headings, lists, and table headers, assistive
+    //  technology can announce that structure."
+    A.growY(tl, "#s7-h-bg1", 34.64);
+    A.rise(tl, "#s7-l-real", 35.2);
+    A.rise(tl, "#s7-pf1", 35.68);
+    A.growX(tl, $$('#s7-h-bg1 ~ .v-bar[style*="left: 190px"]'), 36.72);
+    A.rise(tl, "#s7-sr1", 38.24);
+    A.rise(tl, $$("#s7-say1 .f-mask > span"), 39.6);
+    A.rise(tl, "#s7-v1", 40.32);
+    A.assemble(tl, $("#s7-v1 .f-icon"), 40.6);
+    // "When someone just makes text big and bold to look like a heading, the
+    //  page looks right, but a screen reader user hears one long, flat wall."
+    A.growY(tl, "#s7-h-bg2", 41.04);
+    A.rise(tl, "#s7-l-bold", 41.6);
+    A.rise(tl, "#s7-pf2", 42.48);
+    A.growX(tl, $$('#s7-h-bg1 ~ .v-bar[style*="left: 1030px"]'), 44.0);
+    A.rise(tl, "#s7-sr2", 45.76);
+    A.rise(tl, $$("#s7-say2 .f-mask > span"), 46.4);
+    A.rise(tl, "#s7-v2", 47.6);
+    A.assemble(tl, $("#s7-v2 .f-icon"), 47.9);
+    A.hops(tl, "#s7-g2", [
+      { at: 39.8, el: $("#s7-say1"), rect: A.box("#s7-say1") },
+      { at: 46.6, el: $("#s7-say2"), rect: A.box("#s7-say2") }
+    ], OUT - A.D);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s7-text"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s7-text"] = tl;
+    tl.seek(0);
+  </script>
+</template>

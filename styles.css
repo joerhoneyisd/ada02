@@ -253,3 +253,926 @@ body {
   height: 6px;
 }
 
+
+/* ==========================================================================
+   5. VIDEO 2 SHARED PIECES  (used by most scene-NN-*.html files)
+   Page titles, white fields, pass / fail labels, a list of points on the
+   left beside a demo stage on the right, and the highlight's targets.
+   ========================================================================== */
+/* page title (scenes without the POUR rail) */
+.v-title {
+  position: absolute;
+  top: 100px;
+  left: var(--margin-left);
+  font-weight: var(--weight-display);
+  font-size: var(--text-page-title);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+/* page title under the POUR rail (scenes 6 to 13) */
+.v-title-r {
+  position: absolute;
+  top: 196px;
+  left: var(--margin-left);
+  font-weight: var(--weight-display);
+  font-size: 64px;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+/* a pale field things sit on: no border, no shadow; grows up into place */
+.v-field {
+  position: absolute;
+  border-radius: var(--radius-card);
+  background: var(--f-card);
+}
+/* quiet mono label ("Example", "Screen reader says") */
+.v-label {
+  position: absolute;
+  color: var(--f-mute);
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+/* one line of text that rises from behind its own edge */
+.v-line {
+  position: absolute;
+  font-size: var(--text-item);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.v-line b,
+.v-strong {
+  font-weight: var(--weight-bold);
+}
+.v-big {
+  position: absolute;
+  font-weight: var(--weight-display);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+/* an icon + text row inside a mask */
+.v-row > span,
+.v-row.v-flex {
+  display: flex !important;
+  align-items: center;
+  gap: 16px;
+}
+.v-row .f-icon {
+  width: 48px;
+  height: 48px;
+}
+/* a box the highlight can land on (its text turns white under it) */
+.v-target {
+  position: absolute;
+  border-radius: var(--radius);
+  color: var(--f-ink);
+}
+/* .v-fill: the target's one line of text fills it, centred vertically */
+.v-fill > .f-mask {
+  height: 100%;
+  padding-bottom: 0;
+}
+.v-fill > .f-mask > span {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+}
+.v-fill .f-icon {
+  width: 44px;
+  height: 44px;
+}
+/* Passes / Fails: always an icon AND a word, never colour alone */
+.v-verdict {
+  position: absolute;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+  white-space: nowrap;
+}
+.v-verdict > span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.v-verdict .f-icon {
+  width: 44px;
+  height: 44px;
+}
+.v-pass {
+  color: var(--f-green);
+}
+.v-fail {
+  color: var(--f-warm-text);
+}
+/* a form field or button outline: thin, nothing heavier */
+.v-outline {
+  border: 2px solid color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: var(--radius);
+}
+/* the points list on the left of a demo stage */
+.v-point {
+  position: absolute;
+  left: 126px;
+  border-radius: var(--radius);
+  padding: 0 24px;
+  height: 72px;
+  font-size: 38px;
+  white-space: nowrap;
+}
+.v-point > .f-mask {
+  height: 72px;
+  padding-bottom: 0;
+}
+.v-point > .f-mask > span {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 72px;
+}
+.v-point .f-icon {
+  width: 44px;
+  height: 44px;
+}
+/* the demo stage on the right; its contents leave behind its own edge */
+.v-stage {
+  position: absolute;
+  top: 330px;
+  left: 1000px;
+  width: 770px;
+  height: 520px;
+  overflow: hidden;
+}
+.v-stage > * {
+  position: absolute;
+}
+/* a key (Tab, Enter, Esc) */
+.v-key {
+  display: inline-block;
+  border-radius: 8px;
+  background: var(--f-warm);
+  padding: 8px 20px;
+  color: var(--f-ink);
+  font-weight: 600;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+/* a mock page drawn on the stage: grey bars stand in for text */
+.v-bar {
+  position: absolute;
+  border-radius: 6px;
+  background: rgba(26, 31, 54, 0.18);
+  height: 14px;
+}
+.v-bar-dark {
+  background: rgba(26, 31, 54, 0.55);
+}
+
+/* ==========================================================================
+   6. THE POUR RAIL  (compositions/pour-rail.html, over scenes 6 to 13)
+   Four letters across the top. The highlight sits on the principle the
+   scene is about; its name and icon sit to the right (not colour alone).
+   ========================================================================== */
+.v-rail-box {
+  position: absolute;
+  top: 96px;
+  width: 64px;
+  height: 64px;
+}
+.v-rail-box > span {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  font-weight: 600;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+.v-rail-name {
+  position: absolute;
+  top: 96px;
+  left: 520px;
+  height: 64px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+  white-space: nowrap;
+}
+.v-rail-name > span {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 64px;
+}
+.v-rail-name .f-icon {
+  width: 44px;
+  height: 44px;
+}
+
+/* ==========================================================================
+   7. SCENE 1: WHY THIS VIDEO EXISTS  (scene-01-why.html)
+   The standard as one chip; a question; four role cards; then a page that
+   works beside one that breaks (each marked by icon and word).
+   ========================================================================== */
+#s1-chip {
+  top: 290px;
+  left: 150px;
+  width: 900px;
+  height: 220px;
+}
+#s1-chip > * {
+  position: absolute;
+}
+#s1-book {
+  top: 62px;
+  left: 40px;
+  width: 96px;
+  height: 96px;
+}
+#s1-book .f-icon {
+  width: 96px;
+  height: 96px;
+}
+#s1-wcag {
+  top: 22px;
+  left: 172px;
+  font-size: var(--text-title);
+}
+#s1-levels {
+  top: 148px;
+  left: 178px;
+  font-weight: var(--weight-bold);
+  font-size: 44px;
+  white-space: nowrap;
+}
+#s1-q-bg {
+  top: 290px;
+  left: 1090px;
+  border-radius: var(--radius-card);
+  background: var(--f-warm);
+  width: 220px;
+  height: 220px;
+}
+#s1-q {
+  top: 290px;
+  left: 1090px;
+  width: 220px;
+  height: 220px;
+  font-size: 180px;
+  line-height: 220px;
+  text-align: center;
+}
+/* role cards */
+.s1-card {
+  top: 300px;
+  width: 384px;
+  height: 340px;
+}
+.s1-card > * {
+  position: absolute;
+  left: 36px;
+}
+.s1-card .s1-ic {
+  top: 40px;
+  width: 88px;
+  height: 88px;
+  overflow: hidden;
+}
+.s1-card .f-icon {
+  width: 88px;
+  height: 88px;
+}
+.s1-card .s1-verb {
+  top: 172px;
+  font-weight: var(--weight-display);
+  font-size: 64px;
+  letter-spacing: -0.02em;
+}
+.s1-card .s1-obj {
+  top: 258px;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+/* the two mock pages */
+.s1-page {
+  top: 300px;
+  width: 780px;
+  height: 470px;
+  overflow: hidden;
+}
+.s1-page-in {
+  position: absolute;
+  inset: 0;
+}
+.s1-page-in > * {
+  position: absolute;
+}
+.s1-field {
+  border: 2px solid rgba(26, 31, 54, 0.45);
+  border-radius: var(--radius);
+  width: 420px;
+  height: 64px;
+}
+.s1-btn {
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius);
+  width: 200px;
+  height: 64px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+}
+.s1-small {
+  font-size: var(--text-say);
+}
+
+/* ==========================================================================
+   8. SCENE 2: SERIES TITLE  (scene-02-title.html; video 1's title card)
+   ========================================================================== */
+.f-seal {
+  position: absolute;
+  top: 110px;
+  left: 1640px;
+  width: 130px;
+  height: 130px;
+}
+#s2-head {
+  top: 286px;
+  left: 126px;
+  padding: 12px 24px;
+  width: 1150px;
+  height: 252px;
+  font-weight: var(--weight-display);
+  font-size: var(--text-title);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+#s2-sub {
+  top: 590px;
+  left: 126px;
+  padding: 0 24px;
+  width: 1340px;
+  height: 88px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-subtitle);
+}
+
+/* ==========================================================================
+   9. SCENE 3: IN THIS VIDEO  (scene-03-agenda.html; video 1's roadmap rows)
+   ========================================================================== */
+.s3-item {
+  padding: 0 24px;
+  width: 790px;
+  height: 96px;
+  font-size: var(--text-item);
+  white-space: nowrap;
+}
+.s3-item .f-icon {
+  width: 58px !important;
+  height: 58px !important;
+}
+.s3-item b {
+  width: 30px;
+  font-weight: var(--weight-bold);
+}
+
+/* ==========================================================================
+   10. SCENE 4: WHAT IS WCAG?  (scene-04-wcag.html)
+   The four letters stand in a column; each word slides out beside its letter.
+   A timeline from 2.0 to 2.1 on the right. Then a ruler everyone shares.
+   ========================================================================== */
+.s4-letter {
+  position: absolute;
+  left: 150px;
+  width: 80px;
+  font-weight: var(--weight-display);
+  font-size: 80px;
+  line-height: 1;
+}
+.s4-letter > span {
+  background: var(--f-focus);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.s4-word {
+  position: absolute;
+  left: 250px;
+  font-weight: var(--weight-bold);
+  font-size: 56px;
+  line-height: 80px;
+  white-space: nowrap;
+}
+.s4-ver {
+  position: absolute;
+  top: 236px;
+  font-weight: var(--weight-display);
+  font-size: 72px;
+  letter-spacing: -0.02em;
+}
+.s4-chip {
+  left: 1010px;
+  padding: 0 24px;
+  width: 640px;
+  height: 76px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-item);
+  white-space: nowrap;
+}
+/* the shared yardstick: a long field with tick marks along its top edge */
+#s4-ticks {
+  position: absolute;
+  top: 300px;
+  left: 190px;
+  background:
+    repeating-linear-gradient(90deg, var(--f-ink) 0 3px, transparent 3px 154px) 0 0 / 100% 56px no-repeat,
+    repeating-linear-gradient(90deg, var(--f-mute) 0 2px, transparent 2px 30.8px) 0 0 / 100% 28px no-repeat;
+  width: 1543px;
+  height: 56px;
+}
+.s4-who {
+  top: 560px;
+  padding: 28px 32px;
+  width: 500px;
+  height: 230px;
+}
+.s4-who > * {
+  position: relative;
+}
+.s4-who .f-icon {
+  width: 72px;
+  height: 72px;
+}
+.s4-who-n {
+  margin-top: 18px;
+  font-weight: var(--weight-bold);
+  font-size: 44px;
+}
+.s4-who-d {
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   11. SCENE 5: SUCCESS CRITERIA AND THE THREE LEVELS  (scene-05-levels.html)
+   Left: one criterion (passes or fails), then the County's 50. Right: three
+   nested levels, A inside AA inside AAA, each a separate field.
+   ========================================================================== */
+.s5-lvl {
+  position: absolute;
+  border: 1.5px solid var(--f-line);
+  border-radius: var(--radius-card);
+}
+#s5-aaa {
+  top: 250px;
+  left: 930px;
+  background: rgba(255, 255, 255, 0.35);
+  width: 840px;
+  height: 600px;
+}
+#s5-aa {
+  top: 350px;
+  left: 970px;
+  background: rgba(255, 255, 255, 0.6);
+  width: 760px;
+  height: 460px;
+}
+#s5-a {
+  top: 450px;
+  left: 1010px;
+  background: rgba(255, 255, 255, 0.92);
+  width: 680px;
+  height: 320px;
+}
+.s5-name {
+  padding: 0 20px;
+  width: 250px;
+  height: 72px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-item);
+  white-space: nowrap;
+}
+.s5-count {
+  position: absolute;
+  font-weight: var(--weight-display);
+  font-size: 56px;
+  text-align: right;
+  width: 100px;
+}
+.s5-tag {
+  position: absolute;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+  white-space: nowrap;
+}
+.s5-tag > span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.s5-tag .f-icon {
+  width: 44px;
+  height: 44px;
+}
+.s5-verdict {
+  top: 486px;
+  padding: 0 20px;
+  width: 250px;
+  height: 80px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-item);
+}
+#s5-bracket {
+  position: absolute;
+  top: 350px;
+  left: 944px;
+  border-radius: 3px;
+  background: var(--f-focus);
+  width: 8px;
+  height: 460px;
+}
+.s5-fifty {
+  position: absolute;
+  top: 330px;
+  left: 150px;
+  font-weight: var(--weight-display);
+  font-size: 200px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.s5-fifty > span {
+  background: var(--f-focus);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ==========================================================================
+   12. SCENE 6: THE FOUR PRINCIPLES  (scene-06-pour.html)
+   Four cards, P O U R. Then a County building drawn line by line; each
+   principle's question sits on the right and its letter tag by the part of
+   the building it is about. Then the building becomes a web page.
+   ========================================================================== */
+.s6-card {
+  top: 270px;
+  padding: 32px;
+  width: 384px;
+  height: 470px;
+}
+.s6-card > * {
+  position: relative;
+}
+.s6-letter {
+  font-weight: var(--weight-display);
+  font-size: 180px;
+  line-height: 1;
+}
+.s6-card .f-icon {
+  margin-top: 30px;
+  width: 72px;
+  height: 72px;
+}
+.s6-word {
+  margin-top: 18px;
+  font-weight: var(--weight-bold);
+  font-size: 40px;
+  white-space: nowrap;
+}
+#s6-building {
+  position: absolute;
+  top: 320px;
+  left: 150px;
+  width: 780px;
+  height: 540px;
+}
+#s6-building svg {
+  display: block;
+  overflow: visible;
+  fill: none;
+  stroke: var(--f-ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+#s6-building text {
+  fill: var(--f-ink);
+  stroke: none;
+  font-weight: 700;
+  font-size: 30px;
+  font-family: var(--font-text);
+}
+.s6-q {
+  left: 990px;
+  padding: 0 24px;
+  width: 780px;
+  height: 96px;
+  font-size: 38px;
+  white-space: nowrap;
+}
+.s6-q b {
+  width: 40px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+/* a principle's letter tag beside the part of the building it is about */
+.s6-tag {
+  position: absolute;
+  border-radius: var(--radius);
+  background: var(--f-focus);
+  width: 56px;
+  height: 56px;
+  overflow: hidden;
+}
+.s6-tag > span {
+  display: grid;
+  place-items: center;
+  height: 56px;
+  color: var(--f-on);
+  font-weight: 600;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+/* the web page the building turns into */
+#s6-web {
+  position: absolute;
+  top: 320px;
+  left: 150px;
+  width: 780px;
+  height: 540px;
+  overflow: hidden;
+}
+#s6-web-in {
+  position: absolute;
+  inset: 0;
+}
+#s6-web-in > * {
+  position: absolute;
+}
+
+/* ==========================================================================
+   13. PRINCIPLE SCENES 7 TO 13  (pieces they share)
+   ========================================================================== */
+/* a quote: what alt text or a screen reader says */
+.v-quote {
+  padding: 18px 24px;
+  font-size: 38px;
+  line-height: 1.25;
+}
+.v-quote > .f-mask > span {
+  display: block;
+}
+/* a dark video player */
+.v-player {
+  position: absolute;
+  border-radius: var(--radius-card);
+  background: var(--f-ink);
+  overflow: hidden;
+}
+.v-player > * {
+  position: absolute;
+}
+.v-on {
+  color: var(--f-on);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+}
+/* a cell of the 2 x 2 grid (Scene 8) */
+.v-cell-l {
+  padding: 24px 20px;
+  width: 348px;
+  height: 210px;
+}
+.v-cell-l > * {
+  position: relative;
+}
+.v-cell-l .f-icon {
+  width: 56px;
+  height: 56px;
+}
+.v-cell-n {
+  margin-top: 14px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.v-cell-d {
+  margin-top: 6px;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+/* a demo on the stage: arrives from below the stage edge, leaves the same way */
+.v-demo {
+  position: absolute;
+  inset: 0;
+}
+.v-demo > * {
+  position: absolute;
+}
+.v-white {
+  border-radius: var(--radius-card);
+  background: #ffffff;
+}
+
+/* ==========================================================================
+   14. SCENE 14: TRY IT YOURSELF  (scene-14-try-it.html)
+   Five rows: a box (a tick draws into it at the end), the number, the step
+   and its principle letter. A mini demo for each row on the right.
+   ========================================================================== */
+.s14-row {
+  left: 126px;
+  padding: 0 24px;
+  width: 900px;
+  height: 88px;
+  font-size: var(--text-item);
+  white-space: nowrap;
+}
+.s14-row b {
+  width: 28px;
+  font-weight: var(--weight-bold);
+}
+.s14-row i {
+  margin-left: auto;
+  border: 2px solid currentColor;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-style: normal;
+  font-weight: 600;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+.s14-box {
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 8px;
+  width: 48px;
+  height: 48px;
+}
+.s14-box .f-icon {
+  width: 40px !important;
+  height: 40px !important;
+}
+
+/* ==========================================================================
+   15. SCENE 16: YOUR ROLE  (scene-16-roles.html; Video 1's role icons)
+   ========================================================================== */
+.s16-card {
+  top: 250px;
+  padding: 28px 24px;
+  width: 308px;
+  height: 340px;
+}
+.s16-card > * {
+  position: relative;
+}
+.s16-card .f-icon {
+  width: 64px;
+  height: 64px;
+}
+.s16-n {
+  margin-top: 16px;
+  font-weight: var(--weight-bold);
+  font-size: 34px;
+  line-height: 1.1;
+}
+.s16-d {
+  margin-top: 12px;
+  font-size: var(--text-say);
+  line-height: 1.2;
+}
+.s16-strip {
+  display: flex;
+  position: absolute;
+  top: 612px;
+  gap: 8px;
+}
+.s16-l {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  padding-bottom: 0;
+}
+.s16-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  background: var(--f-warm);
+}
+.s16-l > span {
+  display: grid;
+  position: relative;
+  place-items: center;
+  border-radius: var(--radius);
+  height: 60px;
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+}
+.s16-on > span {
+  color: var(--f-ink);
+  font-weight: 800;
+}
+.s16-off > span {
+  border: 2px solid var(--f-line);
+  color: var(--f-mute);
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   16. SCENES 17 TO 19: RECAP, WHAT'S NEXT, END CARD
+   ========================================================================== */
+.s17-row {
+  left: 990px;
+  width: 780px;
+  height: 116px;
+}
+.s17-row > * {
+  position: absolute;
+}
+.s17-k {
+  top: 18px;
+  left: 24px;
+  font-weight: var(--weight-display);
+  font-size: 64px;
+  line-height: 1.1;
+}
+.s17-w {
+  top: 14px;
+  left: 110px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-item);
+}
+.s17-d {
+  top: 64px;
+  left: 110px;
+  font-size: var(--text-say);
+  white-space: nowrap;
+}
+.s18-vid {
+  top: 250px;
+  padding: 26px 30px;
+  width: 520px;
+  height: 160px;
+}
+.s18-vid > * {
+  position: relative;
+}
+.s18-vt {
+  margin-top: 10px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-item);
+  white-space: nowrap;
+}
+.s18-ics {
+  display: flex;
+  position: absolute !important;
+  top: 26px;
+  right: 30px;
+  gap: 10px;
+}
+.s18-ics .f-icon {
+  width: 48px;
+  height: 48px;
+}
+.s18-guide {
+  top: 500px;
+  padding: 0 20px;
+  width: 308px;
+  height: 140px;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-say);
+  white-space: nowrap;
+}
+#s19-seal {
+  position: absolute;
+  top: 290px;
+  left: 150px;
+  width: 220px;
+  height: 220px;
+}
+.f-end {
+  position: absolute;
+  left: 440px;
+  font-weight: var(--weight-display);
+  font-size: 80px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.f-end-sub {
+  position: absolute;
+  top: 620px;
+  left: 444px;
+  color: var(--f-mute);
+  font-size: var(--text-say);
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+.s18-guide > .f-mask > span {
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+}

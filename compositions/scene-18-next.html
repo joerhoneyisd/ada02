@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="s18-next"
+    data-width="1920"
+    data-height="1080"
+  >
+    <!-- Script Scene 18 "What's Next" (narration: EL_Megan - scene 18.mp3).
+         The series strip: Video 1 (watched), Video 2 (you are here), Video 3
+         (next; focus lands on it). Then the five role guides, focus moving
+         along them; then the closing line. -->
+    <div class="v-title f-mask"><span id="s18-title">What's next</span></div>
+    <div id="s18-bg1" class="v-field" style="top: 250px; left: 150px; width: 520px; height: 160px"></div>
+    <div id="s18-bg2" class="v-field" style="top: 250px; left: 700px; width: 520px; height: 160px"></div>
+    <div id="s18-bg3" class="v-field" style="top: 250px; left: 1250px; width: 520px; height: 160px"></div>
+    <div id="s18-g1" class="f-glider f-glider-card"></div>
+    <div id="s18-v1" class="v-target s18-vid" style="left: 150px">
+      <div class="v-label f-mask" style="position: relative"><span>Video 1 · watched</span></div>
+      <div class="s18-vt f-mask"><span>Introduction</span></div>
+    </div>
+    <div id="s18-v2" class="v-target s18-vid" style="left: 700px">
+      <div class="v-label f-mask" style="position: relative"><span>Video 2 · you are here</span></div>
+      <div class="s18-vt f-mask"><span>WCAG in plain language</span></div>
+    </div>
+    <div id="s18-v3" class="v-target s18-vid" style="left: 1250px">
+      <div class="v-label f-mask" style="position: relative; color: inherit"><span>Video 3 · next</span></div>
+      <div class="s18-vt f-mask"><span>The compliance process</span></div>
+      <div class="s18-ics"><svg class="f-icon" data-icon="gauge"></svg><svg class="f-icon" data-icon="cycle"></svg></div>
+    </div>
+
+    <div class="v-label f-mask" style="top: 456px; left: 150px"><span id="s18-then">Then, the guide for your role</span></div>
+    <div id="s18-g2" class="f-glider"></div>
+    <div id="s18-r1" class="v-target v-fill s18-guide" style="left: 150px"><div class="f-mask"><span><svg class="f-icon" data-icon="podium"></svg>Executive</span></div></div>
+    <div id="s18-r2" class="v-target v-fill s18-guide" style="left: 478px"><div class="f-mask"><span><svg class="f-icon" data-icon="house"></svg>Website owner</span></div></div>
+    <div id="s18-r3" class="v-target v-fill s18-guide" style="left: 806px"><div class="f-mask"><span><svg class="f-icon" data-icon="clipboard"></svg>Coordinator</span></div></div>
+    <div id="s18-r4" class="v-target v-fill s18-guide" style="left: 1134px"><div class="f-mask"><span><svg class="f-icon" data-icon="code"></svg>Design and dev</span></div></div>
+    <div id="s18-r5" class="v-target v-fill s18-guide" style="left: 1462px"><div class="f-mask"><span><svg class="f-icon" data-icon="pencildoc"></svg>Content author</span></div></div>
+    <div class="v-line f-mask" style="top: 680px; left: 150px; font-weight: 700; font-size: 56px"><span id="s18-close">You now have the vocabulary.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
+
+    // ---- Clip length -------------------------------------------------------
+    const DUR = A.clipLength("s18-next", 18); // fallback = length when written
+    const OUT = Math.max(16.2, DUR - A.D); // never before "...follow along."
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    A.buildAll('[data-composition-id="s18-next"]');
+
+    // Cue times = seconds into the narration (the audio starts with this clip)
+    // ---- "Next up is Video Three, which explains how compliance is measured,
+    //       from the Siteimprove score to manual testing and the remediation
+    //       lifecycle." ---------------------------------------------------------
+    A.rise(tl, "#s18-title", 0);
+    A.growY(tl, ["#s18-bg1", "#s18-bg2", "#s18-bg3"], 0.2);
+    A.rise(tl, $$("#s18-v1 .f-mask > span, #s18-v2 .f-mask > span"), 0.6);
+    A.rise(tl, $$("#s18-v3 .f-mask > span"), 0.8);
+    const ics = $$("#s18-v3 .f-icon");
+    A.assemble(tl, ics[0], 4.24); // the score
+    A.assemble(tl, ics[1], 6.96); // the remediation lifecycle
+    A.hops(tl, "#s18-g1", [{ at: 1.1, el: $("#s18-v3"), rect: A.box("#s18-v3") }], OUT - A.D);
+    // ---- "After that, jump to the guide for your role, or keep watching in
+    //       order." --------------------------------------------------------------
+    A.rise(tl, "#s18-then", 8.72);
+    const G = [9.44, 9.94, 10.44, 10.94, 11.44];
+    G.forEach(function (t, i) {
+      const r = $("#s18-r" + (i + 1));
+      A.rise(tl, r.querySelector(".f-mask > span"), 9.0 + i * 0.1);
+      A.assemble(tl, r.querySelector(".f-icon"), t);
+    });
+    A.hops(tl, "#s18-g2", G.map(function (t, i) {
+      return { at: t, el: $("#s18-r" + (i + 1)), rect: A.box("#s18-r" + (i + 1)) };
+    }), 12.4);
+    // ---- "Either way, you now have the vocabulary to follow along." ---------
+    A.rise(tl, "#s18-close", 13.52);
+
+    // ---- Exit (timed from the END of the clip: one move, ending at the end) --
+    A.clear(tl, '[data-composition-id="s18-next"]', OUT);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s18-next"] = tl;
+    tl.seek(0);
+  </script>
+</template>
