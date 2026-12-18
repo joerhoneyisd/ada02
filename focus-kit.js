@@ -335,7 +335,7 @@
            ["d", '<path d="M19.5 28.5l9-9"/>']],
     // a browser window: frame, toolbar line, then its three dots slide in
     browser: [["d", '<rect x="5" y="9" width="38" height="30" rx="3"/>'], ["d", '<path d="M9 17.5h30"/>'],
-              ["s", '<path d="M10.5 13.25h.5M15 13.25h.5M19.5 13.25h.5"/>', [7, 10.6, 34, 5.4], -14, 0]],
+              ["s", '<path d="M10.5 13.25h.5M15 13.25h.5M19.5 13.25h.5"/>', [7, 10.6, 34, 5.4], -16, 0]],
     // a phone: body, speaker slot, home bar
     phone: [["d", '<rect x="14" y="5" width="20" height="38" rx="4"/>'], ["d", '<path d="M21.5 10h5"/>'],
             ["d", '<path d="M21.5 37.5h5"/>']],
@@ -377,12 +377,12 @@
     bulb: [["d", '<path d="M19 32c0-4.5-7-7.5-7-14.5a12 12 0 0 1 24 0c0 7-7 10-7 14.5Z"/>'],
            ["d", '<path d="M19.5 37h9"/>'], ["d", '<path d="M21.5 42h5"/>']],
     plug: [["d", '<path d="M14 15h20v6a10 10 0 0 1-20 0Z"/>'],
-           ["s", '<path d="M19 5.5v6M29 5.5v6"/>', [10, 0, 28, 13.4], 0, 8],
+           ["s", '<path d="M19 5.5v6M29 5.5v6"/>', [10, 0, 28, 13.4], 0, 11],
            ["d", '<path d="M24 34v9"/>']],
     // three stacked layers (the levels)
     layers: [["d", '<path d="M24 7 41 15.5 24 24 7 15.5Z"/>'],
-             ["s", '<path d="M7 23.5 24 32l17-8.5"/>', [0, 20, 48, 14], 0, -8],
-             ["s", '<path d="M7 31.5 24 40l17-8.5"/>', [0, 28, 48, 14], 0, -8]],
+             ["s", '<path d="M7 23.5 24 32l17-8.5"/>', [0, 22, 48, 12], 0, -12],
+             ["s", '<path d="M7 31.5 24 40l17-8.5"/>', [0, 30, 48, 12], 0, -12]],
     // a circle, then its right half fills in from behind the centre line
     contrast: [["d", '<circle cx="24" cy="24" r="17"/>'],
                ["s", '<path class="solid" d="M24 7a17 17 0 0 1 0 34Z"/>', [24, 0, 24, 48], -17, 0]],
@@ -408,7 +408,7 @@
              ["d", '<path d="m17.5 24 4.5 4.5 9-9.5"/>']],
     gauge: [["d", '<path d="M8 33a16 16 0 0 1 32 0"/>'], ["d", '<path d="M24 33l7-9"/>'], ["d", '<path d="M19 39.5h10"/>']],
     ruler: [["d", '<rect x="4" y="17" width="40" height="14" rx="2"/>'],
-            ["s", '<path d="M10 17v5M16 17v3.5M22 17v5M28 17v3.5M34 17v5M40 17v3.5"/>', [4, 17, 40, 14], 0, -6]],
+            ["s", '<path d="M10 17v5M16 17v3.5M22 17v5M28 17v3.5M34 17v5M40 17v3.5"/>', [4, 17, 40, 14], 0, -8]],
     // a contract: page, two lines, then a signature
     contract: [["d", '<rect x="9" y="5" width="30" height="38" rx="3"/>'], ["d", '<path d="M15 13h18"/>'],
                ["d", '<path d="M15 20h18"/>'], ["d", '<path d="M15 33c2-3.5 4-3.5 5 0s3 3.5 5 0 3-3.5 4 0"/>']],
