@@ -118,7 +118,9 @@
     A.shrinkX(tl, "#s4-line", 23.5);
     A.rise(tl, "#s4-title2", 24.4);
     A.growX(tl, "#s4-ruler", 25.92);
-    A.growX(tl, "#s4-ticks", 26.42);
+    // the ticks draw along the ruler while "Instead of arguing about whether a page
+    // is accessible enough..." is said (linear, one long grow)
+    tl.fromTo("#s4-ticks", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 3.6, ease: "none" }, 26.42);
     // ---- "...everyone measures against the same list of testable
     //       requirements..." ---------------------------------------------
     A.rise(tl, "#s4-same", 30.88);
