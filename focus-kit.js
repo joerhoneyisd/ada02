@@ -313,6 +313,8 @@
     captions: [["d", '<rect x="5" y="10" width="38" height="28" rx="4"/>'],
                ["d", '<path d="M11 24h12"/>'], ["d", '<path d="M27 24h10"/>'],
                ["d", '<path d="M11 30h18"/>'], ["d", '<path d="M33 30h4"/>']],
+    cc: [["d", '<rect x="5" y="11" width="38" height="26" rx="4"/>'],
+         ["d", '<path d="M21.5 20a5.5 5.5 0 1 0 0 8"/>'], ["d", '<path d="M35.5 20a5.5 5.5 0 1 0 0 8"/>']],
     magnifier: [["d", '<circle cx="20" cy="20" r="12"/>'], ["d", '<path d="M31.5 31.5 41 41"/>']],
     mic: [["d", '<rect x="18" y="5" width="12" height="21" rx="6"/>'],
           ["d", '<path d="M11 21a13 13 0 0 0 26 0"/>'],

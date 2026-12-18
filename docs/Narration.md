@@ -106,7 +106,7 @@ Three: look at the text and buttons. Is anything faint, or reliant on color alon
 
 Four: think about the images. If they disappeared, would the page still tell you what you need to know?
 
-And five: play any video with the sound off. Are there accurate captions?
+And five: play any video with the sound off and the captions turned on. Do accurate captions appear?
 
 If a page fails any of these, you've found a real barrier, and you've done what an accessibility tester does, on a small scale.
 

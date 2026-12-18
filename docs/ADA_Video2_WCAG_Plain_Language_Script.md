@@ -614,7 +614,7 @@ Three: look at the text and buttons. Is anything faint, or reliant on color alon
 
 Four: think about the images. If they disappeared, would the page still tell you what you need to know?
 
-And five: play any video with the sound off. Are there accurate captions?
+And five: play any video with the sound off and the captions turned on. Do accurate captions appear?
 
 If a page fails any of these, you've found a real barrier, and you've done what an accessibility tester does, on a small scale."
 
@@ -848,7 +848,7 @@ Treatment A end card on navy, identical to Video 1: County seal centered, series
 
 **[Scene 13]** Fourth: robust. Pages have to work reliably with today's browsers and with the assistive technologies people use, and keep working as those tools change. Behind the scenes, this means every interactive element, like a button, a menu, or a checkbox, tells assistive technology its name, what it is, and its current state, such as expanded, selected, or checked. Standard, well-formed code does most of this automatically. Custom-built components need extra work to get it right. Version two point one also added a requirement for status messages. When something changes on screen without moving focus, like "Item added to cart" or "Your form was submitted," a screen reader user has to be told about it, too. Otherwise, only sighted users know it happened.
 
-**[Scene 14]** You don't need special tools to start spotting these issues. Here's a five-step check you can try on any County page today. One: put your mouse aside and press the Tab key. Can you reach every link, button, and menu? Can you always see where you are? Two: zoom your browser to two hundred percent. Does everything still fit and work? Three: look at the text and buttons. Is anything faint, or reliant on color alone? Four: think about the images. If they disappeared, would the page still tell you what you need to know? And five: play any video with the sound off. Are there accurate captions? If a page fails any of these, you've found a real barrier, and you've done what an accessibility tester does, on a small scale.
+**[Scene 14]** You don't need special tools to start spotting these issues. Here's a five-step check you can try on any County page today. One: put your mouse aside and press the Tab key. Can you reach every link, button, and menu? Can you always see where you are? Two: zoom your browser to two hundred percent. Does everything still fit and work? Three: look at the text and buttons. Is anything faint, or reliant on color alone? Four: think about the images. If they disappeared, would the page still tell you what you need to know? And five: play any video with the sound off and the captions turned on. Do accurate captions appear? If a page fails any of these, you've found a real barrier, and you've done what an accessibility tester does, on a small scale.
 
 **[Scene 15]** How do we know whether a page meets W-C-A-G? Through two kinds of testing, which Video Three covers in detail. Automated scanning tools, like Siteimprove, are fast and consistent, and they catch many problems, such as missing alt text or low contrast. But according to the County's remediation guidance, a scan covers only about thirty percent of the standard. A tool can tell you an image has alt text. It can't tell you whether the alt text is any good. The rest depends on manual testing: real people using a keyboard, a screen reader, and good judgment. So a passing score is a good sign, but not a guarantee.
 

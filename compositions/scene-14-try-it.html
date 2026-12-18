@@ -69,7 +69,8 @@
       <div id="s14-d5" class="v-demo">
         <div class="v-player" style="top: 0; left: 0; width: 690px; height: 496px">
           <div class="v-label" style="top: 28px; left: 30px; color: rgba(255, 255, 255, 0.85)">Sound off</div>
-          <svg class="f-icon" data-icon="play" style="top: 160px; left: 305px; width: 80px; height: 80px; color: var(--f-on)"></svg>
+          <svg id="s14-cc" class="f-icon" data-icon="cc" style="top: 18px; left: 604px; width: 60px; height: 60px; color: var(--f-on)"></svg>
+          <svg id="s14-play" class="f-icon" data-icon="play" style="top: 160px; left: 305px; width: 80px; height: 80px; color: var(--f-on)"></svg>
           <div class="f-mask" style="top: 380px; left: 0; width: 690px; text-align: center"><span id="s14-cap" class="v-on" style="font-size: 40px">Your permit is ready.</span></div>
         </div>
       </div>
@@ -85,8 +86,8 @@
     const A = window.ADA; // shared moves and icons: focus-kit.js (loaded by index.html)
 
     // ---- Clip length -------------------------------------------------------
-    const DUR = A.clipLength("s14-try", 47.5); // fallback = length when written
-    const OUT = Math.max(45.6, DUR - A.D); // never before "...on a small scale."
+    const DUR = A.clipLength("s14-try", 49.0); // fallback = length when written
+    const OUT = Math.max(46.95, DUR - A.D); // never before "...on a small scale."
     const $ = (s) => document.querySelector(s);
     const $$ = (s) => Array.from(document.querySelectorAll(s));
     A.buildAll('[data-composition-id="s14-try"]');
@@ -108,11 +109,11 @@
     ROWS.forEach(function (t, i) { A.rise(tl, $("#s14-r" + (i + 1) + " .f-mask > span"), t); });
     A.hops(tl, "#s14-g", ROWS.map(function (t, i) {
       return { at: t + 0.2, el: $("#s14-r" + (i + 1)), rect: A.box("#s14-r" + (i + 1)) };
-    }), 38.1);
+    }), 39.5);
     // each row's POUR badge is white under the blue-green highlight (no gradient
     // on a gradient), then turns warm once the highlight has moved on
     ROWS.forEach(function (t, i) {
-      const away = i + 1 < ROWS.length ? ROWS[i + 1] + 0.2 : 38.1;
+      const away = i + 1 < ROWS.length ? ROWS[i + 1] + 0.2 : 39.5;
       tl.fromTo($("#s14-r" + (i + 1) + " .s14-warm"), { opacity: 0 },
         { opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, away + 0.2);
     });
@@ -150,21 +151,22 @@
     tl.to("#s14-img-in", { yPercent: 105, duration: A.D, ease: A.EASE }, 29.84); // the image slides away
     A.rise(tl, "#s14-alt", 30.64);
 
-    // ---- "And five: play any video with the sound off. Are there accurate
-    //       captions?" ---------------------------------------------------------
+    // ---- "And five: play any video with the sound off and the captions
+    //       turned on. Do accurate captions appear?" -----------------------------
     demoOut("#s14-d4", 33.2);
     demoIn("#s14-d5", 33.8);
-    A.assemble(tl, $("#s14-d5 .f-icon"), 34.24);
-    A.rise(tl, "#s14-cap", 37.04);
+    A.assemble(tl, $("#s14-play"), 34.16);
+    A.assemble(tl, $("#s14-cc"), 36.56); // "...and the captions turned on"
+    A.rise(tl, "#s14-cap", 37.9); // captions show once they are on
 
     // ---- "If a page fails any of these, you've found a real barrier, and
     //       you've done what an accessibility tester does, on a small scale." --
-    demoOut("#s14-d5", 38.0);
-    $$(".s14-box .f-icon").forEach(function (t, i) { A.assemble(tl, t, 38.6 + i * 0.3); });
-    A.rise(tl, "#s14-end1", 39.12);
-    A.rise(tl, "#s14-end2", 40.32);
-    A.rise(tl, "#s14-end3", 41.12);
-    A.rise(tl, "#s14-end4", 42.4);
+    demoOut("#s14-d5", 39.6);
+    $$(".s14-box .f-icon").forEach(function (t, i) { A.assemble(tl, t, 40.0 + i * 0.3); });
+    A.rise(tl, "#s14-end1", 40.48);
+    A.rise(tl, "#s14-end2", 41.68);
+    A.rise(tl, "#s14-end3", 42.48);
+    A.rise(tl, "#s14-end4", 43.76);
 
     // ---- Exit (timed from the END of the clip: one move, ending at the end) --
     A.clear(tl, '[data-composition-id="s14-try"]', OUT);

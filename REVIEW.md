@@ -1,6 +1,6 @@
 # Review: Video 2, Understanding WCAG 2.1 in Plain Language
 
-First full build, 2026-12-16. 19 scenes, 11:54.5 (714.5 s), 1920×1080 at 30 fps.
+First full build, 2026-12-16. 19 scenes, 11:56 (716 s), 1920×1080 at 30 fps.
 
 ## Creative calls
 

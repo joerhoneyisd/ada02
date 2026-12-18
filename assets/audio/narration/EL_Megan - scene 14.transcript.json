@@ -240,7 +240,7 @@
   {
    "text": "2.",
    "start": 15.6,
-   "end": 16.16
+   "end": 16.32
   },
   {
    "text": "Zoom",
@@ -460,12 +460,12 @@
   {
    "text": "to",
    "start": 32.48,
-   "end": 32.72
+   "end": 32.64
   },
   {
    "text": "know?",
-   "start": 32.72,
-   "end": 33.2
+   "start": 32.64,
+   "end": 32.96
   },
   {
    "text": "And",
@@ -475,182 +475,207 @@
   {
    "text": "5.",
    "start": 33.44,
-   "end": 34.24
+   "end": 34
   },
   {
    "text": "Play",
-   "start": 34.24,
-   "end": 34.72
+   "start": 34.16,
+   "end": 34.64
   },
   {
    "text": "any",
-   "start": 34.72,
-   "end": 34.96
+   "start": 34.64,
+   "end": 34.88
   },
   {
    "text": "video",
-   "start": 34.96,
-   "end": 35.28
+   "start": 34.88,
+   "end": 35.2
   },
   {
    "text": "with",
-   "start": 35.28,
+   "start": 35.2,
    "end": 35.44
   },
   {
    "text": "the",
    "start": 35.44,
-   "end": 35.6
+   "end": 35.52
   },
   {
    "text": "sound",
-   "start": 35.6,
-   "end": 36.08
+   "start": 35.52,
+   "end": 36
   },
   {
-   "text": "off.",
-   "start": 36.08,
-   "end": 36.64
-  },
-  {
-   "text": "Are",
-   "start": 36.64,
-   "end": 36.8
-  },
-  {
-   "text": "there",
-   "start": 36.8,
-   "end": 37.04
-  },
-  {
-   "text": "accurate",
-   "start": 37.04,
-   "end": 37.52
-  },
-  {
-   "text": "captions?",
-   "start": 37.52,
-   "end": 38.4
-  },
-  {
-   "text": "If",
-   "start": 38.4,
-   "end": 38.64
-  },
-  {
-   "text": "a",
-   "start": 38.64,
-   "end": 38.8
-  },
-  {
-   "text": "page",
-   "start": 38.8,
-   "end": 39.12
-  },
-  {
-   "text": "fails",
-   "start": 39.12,
-   "end": 39.6
-  },
-  {
-   "text": "any",
-   "start": 39.6,
-   "end": 39.84
-  },
-  {
-   "text": "of",
-   "start": 39.84,
-   "end": 40
-  },
-  {
-   "text": "these,",
-   "start": 40,
-   "end": 40.32
-  },
-  {
-   "text": "you've",
-   "start": 40.32,
-   "end": 40.64
-  },
-  {
-   "text": "found",
-   "start": 40.64,
-   "end": 40.96
-  },
-  {
-   "text": "a",
-   "start": 40.96,
-   "end": 41.12
-  },
-  {
-   "text": "real",
-   "start": 41.12,
-   "end": 41.36
-  },
-  {
-   "text": "barrier,",
-   "start": 41.36,
-   "end": 42
+   "text": "off",
+   "start": 36,
+   "end": 36.24
   },
   {
    "text": "and",
-   "start": 42,
-   "end": 42.16
+   "start": 36.24,
+   "end": 36.4
   },
   {
-   "text": "you've",
-   "start": 42.16,
-   "end": 42.4
+   "text": "the",
+   "start": 36.4,
+   "end": 36.56
   },
   {
-   "text": "done",
-   "start": 42.4,
-   "end": 42.64
+   "text": "captions",
+   "start": 36.56,
+   "end": 37.12
   },
   {
-   "text": "what",
-   "start": 42.64,
-   "end": 42.8
+   "text": "turned",
+   "start": 37.12,
+   "end": 37.52
   },
   {
-   "text": "an",
-   "start": 42.8,
-   "end": 42.96
+   "text": "on.",
+   "start": 37.52,
+   "end": 38
   },
   {
-   "text": "accessibility",
-   "start": 42.96,
-   "end": 43.68
+   "text": "Do",
+   "start": 38,
+   "end": 38.32
   },
   {
-   "text": "tester",
-   "start": 43.68,
-   "end": 44.08
+   "text": "accurate",
+   "start": 38.32,
+   "end": 38.8
   },
   {
-   "text": "does,",
-   "start": 44.08,
-   "end": 44.48
+   "text": "captions",
+   "start": 38.8,
+   "end": 39.28
   },
   {
-   "text": "on",
-   "start": 44.48,
-   "end": 44.72
+   "text": "appear?",
+   "start": 39.28,
+   "end": 39.84
+  },
+  {
+   "text": "If",
+   "start": 39.84,
+   "end": 40.08
   },
   {
    "text": "a",
-   "start": 44.72,
-   "end": 44.8
+   "start": 40.08,
+   "end": 40.16
+  },
+  {
+   "text": "page",
+   "start": 40.16,
+   "end": 40.48
+  },
+  {
+   "text": "fails",
+   "start": 40.48,
+   "end": 40.96
+  },
+  {
+   "text": "any",
+   "start": 40.96,
+   "end": 41.2
+  },
+  {
+   "text": "of",
+   "start": 41.2,
+   "end": 41.36
+  },
+  {
+   "text": "these,",
+   "start": 41.36,
+   "end": 41.68
+  },
+  {
+   "text": "you've",
+   "start": 41.68,
+   "end": 42
+  },
+  {
+   "text": "found",
+   "start": 42,
+   "end": 42.32
+  },
+  {
+   "text": "a",
+   "start": 42.32,
+   "end": 42.48
+  },
+  {
+   "text": "real",
+   "start": 42.48,
+   "end": 42.72
+  },
+  {
+   "text": "barrier",
+   "start": 42.72,
+   "end": 43.36
+  },
+  {
+   "text": "and",
+   "start": 43.36,
+   "end": 43.52
+  },
+  {
+   "text": "you've",
+   "start": 43.52,
+   "end": 43.76
+  },
+  {
+   "text": "done",
+   "start": 43.76,
+   "end": 44
+  },
+  {
+   "text": "what",
+   "start": 44,
+   "end": 44.16
+  },
+  {
+   "text": "an",
+   "start": 44.16,
+   "end": 44.32
+  },
+  {
+   "text": "accessibility",
+   "start": 44.32,
+   "end": 44.96
+  },
+  {
+   "text": "tester",
+   "start": 44.96,
+   "end": 45.44
+  },
+  {
+   "text": "does,",
+   "start": 45.44,
+   "end": 45.84
+  },
+  {
+   "text": "on",
+   "start": 45.84,
+   "end": 46
+  },
+  {
+   "text": "a",
+   "start": 46,
+   "end": 46.16
   },
   {
    "text": "small",
-   "start": 44.8,
-   "end": 45.04
+   "start": 46.16,
+   "end": 46.4
   },
   {
    "text": "scale.",
-   "start": 45.04,
-   "end": 45.44
+   "start": 46.4,
+   "end": 46.8
   }
  ]
 }

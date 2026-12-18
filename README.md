@@ -40,12 +40,12 @@ tools/narrate.py           ElevenLabs narration, Megan voice, same settings as v
 | 2 Series title | 31 | | 12 Understandable | 408 |
 | 3 In this video | 49 | | 13 Robust | 469.5 |
 | 4 What is WCAG? | 68.5 | | 14 Try it yourself | 517.5 |
-| 5 Success criteria, levels | 108.5 | | 15 How compliance is tested | 565 |
-| 6 The four principles | 156 | | 16 Your role | 605.5 |
-| 7 Perceivable: text, structure | 196.5 | | 17 Recap | 650.5 |
-| 8 Perceivable: audio, video | 248 | | 18 What's next | 688.5 |
-| 9 Perceivable: color, zoom | 270.5 | | 19 End card | 706.5 |
-| 10 Operable: keyboard, focus | 314 | | (end) | 714.5 |
+| 5 Success criteria, levels | 108.5 | | 15 How compliance is tested | 566.5 |
+| 6 The four principles | 156 | | 16 Your role | 607 |
+| 7 Perceivable: text, structure | 196.5 | | 17 Recap | 652 |
+| 8 Perceivable: audio, video | 248 | | 18 What's next | 690 |
+| 9 Perceivable: color, zoom | 270.5 | | 19 End card | 708 |
+| 10 Operable: keyboard, focus | 314 | | (end) | 716 |
 
 Inside a scene, cue times are seconds into that scene's narration (from its `.transcript.json`).
 
