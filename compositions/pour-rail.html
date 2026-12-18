@@ -17,7 +17,7 @@
          being talked about, and its name and icon sit beside the letters (so
          it is never shown by colour alone). Every time is read from the scene
          clips in index.html, so moving a scene moves this with it. -->
-    <div id="rail-glider" class="f-glider"></div>
+    <div id="rail-glider" class="f-glider f-glider-warm"></div>
     <div id="rail-p" class="v-rail-box f-mask" style="left: 150px"><span>P</span></div>
     <div id="rail-o" class="v-rail-box f-mask" style="left: 234px"><span>O</span></div>
     <div id="rail-u" class="v-rail-box f-mask" style="left: 318px"><span>U</span></div>
@@ -62,7 +62,7 @@
 
     // ---- The highlight moves to each principle; its name swaps in beside ----
     A.hops(tl, "#rail-glider", STOPS.map(function (s) {
-      return { at: s[1], el: $("#rail-" + s[0]), rect: A.box("#rail-" + s[0]) };
+      return { at: s[1], el: [], rect: A.box("#rail-" + s[0]) }; // the letter stays dark on the warm highlight
     }), OUT - A.D);
     STOPS.forEach(function (s, i) {
       A.rise(tl, "#rail-n-" + s[0], s[1] + 0.2);
