@@ -21,11 +21,11 @@
     <div class="v-label f-mask" style="top: 196px; left: 150px"><span id="s14-sub">Five steps on any County page</span></div>
 
     <div id="s14-g" class="f-glider"></div>
-    <div id="s14-r1" class="v-target v-fill s14-row" style="top: 270px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>1</b>Tab through the page<i>O</i></span></div></div>
-    <div id="s14-r2" class="v-target v-fill s14-row" style="top: 372px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>2</b>Zoom to 200%<i>P</i></span></div></div>
-    <div id="s14-r3" class="v-target v-fill s14-row" style="top: 474px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>3</b>Check contrast and color<i>P</i></span></div></div>
-    <div id="s14-r4" class="v-target v-fill s14-row" style="top: 576px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>4</b>Imagine the images gone<i>P</i></span></div></div>
-    <div id="s14-r5" class="v-target v-fill s14-row" style="top: 678px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>5</b>Play a video, sound off<i>P</i></span></div></div>
+    <div id="s14-r1" class="v-target v-fill s14-row" style="top: 270px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>1</b>Tab through the page<i><span class="s14-warm"></span><span class="s14-l">O</span></i></span></div></div>
+    <div id="s14-r2" class="v-target v-fill s14-row" style="top: 372px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>2</b>Zoom to 200%<i><span class="s14-warm"></span><span class="s14-l">P</span></i></span></div></div>
+    <div id="s14-r3" class="v-target v-fill s14-row" style="top: 474px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>3</b>Check contrast and color<i><span class="s14-warm"></span><span class="s14-l">P</span></i></span></div></div>
+    <div id="s14-r4" class="v-target v-fill s14-row" style="top: 576px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>4</b>Imagine the images gone<i><span class="s14-warm"></span><span class="s14-l">P</span></i></span></div></div>
+    <div id="s14-r5" class="v-target v-fill s14-row" style="top: 678px"><div class="f-mask"><span><span class="s14-box"><svg class="f-icon" data-icon="tick"></svg></span><b>5</b>Play a video, sound off<i><span class="s14-warm"></span><span class="s14-l">P</span></i></span></div></div>
 
     <div class="v-stage f-mask" style="top: 270px; left: 1080px; width: 690px; height: 496px">
       <!-- 1. Tab: focus moves along the menu -->
@@ -109,6 +109,13 @@
     A.hops(tl, "#s14-g", ROWS.map(function (t, i) {
       return { at: t + 0.2, el: $("#s14-r" + (i + 1)), rect: A.box("#s14-r" + (i + 1)) };
     }), 38.1);
+    // each row's POUR badge is white under the blue-green highlight (no gradient
+    // on a gradient), then turns warm once the highlight has moved on
+    ROWS.forEach(function (t, i) {
+      const away = i + 1 < ROWS.length ? ROWS[i + 1] + 0.2 : 38.1;
+      tl.fromTo($("#s14-r" + (i + 1) + " .s14-warm"), { opacity: 0 },
+        { opacity: 1, duration: 0.3, ease: "none", immediateRender: false }, away + 0.2);
+    });
 
     // ---- "One: put your mouse aside and press the Tab key. Can you reach every
     //       link, button, and menu? Can you always see where you are?" -------

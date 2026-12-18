@@ -1007,15 +1007,27 @@ body {
   font-weight: var(--weight-bold);
 }
 .s14-row i {
+  position: relative;
   margin-left: auto;
   border-radius: 8px;
-  background: var(--f-warm);
+  background: #ffffff;
   color: var(--f-ink);
   padding: 0 14px;
   font-style: normal;
   font-weight: 600;
   font-size: var(--text-say);
   font-family: var(--font-mono);
+}
+/* the badge's warm fill, faded in after the highlight leaves the row */
+.s14-warm {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  background: var(--f-warm);
+  opacity: 0;
+}
+.s14-l {
+  position: relative;
 }
 .s14-box {
   display: grid;
