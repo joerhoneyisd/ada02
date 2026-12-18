@@ -651,7 +651,7 @@ Navy background. Title 'Try it yourself: five steps'. Five rows, each with a num
 **Type:** Split diagram | **Est. narration:** ~40 sec (replace with actual audio length)
 
 **NARRATOR:**
-"How do we know whether a page meets W-C-A-G? Through two kinds of testing, which Video Three covers in detail.
+"How do we know whether a page meets W-C-A-G two-point-one? Through two kinds of testing, which Video Three covers in detail.
 
 Automated scanning tools, like Siteimprove, are fast and consistent, and they catch many problems, such as missing alt text or low contrast. But according to the County's remediation guidance, a scan covers only about thirty percent of the standard. A tool can tell you an image has alt text. It can't tell you whether the alt text is any good.
 
@@ -664,7 +664,7 @@ Light background. A two-part diagram. Left 'Automated scanning': a radar/scan ic
 
 | Beat | Cue in the dialog | What happens on screen |
 |---|---|---|
-| A | 'How do we know whether a page meets W-C-A-G? Through two kinds of testing...' | Two empty panels appear. |
+| A | 'How do we know whether a page meets W-C-A-G two-point-one? Through two kinds of testing...' | Two empty panels appear. |
 | B | 'Automated scanning tools... are fast and consistent, and they catch many problems...' | Left panel: scan animation; two sample findings pop up (missing alt text; low contrast). |
 | C | '...a scan covers only about thirty percent of the standard.' | A bar fills to about 30%; the remainder is shown hatched. |
 | D | 'A tool can tell you an image has alt text. It can't tell you whether the alt text is any good.' | Alt-text callout on 'IMG_4021.jpg'. |
@@ -850,7 +850,7 @@ Treatment A end card on navy, identical to Video 1: County seal centered, series
 
 **[Scene 14]** You don't need special tools to start spotting these issues. Here's a five-step check you can try on any County page today. One: put your mouse aside and press the Tab key. Can you reach every link, button, and menu? Can you always see where you are? Two: zoom your browser to two hundred percent. Does everything still fit and work? Three: look at the text and buttons. Is anything faint, or reliant on color alone? Four: think about the images. If they disappeared, would the page still tell you what you need to know? And five: play any video with the sound off and the captions turned on. Do accurate captions appear? If a page fails any of these, you've found a real barrier, and you've done what an accessibility tester does, on a small scale.
 
-**[Scene 15]** How do we know whether a page meets W-C-A-G? Through two kinds of testing, which Video Three covers in detail. Automated scanning tools, like Siteimprove, are fast and consistent, and they catch many problems, such as missing alt text or low contrast. But according to the County's remediation guidance, a scan covers only about thirty percent of the standard. A tool can tell you an image has alt text. It can't tell you whether the alt text is any good. The rest depends on manual testing: real people using a keyboard, a screen reader, and good judgment. So a passing score is a good sign, but not a guarantee.
+**[Scene 15]** How do we know whether a page meets W-C-A-G two-point-one? Through two kinds of testing, which Video Three covers in detail. Automated scanning tools, like Siteimprove, are fast and consistent, and they catch many problems, such as missing alt text or low contrast. But according to the County's remediation guidance, a scan covers only about thirty percent of the standard. A tool can tell you an image has alt text. It can't tell you whether the alt text is any good. The rest depends on manual testing: real people using a keyboard, a screen reader, and good judgment. So a passing score is a good sign, but not a guarantee.
 
 **[Scene 16]** So what does this mean for your role? Executives need to know the four principles exist, and ask for evidence that each is being addressed. Website owners need to know which pages and assets carry the most weight for residents. Web Accessibility Coordinators track results across all four principles. Designers and developers carry much of the load for operable and robust requirements: keyboard access, focus, code, and contrast. And content authors are on the front line for perceivable and understandable: alt text, headings, captions, document structure, and clear writing. Each of these roles has its own video in this series. Find yours, and you'll see these same principles applied to your daily work.
 

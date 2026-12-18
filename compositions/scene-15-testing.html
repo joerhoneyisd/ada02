@@ -54,61 +54,61 @@
 
     // ---- Clip length -------------------------------------------------------
     const DUR = A.clipLength("s15-test", 40.5); // fallback = length when written
-    const OUT = Math.max(39.0, DUR - A.D); // never before "...not a guarantee."
+    const OUT = Math.max(39.2, DUR - A.D); // never before "...not a guarantee."
     const $ = (s) => document.querySelector(s);
     A.buildAll('[data-composition-id="s15-test"]');
     function ic(sel, at) { A.assemble(tl, $(sel + " .f-icon"), at); }
 
     // Cue times = seconds into the narration (the audio starts with this clip)
-    // ---- "How do we know whether a page meets W-C-A-G? Through two kinds of
+    // ---- "How do we know whether a page meets W-C-A-G two-point-one? Through two kinds of
     //       testing, which Video Three covers in detail." --------------------
     A.rise(tl, "#s15-title", 0);
-    A.growY(tl, "#s15-f1", 4.08);
-    A.rise(tl, "#s15-v3", 5.84);
+    A.growY(tl, "#s15-f1", 4.28);
+    A.rise(tl, "#s15-v3", 6.04);
     // ---- "Automated scanning tools, like Siteimprove, are fast and consistent,
     //       and they catch many problems, such as missing alt text or low contrast."
-    A.rise(tl, "#s15-h1 .f-mask > span", 7.92);
-    ic("#s15-h1", 8.2);
-    A.rise(tl, "#s15-fast", 10.64);
-    A.rise(tl, "#s15-x1", 13.76);
-    ic("#s15-x1", 14.0);
-    A.rise(tl, "#s15-x2", 14.88);
-    ic("#s15-x2", 15.1);
+    A.rise(tl, "#s15-h1 .f-mask > span", 8.12);
+    ic("#s15-h1", 8.4);
+    A.rise(tl, "#s15-fast", 10.84);
+    A.rise(tl, "#s15-x1", 13.96);
+    ic("#s15-x1", 14.2);
+    A.rise(tl, "#s15-x2", 15.08);
+    ic("#s15-x2", 15.3);
     // ---- "But according to the County's remediation guidance, a scan covers
     //       only about thirty percent of the standard." ----------------------
-    A.rise(tl, "#s15-guid", 17.52);
-    A.growX(tl, "#s15-track", 19.04);
-    A.growX(tl, "#s15-fill", 20.48);
-    A.rise(tl, "#s15-30", 20.7);
-    A.rise(tl, "#s15-rest", 21.3);
+    A.rise(tl, "#s15-guid", 17.72);
+    A.growX(tl, "#s15-track", 19.24);
+    A.growX(tl, "#s15-fill", 20.68);
+    A.rise(tl, "#s15-30", 20.9);
+    A.rise(tl, "#s15-rest", 21.5);
     // ---- "A tool can tell you an image has alt text. It can't tell you whether
     //       the alt text is any good." -----------------------------------------
-    A.growX(tl, "#s15-rule", 23.1);
-    A.rise(tl, "#s15-img", 23.6);
-    ic("#s15-img", 23.9);
-    A.rise(tl, "#s15-useful", 26.16);
-    ic("#s15-useful", 26.4);
+    A.growX(tl, "#s15-rule", 23.3);
+    A.rise(tl, "#s15-img", 23.8);
+    ic("#s15-img", 24.1);
+    A.rise(tl, "#s15-useful", 26.36);
+    ic("#s15-useful", 26.6);
     // ---- Part 1 leaves; the heading stays highlighted and changes ----------
     A.sink(tl, ["#s15-h1 .f-mask > span", "#s15-fast", "#s15-x1", "#s15-x2", "#s15-guid", "#s15-30",
-      "#s15-rest", "#s15-img", "#s15-useful"], 28.4);
-    A.shrinkX(tl, ["#s15-track", "#s15-fill", "#s15-rule"], 28.4);
+      "#s15-rest", "#s15-img", "#s15-useful"], 28.6);
+    A.shrinkX(tl, ["#s15-track", "#s15-fill", "#s15-rule"], 28.6);
     // ---- "The rest depends on manual testing: real people using a keyboard, a
     //       screen reader, and good judgment." ---------------------------------
-    A.rise(tl, "#s15-h2 .f-mask > span", 28.95);
-    ic("#s15-h2", 29.5);
-    A.rise(tl, "#s15-m1", 31.68);
-    ic("#s15-m1", 31.9);
-    A.rise(tl, "#s15-m2", 32.48);
-    ic("#s15-m2", 32.7);
-    A.rise(tl, "#s15-m3", 33.68);
-    ic("#s15-m3", 33.9);
+    A.rise(tl, "#s15-h2 .f-mask > span", 29.15);
+    ic("#s15-h2", 29.7);
+    A.rise(tl, "#s15-m1", 31.88);
+    ic("#s15-m1", 32.1);
+    A.rise(tl, "#s15-m2", 32.68);
+    ic("#s15-m2", 32.9);
+    A.rise(tl, "#s15-m3", 33.88);
+    ic("#s15-m3", 34.1);
     A.hops(tl, "#s15-g", [
-      { at: 7.92, el: $("#s15-h1"), rect: A.box("#s15-h1") },
-      { at: 28.9, el: $("#s15-h2"), rect: A.box("#s15-h2") }
+      { at: 8.12, el: $("#s15-h1"), rect: A.box("#s15-h1") },
+      { at: 29.1, el: $("#s15-h2"), rect: A.box("#s15-h2") }
     ], OUT - A.D);
     // ---- "So a passing score is a good sign, but not a guarantee." ----------
-    A.rise(tl, "#s15-s1", 35.28);
-    A.rise(tl, "#s15-s2", 37.2);
+    A.rise(tl, "#s15-s1", 35.48);
+    A.rise(tl, "#s15-s2", 37.4);
 
     // ---- Exit (timed from the END of the clip: one move, ending at the end) --
     A.clear(tl, '[data-composition-id="s15-test"]', OUT);

@@ -112,7 +112,7 @@ If a page fails any of these, you've found a real barrier, and you've done what 
 
 ### Scene 15 — How Compliance Is Tested
 
-How do we know whether a page meets W-C-A-G? Through two kinds of testing, which Video Three covers in detail.
+How do we know whether a page meets W-C-A-G two-point-one? Through two kinds of testing, which Video Three covers in detail.
 
 Automated scanning tools, like Siteimprove, are fast and consistent, and they catch many problems, such as missing alt text or low contrast. But according to the County's remediation guidance, a scan covers only about thirty percent of the standard. A tool can tell you an image has alt text. It can't tell you whether the alt text is any good.
 
