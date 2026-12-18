@@ -25,6 +25,7 @@
     <!-- A: without a mouse -->
     <div class="f-mask" style="position: absolute; top: 330px; left: 150px; width: 120px; height: 120px"><svg id="s10-nomouse" class="f-icon" data-icon="mouseoff" style="width: 120px; height: 120px"></svg></div>
     <div class="v-line f-mask" style="top: 360px; left: 300px; font-size: 48px"><span id="s10-every"><b>Every function works without a mouse</b></span></div>
+    <div class="v-label f-mask" style="top: 460px; left: 150px"><span id="s10-incl">Including people who use</span></div>
     <div id="s10-ga" class="f-glider"></div>
     <div id="s10-w1" class="v-target v-fill" style="top: 520px; left: 150px; width: 380px; height: 96px; padding: 0 24px; font-size: var(--text-item); font-weight: 700"><div class="f-mask"><span><svg class="f-icon" data-icon="keyboard"></svg>Keyboard</span></div></div>
     <div id="s10-w2" class="v-target v-fill" style="top: 520px; left: 555px; width: 380px; height: 96px; padding: 0 24px; font-size: var(--text-item); font-weight: 700"><div class="f-mask"><span><svg class="f-icon" data-icon="hand"></svg>Switch</span></div></div>
@@ -93,13 +94,14 @@
     A.rise(tl, "#s10-every", 3.12);
     // "That includes people who use a keyboard, a switch, voice control, or a
     //  screen reader."
+    A.rise(tl, "#s10-incl", 6.32); // "That includes people who use..."
     const WAYS = [["#s10-w1", 7.52], ["#s10-w2", 8.4], ["#s10-w3", 9.04], ["#s10-w4", 10.32]];
     WAYS.forEach(function (w) {
       A.rise(tl, $(w[0] + " .f-mask > span"), w[1]);
       A.assemble(tl, $(w[0] + " .f-icon"), w[1] + 0.2);
     });
     A.hops(tl, "#s10-ga", WAYS.map(function (w) { return step(w[0], w[1]); }), 11.0);
-    A.sink(tl, ["#s10-t1", "#s10-every", "#s10-nomouse"].concat($$("#s10-w1 .f-mask > span, #s10-w2 .f-mask > span, #s10-w3 .f-mask > span, #s10-w4 .f-mask > span")), 11.28);
+    A.sink(tl, ["#s10-t1", "#s10-every", "#s10-incl", "#s10-nomouse"].concat($$("#s10-w1 .f-mask > span, #s10-w2 .f-mask > span, #s10-w3 .f-mask > span, #s10-w4 .f-mask > span")), 11.28);
 
     // ---- "The test is simple: can you do everything with the Tab, Enter,
     //       Space, and arrow keys?" -------------------------------------------
