@@ -24,6 +24,10 @@
     <div class="v-label f-mask" style="top: 270px; left: 150px"><span id="s12-w1">Read it</span></div>
     <div class="v-label f-mask" style="top: 270px; left: 330px"><span id="s12-w2">Make sense of it</span></div>
     <div class="v-label f-mask" style="top: 270px; left: 680px"><span id="s12-w3">Predict it</span></div>
+    <!-- an underline under each phrase, so the three read as three -->
+    <div id="s12-u1" class="s12-under" style="left: 150px; width: 135px"></div>
+    <div id="s12-u2" class="s12-under" style="left: 330px; width: 307px"></div>
+    <div id="s12-u3" class="s12-under" style="left: 680px; width: 192px"></div>
     <div id="s12-g" class="f-glider"></div>
     <div id="s12-p1" class="v-point" style="top: 322px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="globe"></svg>Page language declared</span></div></div>
     <div id="s12-p2" class="v-point" style="top: 396px; width: 820px"><div class="f-mask"><span><svg class="f-icon" data-icon="chat"></svg>Clear, plain writing</span></div></div>
@@ -125,6 +129,9 @@
     A.rise(tl, "#s12-w1", 3.44);
     A.rise(tl, "#s12-w2", 4.56);
     A.rise(tl, "#s12-w3", 5.68);
+    A.growX(tl, "#s12-u1", 3.84);
+    A.growX(tl, "#s12-u2", 4.96);
+    A.growX(tl, "#s12-u3", 6.08);
     // ---- "That starts with language. Each page declares its language in its
     //       code, so screen readers pronounce the words correctly." ----------
     demoIn("#s12-d1", 8.4);
@@ -158,6 +165,7 @@
 
     // ---- "And forms need to help. Every field needs a visible label." -------
     A.sink(tl, ["#s12-t1", "#s12-w1", "#s12-w2", "#s12-w3"], 34.96);
+    A.shrinkX(tl, ["#s12-u1", "#s12-u2", "#s12-u3"], 34.96);
     A.rise(tl, "#s12-t2", 35.46);
     demoOut("#s12-d2", 35.6);
     demoIn("#s12-d3", 36.2);

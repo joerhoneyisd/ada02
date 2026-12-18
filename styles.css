@@ -980,6 +980,15 @@ body {
   background: #ffffff;
 }
 
+/* scene 12: the underline under "Read it", "Make sense of it", "Predict it" */
+.s12-under {
+  position: absolute;
+  top: 318px;
+  border-radius: 2px;
+  background: var(--f-warm);
+  height: 4px;
+}
+
 /* ==========================================================================
    14. SCENE 14: TRY IT YOURSELF  (scene-14-try-it.html)
    Five rows: a box (a tick draws into it at the end), the number, the step
